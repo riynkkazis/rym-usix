@@ -28,7 +28,7 @@ The project uses the Gradle wrapper and requires JDK 21 plus Android SDK platfor
 ./gradlew assembleFossRelease
 ```
 
-The default Android application label is **Rymusix**. Existing package identifiers are intentionally retained for this rebrand stage so existing installations are not silently treated as a different app. A future package-ID migration must be planned separately because it affects upgrades, app links, widgets, integrations, and stored app data.
+The Android application ID and namespace are **`com.rymusix.music`**. This replaces the upstream Blazify package ID. Android treats the new ID as a separate app: users moving from an installed `com.blazify.music` build must back up any local data, uninstall the old app, then install Rymusix. App data is not guaranteed to migrate automatically.
 
 ## Upstream, attribution, and license
 

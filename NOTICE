@@ -1,12 +1,17 @@
-Blazify
-Copyright (C) 2026 Blazify
+Rymusix
+Maintained by Riyank Azis (https://github.com/riynkkazis).
 
-This application is based on the Metrolist project
-(https://github.com/MetrolistGroup/Metrolist), which is itself based on
-InnerTune. Both are licensed under the GNU General Public License v3.0.
+This repository is a modified and rebranded derivative of Blazify by
+Rajendra Pandey (https://github.com/rajendra7169/blazify). The original
+Blazify project identifies Metrolist
+(https://github.com/MetrolistGroup/Metrolist) as an upstream project and
+also acknowledges InnerTune. Original copyright statements, license
+notices, and third-party attribution must remain with the files and code
+to which they apply.
 
-Substantial modifications — including the user interface, theming, branding,
-and feature changes — are original work by the Blazify author.
+Rymusix-specific rebranding and subsequent maintenance are carried out by
+Riyank Azis. This statement does not transfer or claim authorship of the
+upstream Blazify, Metrolist, InnerTune, or third-party code.
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License as published by the Free Software
