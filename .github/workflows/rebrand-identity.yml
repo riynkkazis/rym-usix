@@ -37,6 +37,8 @@ jobs:
           git config user.name "riynkkazis"
           git config user.email "riynkkazis@gmail.com"
           git add -A
+          # The connector token cannot push workflow-file changes; workflow edits are committed via the GitHub API.
+          git restore --staged .github/workflows || true
           if git diff --cached --quiet; then
             echo "No additional identity changes were required."
           else
