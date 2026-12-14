@@ -320,15 +320,16 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
         is_build_identity_config = path.as_posix().endswith("app/build.gradle.kts")
         is_external_catalog = path.name == "libs.versions.toml"
+        is_external_extractor = path.as_posix().endswith("innertube/build.gradle.kts")
 
-        if not is_discord_config and not is_donation_qr and not is_build_identity_config and not is_external_catalog:
+        if not is_discord_config and not is_donation_qr and not is_build_identity_config and not is_external_catalog and not is_external_extractor:
             updated = (updated.replace("BLAZIFY", "RYMUSIX")
                               .replace("Blazify", "Rymusix")
                               .replace("blazify", "rymusix")
                               .replace("BLAZE", "RYMUSIX")
                               .replace("Blaze", "Rymusix")
                               .replace("blaze", "rymusix"))
-        if is_external_catalog:
+        if is_external_catalog or is_external_extractor:
             updated = updated.replace("com.github.rajendra7169:RymusixExtractor", "com.github.rajendra7169:BlazifyExtractor")
 
         if updated != original:
