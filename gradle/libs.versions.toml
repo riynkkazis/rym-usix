@@ -119,7 +119,7 @@ junit = { module = "junit:junit", version.ref = "junit" }
 timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
 
 # newpipeextractor = { module = "com.github.TeamNewPipe:NewPipeExtractor", version.ref = "newpipeextractor" }
-extractor = { module = "com.github.rajendra7169:RymusixExtractor", version.ref = "extractor" }
+extractor = { module = "com.github.rajendra7169:BlazifyExtractor", version.ref = "extractor" }
 
 kuromoji-ipadic = { module = "com.atilika.kuromoji:kuromoji-ipadic", version.ref = "kuromojiIpadic" }
 # Was com.github.promeG:tinypinyin, which only ever resolved from a mirror
