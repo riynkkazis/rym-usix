@@ -271,7 +271,7 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
                     .replace("blaze", "rymusix"))
 
     # Rename files and directories bottom-up so nested package paths remain valid.
-    for current, dirs, files in __import__("os").walk(ROOT, topdown=False):
+    for current, dirs, files in __import__("os").walk(ROOT, topdown=True):
         current_path = Path(current)
         for filename in files:
             old = current_path / filename
@@ -279,16 +279,18 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
             if old != new and not new.exists():
                 old.rename(new)
                 renamed += 1
-        for dirname in dirs:
+        for index, dirname in enumerate(list(dirs)):
             old = current_path / dirname
-            new = current_path / new_name(dirname)
+            renamed_dir = new_name(dirname)
+            new = current_path / renamed_dir
             if old != new and old.exists() and not new.exists():
                 old.rename(new)
+                dirs[index] = renamed_dir
                 renamed += 1
 
     # Replace package declarations/imports throughout source and configuration.
     text_ext = {".kt", ".kts", ".java", ".xml", ".json", ".properties", ".toml", ".yml", ".yaml", ".md", ".txt", ".gradle", ".proto", ".pro", ".sh", ".py", ".html", ".js", ".css"}
-    excluded_names = {"LICENSE", "NOTICE"}
+    excluded_names = {"LICENSE", "NOTICE", "README.md", "MIGRATION.md", "ROADMAP.md"}
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in text_ext or path.name in excluded_names:
             continue
