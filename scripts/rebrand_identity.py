@@ -265,7 +265,10 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
     def new_name(name: str) -> str:
         return (name.replace("BLAZIFY", "RYMUSIX")
                     .replace("Blazify", "Rymusix")
-                    .replace("blazify", "rymusix"))
+                    .replace("blazify", "rymusix")
+                    .replace("BLAZE", "RYMUSIX")
+                    .replace("Blaze", "Rymusix")
+                    .replace("blaze", "rymusix"))
 
     # Rename files and directories bottom-up so nested package paths remain valid.
     for current, dirs, files in __import__("os").walk(ROOT, topdown=False):
@@ -303,10 +306,14 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
         normalized = path.as_posix().lower()
         is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
-        if not is_discord_config and not is_donation_qr:
+        is_build_identity_config = path.as_posix().endswith("app/build.gradle.kts")
+        if not is_discord_config and not is_donation_qr and not is_build_identity_config:
             updated = (updated.replace("BLAZIFY", "RYMUSIX")
                               .replace("Blazify", "Rymusix")
-                              .replace("blazify", "rymusix"))
+                              .replace("blazify", "rymusix")
+                              .replace("BLAZE", "RYMUSIX")
+                              .replace("Blaze", "Rymusix")
+                              .replace("blaze", "rymusix"))
         if updated != original:
             path.write_text(updated, encoding="utf-8")
             changed += 1
