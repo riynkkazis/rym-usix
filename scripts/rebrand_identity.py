@@ -226,16 +226,33 @@ def update_xml() -> int:
 
 def update_gradle() -> bool:
     path = ROOT / "app/build.gradle.kts"
-    old = path.read_text(encoding="utf-8")
-    new = old
-    for suffix in ["APPLICATION_ID", "APP_NAME", "DEBUG_KEYSTORE_PATH", "DEBUG_KEYSTORE_PASSWORD", "DEBUG_KEY_ALIAS", "DEBUG_KEY_PASSWORD"]:
-        new = new.replace(f'System.getenv("BLAZIFY_{suffix}")', f'(System.getenv("RYMUSIX_{suffix}") ?: System.getenv("BLAZIFY_{suffix}"))')
+    original = path.read_text(encoding="utf-8")
+    lines = original.splitlines()
+    assignments = {
+        "val applicationIdOverride =": 'val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("BLAZIFY_APPLICATION_ID"))?.takeIf { it.isNotBlank() }',
+        "val appNameOverride =": 'val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("BLAZIFY_APP_NAME"))?.takeIf { it.isNotBlank() }',
+        "val debugKeystorePathOverride =": 'val debugKeystorePathOverride = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH"))?.takeIf { it.isNotBlank() }',
+        "val debugKeystorePassword =": 'val debugKeystorePassword = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PASSWORD") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
+        "val debugKeyAlias =": 'val debugKeyAlias = (System.getenv("RYMUSIX_DEBUG_KEY_ALIAS") ?: System.getenv("BLAZIFY_DEBUG_KEY_ALIAS"))?.takeIf { it.isNotBlank() } ?: "androiddebugkey"',
+        "val debugKeyPassword =": 'val debugKeyPassword = (System.getenv("RYMUSIX_DEBUG_KEY_PASSWORD") ?: System.getenv("BLAZIFY_DEBUG_KEY_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
+    }
+    updated_lines = []
+    for line in lines:
+        stripped = line.lstrip()
+        indent = line[:len(line) - len(stripped)]
+        replacement_line = next((v for k, v in assignments.items() if stripped.startswith(k)), None)
+        if replacement_line is not None:
+            line = indent + replacement_line
+        if line.strip() == "compileSdk = 37":
+            line = line.replace("compileSdk = 37", "compileSdk = 36")
+        updated_lines.append(line)
+    updated = "\n".join(updated_lines) + ("\n" if original.endswith("\n") else "")
     anchor = 'val baseApplicationId = "com.blazify.music"'
     note = "// Stable package identity retained so existing installs can update in place.\n" + anchor
-    if note not in new:
-        new = new.replace(anchor, note, 1)
-    if new != old:
-        path.write_text(new, encoding="utf-8")
+    if note not in updated:
+        updated = updated.replace(anchor, note, 1)
+    if updated != original:
+        path.write_text(updated, encoding="utf-8")
         return True
     return False
 
