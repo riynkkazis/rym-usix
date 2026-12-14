@@ -266,27 +266,22 @@ def update_gradle() -> bool:
 
 
 def rename_legacy_paths_and_packages() -> tuple[int, int]:
-    """Rename legacy Rymusix paths and package namespaces without changing app ID or service credentials."""
+    """Rename legacy project paths and package namespaces while retaining external IDs."""
+    import os
     renamed = 0
     changed = 0
 
     def new_name(name: str) -> str:
-        return (name.replace("RYMUSIX", "RYMUSIX")
-                    .replace("Rymusix", "Rymusix")
-                    .replace("rymusix", "rymusix")
-                    .replace("RYMUSIX", "RYMUSIX")
-                    .replace("Rymusix", "Rymusix")
-                    .replace("rymusix", "rymusix"))
+        return (name.replace("BLAZIFY", "RYMUSIX")
+                    .replace("Blazify", "Rymusix")
+                    .replace("blazify", "rymusix")
+                    .replace("BLAZE", "RYMUSIX")
+                    .replace("Blaze", "Rymusix")
+                    .replace("blaze", "rymusix"))
 
-    # Rename files and directories bottom-up so nested package paths remain valid.
-    for current, dirs, files in __import__("os").walk(ROOT, topdown=True):
+    # Rename directory entries top-down and update the walk list to traverse renamed paths.
+    for current, dirs, files in os.walk(ROOT, topdown=True):
         current_path = Path(current)
-        for filename in files:
-            old = current_path / filename
-            new = current_path / new_name(filename)
-            if old != new and not new.exists():
-                old.rename(new)
-                renamed += 1
         for index, dirname in enumerate(list(dirs)):
             old = current_path / dirname
             renamed_dir = new_name(dirname)
@@ -295,12 +290,19 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
                 old.rename(new)
                 dirs[index] = renamed_dir
                 renamed += 1
+        for filename in files:
+            old = current_path / filename
+            new = current_path / new_name(filename)
+            if old != new and not new.exists():
+                old.rename(new)
+                renamed += 1
 
-    # Replace package declarations/imports throughout source and configuration.
     text_ext = {".kt", ".kts", ".java", ".xml", ".json", ".properties", ".toml", ".yml", ".yaml", ".md", ".txt", ".gradle", ".proto", ".pro", ".sh", ".py", ".html", ".js", ".css"}
     excluded_names = {"LICENSE", "NOTICE", "README.md", "MIGRATION.md", "ROADMAP.md"}
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in text_ext or path.name in excluded_names:
+            continue
+        if path.resolve() == Path(__file__).resolve():
             continue
         if any(part in {"build", ".git"} for part in path.parts):
             continue
@@ -308,22 +310,27 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
             original = path.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
             continue
-        updated = original.replace("com.rymusix", "com.rymusix")
-        # Keep Android's applicationId stable so existing package identity is not silently broken.
+
+        updated = original.replace("com.blazify", "com.rymusix")
         if path.name == "build.gradle.kts" and path.parent.name == "app":
-            updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.rymusix.music"')
-        # Discord credentials/application branding and donation QR content are intentionally deferred.
+            updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.blazify.music"')
+
         normalized = path.as_posix().lower()
         is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
         is_build_identity_config = path.as_posix().endswith("app/build.gradle.kts")
-        if not is_discord_config and not is_donation_qr and not is_build_identity_config:
-            updated = (updated.replace("RYMUSIX", "RYMUSIX")
-                              .replace("Rymusix", "Rymusix")
-                              .replace("rymusix", "rymusix")
-                              .replace("RYMUSIX", "RYMUSIX")
-                              .replace("Rymusix", "Rymusix")
-                              .replace("rymusix", "rymusix"))
+        is_external_catalog = path.name == "libs.versions.toml"
+
+        if not is_discord_config and not is_donation_qr and not is_build_identity_config and not is_external_catalog:
+            updated = (updated.replace("BLAZIFY", "RYMUSIX")
+                              .replace("Blazify", "Rymusix")
+                              .replace("blazify", "rymusix")
+                              .replace("BLAZE", "RYMUSIX")
+                              .replace("Blaze", "Rymusix")
+                              .replace("blaze", "rymusix"))
+        if is_external_catalog:
+            updated = updated.replace("com.github.rajendra7169:RymusixExtractor", "com.github.rajendra7169:BlazifyExtractor")
+
         if updated != original:
             path.write_text(updated, encoding="utf-8")
             changed += 1
