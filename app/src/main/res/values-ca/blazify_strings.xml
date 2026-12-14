@@ -189,7 +189,7 @@
     <string name="enable_scrobbling">Habilitar scrobbling</string>
     <string name="lastfm_now_playing">Enviar Reproducció Actual</string>
     <string name="last_fm_send_likes">Enviar Agrada/No m\'agrada</string>
-    <string name="last_fm_send_likes_description">Indicar que M\'agrada/No m\'agrada a Last.fm en indicar M\'agrada/No m\'agrada a Blazify</string>
+    <string name="last_fm_send_likes_description">Indicar que M\'agrada/No m\'agrada a Last.fm en indicar M\'agrada/No m\'agrada a Rymusix</string>
     <string name="logging_in">Iniciant sessió…</string>
     <string name="scrobbling_configuration">Configuració de scrobbling</string>
     <string name="scrobble_min_track_duration">Fer scrobble a cançons més llargues de</string>
@@ -245,10 +245,10 @@
     <string name="wrapped_total_artists_subtitle">artistes únics</string>
     <string name="wrapped_total_songs_title">Has escoltat</string>
     <string name="wrapped_total_songs_subtitle">cançons diferents</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">És hora de veure què has estat escoltant</string>
     <string name="wrapped_intro_button">anem!</string>
-    <string name="wrapped_logo_content_description">Logo de Blazify</string>
+    <string name="wrapped_logo_content_description">Logo de Rymusix</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">EL TEU RECOPILATORI ESTÀ PREPARAT!</string>
     <string name="wrapped_ready_subtitle">És hora de veure què t\'ha encantat enguany.</string>
@@ -260,7 +260,7 @@
     <string name="wrapped_playlist_saved">Llista de reproducció desada</string>
     <string name="casting_to">Transmetent a %s</string>
     <string name="progress_percent">Progrés %s%%</string>
-    <string name="listening_to_blazify">Escoltant Blazify</string>
+    <string name="listening_to_Rymusix">Escoltant Rymusix</string>
     <string name="open">Obrir</string>
     <string name="failed_to_create_image">No s\'ha pogut generar la imatge: %s</string>
     <string name="copied_title">Títol copiat</string>
@@ -312,7 +312,7 @@
     <string name="show_artist_subscriber_count">Mostra el nombre de subscriptors</string>
     <string name="show_artist_monthly_listeners">Mostra els oients mensuals</string>
     <string name="crop_album_art">Retalla la coberta</string>
-    <string name="tap_to_open">Toqueu per obrir el Blazify</string>
+    <string name="tap_to_open">Toqueu per obrir el Rymusix</string>
     <string name="remember_shuffle_and_repeat">Recorda l\'aleatori i la repetició</string>
     <string name="pause_music_when_media_is_muted">Pausa la música en silenciar la multimèdia</string>
     <string name="widget_description">Giny reproductor de música amb controls integrats</string>
@@ -391,11 +391,11 @@
     <string name="crash_description">S\'ha produït un error inesperat. Per favor, enviï\'ns l\'informe de fallida per a ajudar-nos a solucionar el problema.</string>
     <string name="crash_share_logs">Compartir Registres</string>
     <string name="crash_share_title">Enviar l\'informe de fallida</string>
-    <string name="crash_report_subject">Informe de Fallida de Blazify</string>
+    <string name="crash_report_subject">Informe de Fallida de Rymusix</string>
     <string name="crash_close">Tancar</string>
     <string name="crash_no_log">No hi ha registres de fallida disponibles</string>
     <string name="not_playing">Cap cançó sonant</string>
-    <string name="tap_to_play">Prem per obrir Blazify</string>
+    <string name="tap_to_play">Prem per obrir Rymusix</string>
     <string name="widget_music_player">Reproductor de música</string>
     <string name="widget_turntable">Tocadiscs</string>
     <string name="together">Blaze Together</string>
@@ -509,7 +509,7 @@
     <string name="clear_recognition_history_confirm">Està segur de que vol buidar tot l\'historial de reconeixements?</string>
     <string name="delete_from_history">Elimina de l\'historial</string>
     <string name="re_listen">Escoltar de nou</string>
-    <string name="play_on_app">Reprodueix amb Blazify</string>
+    <string name="play_on_app">Reprodueix amb Rymusix</string>
     <string name="map_csv_columns">Mapatge de Columnes CSV</string>
     <string name="first_row_is_header">La primera fila son les capçaleres</string>
     <string name="artist_name_column">Columna del nom de l\'Artista</string>
@@ -542,7 +542,7 @@
     <string name="lyrics_romanize_hindi">Romanitza lletra en Hindi</string>
     <string name="lyrics_romanize_punjabi">Romanitza lletra en Panjabi</string>
     <string name="lyrics_romanize_as_main">Mostra lletres romanitzades principalment</string>
-    <string name="discord_information_warning">Blazify fa servir les API públiques OAuth2 i Gateway de Discord per compartir el que escoltes. L\'autorització es fa mitjançant una sessió de navegador local que es tanca sola després de capturar el codi, i no s\'envia res a servidors de tercers. El teu testimoni es desa en aquest dispositiu en preferències xifrades i mai no es comparteix. Blazify es connecta directament a wss://gateway.discord.gg per publicar la teva activitat i només demana l\'abast mínim necessari (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix fa servir les API públiques OAuth2 i Gateway de Discord per compartir el que escoltes. L\'autorització es fa mitjançant una sessió de navegador local que es tanca sola després de capturar el codi, i no s\'envia res a servidors de tercers. El teu testimoni es desa en aquest dispositiu en preferències xifrades i mai no es comparteix. Rymusix es connecta directament a wss://gateway.discord.gg per publicar la teva activitat i només demana l\'abast mínim necessari (sdk.social_layer_presence).</string>
     <string name="display_density">Densitat de pantalla</string>
     <string name="restart">Reinicia</string>
     <string name="restart_required">Cal reiniciar!</string>
@@ -571,7 +571,7 @@
     <string name="lyrics_provider_priority_desc">Arrastra per ordenar els proveïdors per preferència. Posició elevada -&gt; proritat elevada.</string>
     <string name="changelog">Registre de canvis</string>
     <string name="changelog_empty">Registre de canvis no disponible</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/Blazify/releases</string>
+    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Mostra a GitHub</string>
     <string name="current_version">Versió actual</string>
@@ -645,7 +645,7 @@
     <string name="like_what_i_do">T\'agrada el que faig?</string>
     <string name="buy_mo_a_coffee">Compra\'m un cafè</string>
     <string name="community_and_info">Comunitat &amp; informació</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vols escoltar la teua cançó preferida?</string>
     <string name="yeah">Sí</string>
     <string name="stands_with_palestine">Aquest projecte dona suport a Palestina 🇵🇸</string>
@@ -806,7 +806,7 @@
     <string name="listenbrainz_get_token_desc">Obre la pàgina de configuració de ListenBrainz</string>
     <string name="listenbrainz_forget">Oblida aquest token</string>
     <string name="listenbrainz_forget_desc">Deixa d\'enviar i elimina el token d\'aquest telèfon</string>
-    <string name="sponsorblock_desc">Fa servir les marques de la comunitat de SponsorBlock per saltar xerrades, crèdits i patrocinis als vídeos musicals. Blazify només demana uns quants caràcters d\'un codi, de manera que el servidor mai no sap què escoltes.</string>
+    <string name="sponsorblock_desc">Fa servir les marques de la comunitat de SponsorBlock per saltar xerrades, crèdits i patrocinis als vídeos musicals. Rymusix només demana uns quants caràcters d\'un codi, de manera que el servidor mai no sap què escoltes.</string>
     <string name="sponsorblock_categories">Què cal saltar</string>
     <string name="sponsorblock_non_music">Tot el que no sigui música</string>
     <string name="sponsorblock_sponsor">Patrocinis</string>
@@ -834,15 +834,15 @@
     <string name="all_genres">Tots els gèneres</string>
     <string name="fewer_genres">Menys gèneres</string>
     <string name="developer_heading">Coneix el desenvolupador</string>
-    <string name="developer_role">Crea Blazify des de Katmandú</string>
-    <string name="developer_role_short">Desenvolupador, Katmandú</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Estrella</string>
     <string name="update_check_idle">Toca per comprovar</string>
     <string name="update_check_running">S\'està comprovant…</string>
     <string name="update_check_latest">Tens la versió més recent</string>
     <string name="update_check_available">Ja ha sortit la %1$s. Toca per obtenir-la</string>
     <string name="update_check_failed">No s\'ha pogut comprovar. Toca per tornar-ho a provar</string>
-    <string name="developer_bio">Faig Blazify tot sol, de manera oberta. Va començar perquè volia un reproductor de música que tingués l\'aspecte que jo creia que havia de tenir, i la gent no parava de demanar-me\'n una còpia. El que entra a cada versió és sobretot el que la gent em diu que falla o que hi falta.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Lloc web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Més aplicacions meves</string>
@@ -900,7 +900,7 @@
     <string name="reconnect">Torna a connectar</string>
     <string name="no_recognition_history">No hi ha historial de reconeixements</string>
     <string name="live">EN DIRECTE</string>
-    <string name="update_new_version">Blazify %s està disponible</string>
+    <string name="update_new_version">Rymusix %s està disponible</string>
     <string name="update_download">Baixa</string>
     <string name="update_downloading">S\'està baixant… %1$d%%</string>
     <string name="update_downloading_indeterminate">S\'està baixant…</string>
@@ -908,10 +908,10 @@
     <string name="update_later">Més tard</string>
     <string name="update_saved_to_downloads">S\'ha desat a Baixades com a %s</string>
     <string name="update_failed">Error en baixar: %s</string>
-    <string name="update_allow_installs">Blazify necessita permís per instal·lar aplicacions. Concedeix-lo i torna a prémer Instal·la.</string>
+    <string name="update_allow_installs">Rymusix necessita permís per instal·lar aplicacions. Concedeix-lo i torna a prémer Instal·la.</string>
     <string name="update_allow_installs_button">Obre la configuració</string>
     <string name="update_uninstall_first_title">Primer desinstal·la aquesta versió</string>
-    <string name="update_uninstall_first_body">Aquesta versió està signada amb una clau diferent, així que Android no la instal·larà sobre l\'actual. La baixada es queda a la carpeta Baixades i hi continuarà després.\n\n1. Primer fes una còpia de seguretat: Configuració → Còpia de seguretat i restauració → Còpia de seguretat.\n2. Desinstal·la Blazify.\n3. Obre Baixades i toca %s.</string>
+    <string name="update_uninstall_first_body">Aquesta versió està signada amb una clau diferent, així que Android no la instal·larà sobre l\'actual. La baixada es queda a la carpeta Baixades i hi continuarà després.\n\n1. Primer fes una còpia de seguretat: Configuració → Còpia de seguretat i restauració → Còpia de seguretat.\n2. Desinstal·la Rymusix.\n3. Obre Baixades i toca %s.</string>
     <string name="update_open_downloads">Obre Baixades</string>
     <string name="update_no_download">Aquesta versió no té cap fitxer per baixar.</string>
     <string name="update_up_to_date">Tens la versió més recent</string>
@@ -931,7 +931,7 @@
     <string name="lastfm_own_key">La teva clau d\'API de Last.fm</string>
     <string name="lastfm_own_key_set">Afegida</string>
     <string name="lastfm_own_key_missing">Cal abans de poder iniciar la sessió</string>
-    <string name="lastfm_own_key_explain">Aquesta versió de Blazify no inclou cap clau de Last.fm. Crea\'n una de gratuïta a Last.fm en uns dos minuts i enganxa aquí la clau d\'API i el secret compartit.</string>
+    <string name="lastfm_own_key_explain">Aquesta versió de Rymusix no inclou cap clau de Last.fm. Crea\'n una de gratuïta a Last.fm en uns dos minuts i enganxa aquí la clau d\'API i el secret compartit.</string>
     <string name="lastfm_own_key_create">Crea una clau a Last.fm</string>
     <string name="lastfm_api_key">Clau d\'API</string>
     <string name="lastfm_shared_secret">Secret compartit</string>
@@ -962,10 +962,10 @@
     <string name="wizard_select_eq_profiles">Tria els perfils d\'EQ per a %s</string>
     <string name="wizard_save_profiles">Desa els perfils</string>
     <string name="your_daily_discover">El teu descobriment diari</string>
-    <string name="error_age_restricted">Aquesta cançó té restricció d\'edat i Blazify encara no pot reproduir cançons amb restricció d\'edat.</string>
+    <string name="error_age_restricted">Aquesta cançó té restricció d\'edat i Rymusix encara no pot reproduir cançons amb restricció d\'edat.</string>
     <string name="error_job_cancelled">El vídeo no està disponible per reproduir. Torna-ho a provar o passa a la cançó següent.</string>
     <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together_host_not_allowed">Aquest servidor encara no permet que Blazify creï sales. Encara pots unir-te a una sala creada per algú altre.</string>
+    <string name="listen_together_host_not_allowed">Aquest servidor encara no permet que Rymusix creï sales. Encara pots unir-te a una sala creada per algú altre.</string>
     <string name="copy_all_lyrics">Copia tota la lletra</string>
     <string name="change">Canvia</string>
     <string name="copy_details">Copia els detalls</string>
@@ -1000,7 +1000,7 @@
     <string name="together_up_next">%d a continuació</string>
     <string name="together_suggested_by">Suggerida per %s</string>
     <string name="together_share_invite">Comparteix</string>
-    <string name="together_invite_text">Escolta amb mi a Blazify. Sala %1$s: %2$s</string>
+    <string name="together_invite_text">Escolta amb mi a Rymusix. Sala %1$s: %2$s</string>
     <string name="together_qr">Codi QR</string>
     <string name="together_scan_to_join">Escaneja per unir-te</string>
     <string name="together_scan_desc">Apunta la càmera d\'un telèfon a aquest codi per obrir la invitació.</string>
@@ -1024,7 +1024,7 @@
     <string name="recognition_notification_processing">S\'està identificant…</string>
     <string name="recognition_notification_no_match">No s\'ha trobat cap coincidència</string>
     <string name="recognition_notification_failed">El reconeixement ha fallat</string>
-    <string name="listen_on_blazify">Escolta a Blazify</string>
+    <string name="listen_on_Rymusix">Escolta a Rymusix</string>
     <string name="discord_status_connecting">S\'està connectant a Discord…</string>
     <string name="discord_status_reconnecting">S\'està tornant a connectar a Discord…</string>
     <string name="discord_status_connected">Connectat</string>
@@ -1072,7 +1072,7 @@
     <string name="jump_to_playing">Vés al que sona</string>
     <string name="share_playlist">Comparteix la llista</string>
     <string name="share_playlist_ways">Un enllaç o un quadrat per apuntar-hi la càmera</string>
-    <string name="share_playlist_hint">Qualsevol persona amb Blazify pot obrir-ho i quedar-se la llista. Les cançons viatgen dins el mateix enllaç, no per cap lloc web.</string>
+    <string name="share_playlist_hint">Qualsevol persona amb Rymusix pot obrir-ho i quedar-se la llista. Les cançons viatgen dins el mateix enllaç, no per cap lloc web.</string>
     <string name="shared_playlist_title">Vols quedar-te aquesta llista?</string>
     <string name="shared_playlist_kept">S\'han desat %1$d de %2$d cançons</string>
     <string name="shared_playlist_failed">No s\'ha pogut desar la llista</string>
@@ -1160,11 +1160,11 @@
     <string name="downloads">Baixades</string>
     <string name="no_recently_played">Encara no has escoltat cap cançó recentment.</string>
     <string name="no_recommendations">Encara no hi ha recomanacions.</string>
-    <string name="about_developer_role">Desenvolupador</string>
-    <string name="about_me_body">Soc en Rajendra Pandey, un desenvolupador d\'aplicacions independent del Nepal a qui li encanta convertir idees en experiències quotidianes ben acabades. Blazify és la meva visió de la música en streaming: ràpida, bonica i personal, feta des de zero amb Kotlin i Jetpack Compose. M\'importen els petits detalls que fan que una aplicació sigui fàcil d\'usar, i sempre hi estic fent retocs per millorar-la. Gràcies per ser aquí i per deixar que la meva feina formi part del teu dia.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Convida\'m a un cafè</string>
     <string name="coffee_dialog_subtitle">Escaneja el codi per donar suport a Blazify</string>
-    <string name="made_with_love">Fet amb ❤️ per Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Lliure i de codi obert sota GPL-3.0</string>
     <string name="arrange">Ordena</string>
     <string name="created_by_you">Creades per tu</string>
@@ -1219,17 +1219,17 @@
     <string name="local_music_kb">%1$d kB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Edita els detalls</string>
-    <string name="edit_tags_desc">Canvia el títol, l\'artista o l\'àlbum que es mostren a Blazify</string>
+    <string name="edit_tags_desc">Canvia el títol, l\'artista o l\'àlbum que es mostren a Rymusix</string>
     <string name="edit_tags_title">Títol</string>
     <string name="edit_tags_artist">Artista</string>
     <string name="edit_tags_album">Àlbum</string>
     <string name="edit_tags_save">Desa</string>
     <string name="edit_tags_reset">Fes servir les etiquetes del fitxer</string>
-    <string name="edit_tags_note">Només es mostra a Blazify. El fitxer no es modifica, així que les altres aplicacions continuen veient-ne les etiquetes originals.</string>
-    <string name="local_music_permission">Blazify necessita permís per llegir fitxers d\'àudio</string>
+    <string name="edit_tags_note">Només es mostra a Rymusix. El fitxer no es modifica, així que les altres aplicacions continuen veient-ne les etiquetes originals.</string>
+    <string name="local_music_permission">Rymusix necessita permís per llegir fitxers d\'àudio</string>
     <string name="blaze_greeting_default_name">Melòman</string>
-    <string name="star_on_github">Posa una estrella a Blazify a GitHub</string>
-    <string name="star_prompt_title">T\'agrada Blazify?</string>
+    <string name="star_on_github">Posa una estrella a Rymusix a GitHub</string>
+    <string name="star_prompt_title">T\'agrada Rymusix?</string>
     <string name="star_prompt_body">El fa una sola persona i és gratuït, sense anuncis ni seguiment. Una estrella a GitHub és la principal manera com altres persones el troben.</string>
     <string name="star_prompt_yes">Posa-hi una estrella</string>
     <string name="star_prompt_later">Més tard</string>
@@ -1286,7 +1286,7 @@
     <string name="hint_backup">Exporta o importa la teva col·lecció</string>
     <string name="hint_about">Versió i desenvolupador</string>
     <string name="hint_changelog">Novetats d\'aquesta versió</string>
-    <string name="hint_links">Obre els enllaços de Blazify per defecte</string>
+    <string name="hint_links">Obre els enllaços de Rymusix per defecte</string>
     <string name="hint_updater">Cerca actualitzacions</string>
     <string name="player_theme">Tema del reproductor</string>
     <string name="player_theme_desc">Tria un disseny del reproductor</string>
@@ -1345,7 +1345,7 @@
     <string name="offline_mix">Desades en aquest telèfon</string>
     <string name="offline_mix_empty">No hi ha connexió ni cap cançó desada en aquest telèfon. Baixa cançons per escoltar-les sense connexió.</string>
     <string name="accounts_and_channels">Comptes i canals</string>
-    <string name="accounts_restart_note">Blazify es reinicia amb el que triïs i se\'n carreguen les llistes i la col·lecció. Les baixades es mantenen.</string>
+    <string name="accounts_restart_note">Rymusix es reinicia amb el que triïs i se\'n carreguen les llistes i la col·lecció. Les baixades es mantenen.</string>
     <string name="accounts_channels_heading">Canals d\'aquest compte</string>
     <string name="accounts_other_heading">Altres comptes</string>
     <string name="accounts_add_another">Afegeix un altre compte</string>
@@ -1360,7 +1360,7 @@
     <string name="accounts_sign_in_hint">Inicia la sessió amb Google per tenir les teves llistes i la col·lecció</string>
     <string name="accounts_tap_to_manage">El teu compte, canals i sincronització</string>
     <string name="update_card_title">Actualització disponible</string>
-    <string name="update_card_text">Blazify %1$s ja es pot baixar</string>
+    <string name="update_card_text">Rymusix %1$s ja es pot baixar</string>
     <string name="accounts_switching">S\'està canviant…</string>
     <string name="accounts_expired">La sessió d\'aquest compte s\'ha tancat. Torna\'l a afegir per fer-lo servir.</string>
     <string name="mini_player_buttons">Botons</string>
@@ -1370,7 +1370,7 @@
     <string name="festival_greeting_diwali">Feliç Diwali</string>
     <string name="festival_wish_lights">Llum, amor i música per a tu i els teus</string>
     <string name="festival_touches">Tocs festius</string>
-    <string name="festival_touches_desc">Un logotip festiu de Blazify en les grans festes del teu país. Toca\'l per celebrar-ho.</string>
+    <string name="festival_touches_desc">Un logotip festiu de Rymusix en les grans festes del teu país. Toca\'l per celebrar-ho.</string>
     <string name="festival_greeting_christmas">Bon Nadal</string>
     <string name="festival_greeting_new_year">Bon any nou</string>
     <string name="festival_greeting_music_day">Feliç Dia Mundial de la Música</string>
@@ -1384,10 +1384,10 @@
     <string name="festival_turned_off">El mode festiu està desactivat. Torna\'l a activar a Aspecte i estil › Inici.</string>
     <string name="artist_latest_release">Darrer llançament</string>
     <string name="artist_you_and">Tu i %1$s</string>
-    <string name="star_prompt_title_short">T\'agrada Blazify?</string>
+    <string name="star_prompt_title_short">T\'agrada Rymusix?</string>
     <string name="star_prompt_body_short">Una estrella a GitHub ajuda altres persones a trobar-lo. És gratuït i sense anuncis.</string>
     <string name="star_prompt_already">Ja hi he posat una estrella</string>
-    <string name="update_prompt_title">Ja és aquí Blazify %s</string>
+    <string name="update_prompt_title">Ja és aquí Rymusix %s</string>
     <string name="update_prompt_body">Hi ha noves funcions i correccions a punt. La teva música i la col·lecció es queden tal com estan.</string>
     <string name="update_prompt_update">Actualitza</string>
     <string name="import_spotify_csv_tip">Per a la llista sencera, exporta-la com a fitxer CSV (Exportify ho fa amb el teu propi inici de sessió de Spotify) i després fes servir Configuració › Còpia de seguretat i restauració › Importa una llista CSV.</string>
@@ -1421,7 +1421,7 @@
     <string name="hint_whats_new">Funcions noves, cadascuna amb una demostració breu</string>
     <string name="whats_new_title">Novetats de la %1$s</string>
     <string name="whats_new_section_new">Nou en aquesta versió</string>
-    <string name="whats_new_section_core">Què pot fer Blazify</string>
+    <string name="whats_new_section_core">Què pot fer Rymusix</string>
     <string name="whats_new_see_all">Mostra totes les funcions</string>
     <string name="whats_new_see_fewer">Mostra\'n menys</string>
     <string name="whats_new_release_notes">Notes de la versió completes</string>
@@ -1474,7 +1474,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> sona sincronitzat amb els amics</string>
     <string name="whats_new_core_together_desc">Comparteix un codi de sala i tothom sent la mateixa cançó al mateix moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Reconeix</annotation> la cançó que sona al teu voltant</string>
-    <string name="whats_new_core_recognition_desc">Toca l\'ona de so de la barra de cerca i Blazify et diu el nom de la cançó.</string>
+    <string name="whats_new_core_recognition_desc">Toca l\'ona de so de la barra de cerca i Rymusix et diu el nom de la cançó.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">La teva pròpia música</annotation> sona al costat de l\'streaming</string>
     <string name="whats_new_core_local_music_desc">Els fitxers de música del telèfon comparteixen la mateixa col·lecció, cua i reproductor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecte i estil</annotation> renova l\'aplicació</string>
@@ -1484,7 +1484,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Emet</annotation> a la tele</string>
     <string name="whats_new_core_cast_desc">Envia la música a un Chromecast o a Google TV des del reproductor.</string>
     <string name="whats_new_import_title">Porta llistes de <annotation type="accent">qualsevol app</annotation></string>
-    <string name="whats_new_import_desc">Enganxa un enllaç de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Blazify reconeix l\'app i troba cada cançó.</string>
+    <string name="whats_new_import_desc">Enganxa un enllaç de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Rymusix reconeix l\'app i troba cada cançó.</string>
     <string name="wrapped_msg_1_tease">Espero de veritat que no et decebi...</string>
     <string name="wrapped_msg_1_reveal">Són **%d minuts**. Només estaves escalfant?</string>
     <string name="wrapped_msg_2_tease">Tantejant el terreny, eh?</string>
@@ -1493,7 +1493,7 @@
     <string name="wrapped_msg_3_reveal">**%d minuts**: breu, dolç i directe.</string>
     <string name="wrapped_msg_4_tease">El silenci és d\'or, diuen...</string>
     <string name="wrapped_msg_4_reveal">Però tu has preferit **%d minuts** de soroll.</string>
-    <string name="wrapped_msg_5_tease">Sembla que has descobert Blazify fa poc...</string>
+    <string name="wrapped_msg_5_tease">Sembla que has descobert Rymusix fa poc...</string>
     <string name="wrapped_msg_5_reveal">I has dedicat **%d minuts** a la música.</string>
     <string name="wrapped_msg_6_tease">Tens vida més enllà de la música.</string>
     <string name="wrapped_msg_6_reveal">**%d minuts** és un equilibri sa. Ho respectem.</string>

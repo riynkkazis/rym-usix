@@ -66,7 +66,7 @@
     <string name="whats_new_core_player_designs_title">තෝරා ගැනීමට <annotation type="accent">ධාවක සැලසුම් හතක්</annotation></string>
     <string name="whats_new_core_player_designs_desc">සම්භාව්‍ය, මුදුව, සම්පූර්ණ කලාව, තැටිය, කැසට්, රේඩියෝ සහ Video Art, ගීතයේ වර්ණවලින්.</string>
     <string name="whats_new_import_title"><annotation type="accent">ඕනෑම ඇප් එකකින්</annotation> ප්ලේලිස්ට් ගේන්න</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer හෝ Gaana ලින්ක් එකක් පේස්ට් කරන්න. Blazify ඇප් එක හඳුනාගෙන හැම ගීතයක්ම සොයා දෙනවා.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer හෝ Gaana ලින්ක් එකක් පේස්ට් කරන්න. Rymusix ඇප් එක හඳුනාගෙන හැම ගීතයක්ම සොයා දෙනවා.</string>
     <string name="import_spotify_reading">ප්ලේලිස්ට් එක කියවමින්…</string>
     <string name="import_spotify_done">ගීත %2$d න් %1$d ක් හමු වුණා.</string>
     <string name="import_spotify_missing">හමු නොවුණා: %1$s</string>

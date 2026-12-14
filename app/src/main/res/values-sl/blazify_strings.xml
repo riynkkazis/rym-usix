@@ -176,7 +176,7 @@
     <string name="scrobble_delay_percent">Odstotek zakasnitve beleženja</string>
     <string name="scrobble_delay_minutes">Zakasnitev beleženja v minutah</string>
     <string name="last_fm_send_likes">Pošlji všečke/nevšečke</string>
-    <string name="last_fm_send_likes_description">Dodaj/odstrani pesmi med priljubljenimi na Last.fm, ko jih všečkaš/odvšečkaš v Blazifyu</string>
+    <string name="last_fm_send_likes_description">Dodaj/odstrani pesmi med priljubljenimi na Last.fm, ko jih všečkaš/odvšečkaš v Rymusixu</string>
     <string name="lyrics_romanize_chinese">Romaniziraj kitajska besedila</string>
     <string name="edit_playlist_cover_note">Opomba: Vaš račun mora biti povezan s telefonsko številko in preverjen na YouTube Music, da lahko spremenite naslovnico seznama predvajanja.</string>
     <string name="settings_section_player_content">Predvajalnik in vsebina</string>
@@ -265,14 +265,14 @@
     <string name="wrapped_total_artists_subtitle">različnih izvajalcev</string>
     <string name="casting_to">Predvajanje na %s</string>
     <string name="progress_percent">Napredek: %s%%</string>
-    <string name="listening_to_blazify">Poslušaš Blazify</string>
+    <string name="listening_to_Rymusix">Poslušaš Rymusix</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Star radio</annotation> predvaja vaše skladbe</string>
     <string name="whats_new_radio_player_desc">Nov videz predvajalnika: naslovnica v okencu, kazalec skale, ki sledi skladbi, en gumb za predvajanje in premor ter drugi za glasnost.</string>
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Sedem videzov predvajalnika</annotation> na izbiro</string>
     <string name="whats_new_core_player_designs_desc">Klasični, Obroč, Cela naslovnica, Plošča, Kaseta, Radio in Video Art, v barvah skladbe.</string>
     <string name="whats_new_import_title">Prenesite sezname predvajanja iz <annotation type="accent">katere koli aplikacije</annotation></string>
-    <string name="whats_new_import_desc">Prilepite povezavo iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ali Gaana. Blazify prepozna aplikacijo in najde vsako skladbo.</string>
+    <string name="whats_new_import_desc">Prilepite povezavo iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ali Gaana. Rymusix prepozna aplikacijo in najde vsako skladbo.</string>
     <string name="import_spotify_reading">Branje seznama predvajanja…</string>
     <string name="import_spotify_done">Najdenih %1$d od %2$d skladb.</string>
     <string name="import_spotify_missing">Ni najdeno: %1$s</string>

@@ -288,7 +288,7 @@
     <string name="listenbrainz_get_token_desc">Öppnar din inställningssida på ListenBrainz</string>
     <string name="listenbrainz_forget">Glöm den här token</string>
     <string name="listenbrainz_forget_desc">Slutar skicka och tar bort token från den här telefonen</string>
-    <string name="sponsorblock_desc">Använder SponsorBlocks markeringar från communityn för att hoppa över prat, eftertexter och sponsorinslag i musikvideor. Blazify frågar med bara några tecken av en kod, så servern får aldrig veta vad du spelar.</string>
+    <string name="sponsorblock_desc">Använder SponsorBlocks markeringar från communityn för att hoppa över prat, eftertexter och sponsorinslag i musikvideor. Rymusix frågar med bara några tecken av en kod, så servern får aldrig veta vad du spelar.</string>
     <string name="sponsorblock_categories">Vad som ska hoppas över</string>
     <string name="sponsorblock_non_music">Allt som inte är musik</string>
     <string name="sponsorblock_sponsor">Sponsorinslag</string>
@@ -318,22 +318,22 @@
     <string name="disable">Inaktivera</string>
     <string name="changelog">Ändringslogg</string>
     <string name="changelog_empty">Inga ändringsloggar tillgängliga</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Visa på GitHub</string>
     <string name="genres">Genrer</string>
     <string name="all_genres">Alla genrer</string>
     <string name="fewer_genres">Färre genrer</string>
     <string name="developer_heading">Om utvecklaren</string>
-    <string name="developer_role">Bygger Blazify, från Katmandu</string>
-    <string name="developer_role_short">Utvecklare, Katmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Stjärnmärk</string>
     <string name="update_check_idle">Tryck för att kontrollera</string>
     <string name="update_check_running">Kontrollerar…</string>
     <string name="update_check_latest">Du har den senaste versionen</string>
     <string name="update_check_available">%1$s är ute. Tryck för att hämta den</string>
     <string name="update_check_failed">Kunde inte kontrollera. Tryck för att försöka igen</string>
-    <string name="developer_bio">Jag bygger Blazify på egen hand, helt öppet. Det började med att jag ville ha en musikspelare som såg ut som jag tyckte att en sådan borde, och folk fortsatte be mig om en kopia. Det som kommer med i varje version är mest det som folk säger att är trasigt eller saknas.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Webbplats</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Fler appar av mig</string>
@@ -466,7 +466,7 @@
     <string name="update_available_title">Uppdatering tillgänglig</string>
     <string name="update_channel_name">Appuppdateringar</string>
     <string name="update_channel_desc">Aviseringar om nya versioner av appen</string>
-    <string name="update_new_version">Blazify %s finns tillgänglig</string>
+    <string name="update_new_version">Rymusix %s finns tillgänglig</string>
     <string name="update_download">Ladda ner</string>
     <string name="update_downloading">Laddar ner… %1$d%%</string>
     <string name="update_downloading_indeterminate">Laddar ner…</string>
@@ -474,10 +474,10 @@
     <string name="update_later">Senare</string>
     <string name="update_saved_to_downloads">Sparad i Nedladdningar som %s</string>
     <string name="update_failed">Nedladdningen misslyckades: %s</string>
-    <string name="update_allow_installs">Blazify behöver behörighet att installera appar. Ge behörigheten och tryck sedan på Installera igen.</string>
+    <string name="update_allow_installs">Rymusix behöver behörighet att installera appar. Ge behörigheten och tryck sedan på Installera igen.</string>
     <string name="update_allow_installs_button">Öppna inställningar</string>
     <string name="update_uninstall_first_title">Avinstallera den här versionen först</string>
-    <string name="update_uninstall_first_body">Den här versionen är signerad med en annan nyckel, så Android installerar den inte över den nuvarande. Nedladdningen sparas i mappen Nedladdningar och finns kvar efteråt.\n\n1. Säkerhetskopiera först: Inställningar → Säkerhetskopiera och återställ → Säkerhetskopiera.\n2. Avinstallera Blazify.\n3. Öppna Nedladdningar och tryck på %s.</string>
+    <string name="update_uninstall_first_body">Den här versionen är signerad med en annan nyckel, så Android installerar den inte över den nuvarande. Nedladdningen sparas i mappen Nedladdningar och finns kvar efteråt.\n\n1. Säkerhetskopiera först: Inställningar → Säkerhetskopiera och återställ → Säkerhetskopiera.\n2. Avinstallera Rymusix.\n3. Öppna Nedladdningar och tryck på %s.</string>
     <string name="update_open_downloads">Öppna Nedladdningar</string>
     <string name="update_no_download">Den här versionen har ingen nedladdningsbar fil bifogad.</string>
     <string name="update_up_to_date">Du har den senaste versionen</string>
@@ -500,7 +500,7 @@
     <string name="enable_scrobbling">Aktivera scrobbling</string>
     <string name="lastfm_now_playing">Skicka status för Spelas nu</string>
     <string name="last_fm_send_likes">Synka älskade och oälskade</string>
-    <string name="last_fm_send_likes_description">Älska eller sluta älska låtar på Last.fm när du gillar eller slutar gilla dem i Blazify</string>
+    <string name="last_fm_send_likes_description">Älska eller sluta älska låtar på Last.fm när du gillar eller slutar gilla dem i Rymusix</string>
     <string name="logging_in">Loggar in…</string>
     <string name="japanese_dict_title">Japansk uttalsordbok</string>
     <string name="japanese_dict_needed">Ladda ner den för att visa japanska låttexter med latinska bokstäver (%1$d MB, en gång)</string>
@@ -513,7 +513,7 @@
     <string name="lastfm_own_key">Din API-nyckel för Last.fm</string>
     <string name="lastfm_own_key_set">Tillagd</string>
     <string name="lastfm_own_key_missing">Krävs innan du kan logga in</string>
-    <string name="lastfm_own_key_explain">Den här versionen av Blazify har ingen Last.fm-nyckel. Skapa en gratis på Last.fm på ungefär två minuter och klistra sedan in API-nyckeln och den delade hemligheten här.</string>
+    <string name="lastfm_own_key_explain">Den här versionen av Rymusix har ingen Last.fm-nyckel. Skapa en gratis på Last.fm på ungefär två minuter och klistra sedan in API-nyckeln och den delade hemligheten här.</string>
     <string name="lastfm_own_key_create">Skapa en nyckel på Last.fm</string>
     <string name="lastfm_api_key">API-nyckel</string>
     <string name="lastfm_shared_secret">Delad hemlighet</string>
@@ -580,10 +580,10 @@
     <string name="wrapped_total_artists_subtitle">olika artister!</string>
     <string name="wrapped_total_songs_title">Du har lyssnat på</string>
     <string name="wrapped_total_songs_subtitle">olika låtar!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">dags att se vad du har lyssnat på hela året…</string>
     <string name="wrapped_intro_button">kör!</string>
-    <string name="wrapped_logo_content_description">Blazify-logotyp</string>
+    <string name="wrapped_logo_content_description">Rymusix-logotyp</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">DIN WRAPPED ÄR KLAR!</string>
     <string name="wrapped_ready_subtitle">Dags att se vad du älskat hela året…</string>
@@ -625,7 +625,7 @@
     <string name="plays">spelningar</string>
     <string name="casting_to">Castar till %s</string>
     <string name="progress_percent">Förlopp %s%%</string>
-    <string name="listening_to_blazify">Lyssnar på Blazify</string>
+    <string name="listening_to_Rymusix">Lyssnar på Rymusix</string>
     <string name="open">Öppna</string>
     <string name="failed_to_create_image">Kunde inte skapa bild: %s</string>
     <string name="copied_title">Titel kopierad</string>
@@ -633,7 +633,7 @@
     <string name="error_playing">Uppspelningsfel</string>
     <string name="failed_to_parse_proxy">Kunde inte tolka proxyadressen</string>
     <string name="error_playback_failed">Uppspelningen misslyckades</string>
-    <string name="error_age_restricted">Den här låten är åldersbegränsad, och Blazify kan inte spela åldersbegränsade låtar än.</string>
+    <string name="error_age_restricted">Den här låten är åldersbegränsad, och Rymusix kan inte spela åldersbegränsade låtar än.</string>
     <string name="error_job_cancelled">Videon går inte att spela upp. Försök igen eller hoppa till nästa låt.</string>
     <string name="error_episode_save">Kunde inte spara avsnittet</string>
     <string name="error_episode_remove">Kunde inte ta bort avsnittet</string>
@@ -642,13 +642,13 @@
     <string name="view_channel">Visa kanal</string>
     <string name="album_art">Skivomslag</string>
     <string name="no_song_playing">Ingen låt spelas</string>
-    <string name="tap_to_open">Tryck för att öppna Blazify</string>
+    <string name="tap_to_open">Tryck för att öppna Rymusix</string>
     <string name="previous">Föregående</string>
     <string name="play_pause">Spela/pausa</string>
     <string name="next">Nästa</string>
     <string name="like">Gilla</string>
     <string name="not_playing">Ingen låt spelas</string>
-    <string name="tap_to_play">Tryck för att öppna Blazify</string>
+    <string name="tap_to_play">Tryck för att öppna Rymusix</string>
     <string name="widget_description">Musikspelarwidget med uppspelningskontroller</string>
     <string name="turntable_widget_description">Rund musikwidget med knappar för att spela och gilla</string>
     <string name="widget_music_player">Musikspelare</string>
@@ -680,7 +680,7 @@
     <string name="listen_together_disconnected">Frånkopplad</string>
     <string name="listen_together_connecting">Ansluter…</string>
     <string name="listen_together_error">Anslutningsfel</string>
-    <string name="listen_together_host_not_allowed">Den här servern låter inte Blazify vara värd för rum än. Du kan fortfarande gå med i ett rum som någon annan har skapat.</string>
+    <string name="listen_together_host_not_allowed">Den här servern låter inte Rymusix vara värd för rum än. Du kan fortfarande gå med i ett rum som någon annan har skapat.</string>
     <string name="listen_together_create_room">Skapa rum</string>
     <string name="listen_together_create_room_desc">Skapa ett rum och dela koden med dina vänner</string>
     <string name="listen_together_join_room">Gå med i rum</string>
@@ -790,7 +790,7 @@
     <string name="together_up_next">%d på tur</string>
     <string name="together_suggested_by">Föreslagen av %s</string>
     <string name="together_share_invite">Dela</string>
-    <string name="together_invite_text">Lyssna med mig på Blazify. Rum %1$s: %2$s</string>
+    <string name="together_invite_text">Lyssna med mig på Rymusix. Rum %1$s: %2$s</string>
     <string name="together_qr">QR-kod</string>
     <string name="together_scan_to_join">Skanna för att gå med</string>
     <string name="together_scan_desc">Rikta en mobilkamera mot koden för att öppna inbjudan.</string>
@@ -840,7 +840,7 @@
     <string name="crash_description">Ett oväntat fel uppstod. Dela kraschrapporten så att vi kan åtgärda problemet</string>
     <string name="crash_share_logs">Dela loggar</string>
     <string name="crash_share_title">Dela kraschrapport</string>
-    <string name="crash_report_subject">Kraschrapport för Blazify</string>
+    <string name="crash_report_subject">Kraschrapport för Rymusix</string>
     <string name="crash_close">Stäng</string>
     <string name="crash_no_log">Ingen kraschlogg tillgänglig</string>
     <string name="palette_dynamic">Dynamisk</string>
@@ -891,7 +891,7 @@
     <string name="clear_recognition_history_confirm">Är du säker på att du vill rensa hela igenkänningshistoriken?</string>
     <string name="delete_from_history">Radera från historiken</string>
     <string name="re_listen">Lyssna igen</string>
-    <string name="play_on_app">Spela i Blazify</string>
+    <string name="play_on_app">Spela i Rymusix</string>
     <string name="qs_tile_music_recognizer">Känn igen musik</string>
     <string name="recognition_notification_channel_name">Musikigenkänning</string>
     <string name="recognition_notification_channel_desc">Visar en avisering medan en låt identifieras från snabbinställningarna</string>
@@ -899,7 +899,7 @@
     <string name="recognition_notification_processing">Identifierar…</string>
     <string name="recognition_notification_no_match">Ingen träff</string>
     <string name="recognition_notification_failed">Igenkänningen misslyckades</string>
-    <string name="listen_on_blazify">Lyssna i Blazify</string>
+    <string name="listen_on_Rymusix">Lyssna i Rymusix</string>
     <string name="map_csv_columns">Koppla CSV-kolumner</string>
     <string name="first_row_is_header">Första raden är rubrik</string>
     <string name="artist_name_column">Kolumn för artistnamn</string>
@@ -911,7 +911,7 @@
     <string name="recently_converted">Nyligen konverterade</string>
     <string name="column_label">Kolumn %d</string>
     <string name="discord_connect_description">Logga in med Discord för att dela vad du lyssnar på</string>
-    <string name="discord_information_warning">Blazify använder Discords offentliga OAuth2- och Gateway-API:er för att dela vad du lyssnar på. Auktoriseringen sker via en lokal webbläsarsession som stänger sig själv när koden har fångats, och inget skickas till tredjepartsservrar. Din token lagras krypterat på den här enheten och delas aldrig. Blazify ansluter direkt till wss://gateway.discord.gg för att publicera din aktivitet och begär bara minsta nödvändiga behörighet (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix använder Discords offentliga OAuth2- och Gateway-API:er för att dela vad du lyssnar på. Auktoriseringen sker via en lokal webbläsarsession som stänger sig själv när koden har fångats, och inget skickas till tredjepartsservrar. Din token lagras krypterat på den här enheten och delas aldrig. Rymusix ansluter direkt till wss://gateway.discord.gg för att publicera din aktivitet och begär bara minsta nödvändiga behörighet (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Ansluter till Discord…</string>
     <string name="discord_status_reconnecting">Återansluter till Discord…</string>
     <string name="discord_status_connected">Ansluten</string>
@@ -979,7 +979,7 @@
     <string name="jump_to_playing">Hoppa till det som spelas</string>
     <string name="share_playlist">Dela spellista</string>
     <string name="share_playlist_ways">En länk eller en ruta att rikta en kamera mot</string>
-    <string name="share_playlist_hint">Alla som har Blazify kan öppna detta och behålla spellistan. Låtarna följer med i själva länken, inte via någon webbplats.</string>
+    <string name="share_playlist_hint">Alla som har Rymusix kan öppna detta och behålla spellistan. Låtarna följer med i själva länken, inte via någon webbplats.</string>
     <string name="shared_playlist_title">Behålla den här spellistan?</string>
     <string name="shared_playlist_kept">Behöll %1$d av %2$d låtar</string>
     <string name="shared_playlist_failed">Kunde inte behålla spellistan</string>
@@ -1023,7 +1023,7 @@
     <string name="like_what_i_do">Gillar du det jag gör?</string>
     <string name="buy_mo_a_coffee">Bjud mig på en kaffe!</string>
     <string name="community_and_info">Community och info</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vill du spela deras favoritlåt?</string>
     <string name="yeah">Ja!</string>
     <string name="stands_with_palestine">Det här projektet står på Palestinas sida 🇵🇸</string>
@@ -1138,11 +1138,11 @@
     <string name="downloads">Nedladdningar</string>
     <string name="no_recently_played">Inga nyligen spelade låtar än.</string>
     <string name="no_recommendations">Inga rekommendationer än.</string>
-    <string name="about_developer_role">Utvecklare</string>
-    <string name="about_me_body">Jag heter Rajendra Pandey och är en fristående apputvecklare från Nepal som älskar att förvandla idéer till genomarbetade vardagsupplevelser. Blazify är min version av musikstreaming: snabb, vacker och personlig, byggd från grunden med Kotlin och Jetpack Compose. Jag bryr mig om de små detaljerna som gör att en app känns enkel, och jag pillar alltid på att göra den bättre. Tack för att du är här och låter mitt arbete vara en del av din dag.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Bjud mig på en kaffe</string>
     <string name="coffee_dialog_subtitle">Skanna koden för att stödja Blazify</string>
-    <string name="made_with_love">Gjord med ❤️ av Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Fri och öppen källkod under GPL-3.0</string>
     <string name="arrange">Ordna</string>
     <string name="created_by_you">Skapad av dig</string>
@@ -1197,17 +1197,17 @@
     <string name="local_music_kb">%1$d kB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Redigera detaljer</string>
-    <string name="edit_tags_desc">Ändra titel, artist eller album som visas i Blazify</string>
+    <string name="edit_tags_desc">Ändra titel, artist eller album som visas i Rymusix</string>
     <string name="edit_tags_title">Titel</string>
     <string name="edit_tags_artist">Artist</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Spara</string>
     <string name="edit_tags_reset">Använd filens taggar</string>
-    <string name="edit_tags_note">Visas bara i Blazify. Själva filen lämnas orörd, så andra appar ser fortfarande dess ursprungliga taggar.</string>
-    <string name="local_music_permission">Blazify behöver behörighet att läsa ljudfiler</string>
+    <string name="edit_tags_note">Visas bara i Rymusix. Själva filen lämnas orörd, så andra appar ser fortfarande dess ursprungliga taggar.</string>
+    <string name="local_music_permission">Rymusix behöver behörighet att läsa ljudfiler</string>
     <string name="blaze_greeting_default_name">Musikälskare</string>
-    <string name="star_on_github">Stjärnmärk Blazify på GitHub</string>
-    <string name="star_prompt_title">Trivs du med Blazify?</string>
+    <string name="star_on_github">Stjärnmärk Rymusix på GitHub</string>
+    <string name="star_prompt_title">Trivs du med Rymusix?</string>
     <string name="star_prompt_body">Den är gjord av en enda person och delas ut gratis, utan reklam och utan spårning. En stjärna på GitHub är det främsta sättet som andra hittar den på.</string>
     <string name="star_prompt_yes">Ge en stjärna</string>
     <string name="star_prompt_later">Senare</string>
@@ -1264,7 +1264,7 @@
     <string name="hint_backup">Exportera eller importera ditt bibliotek</string>
     <string name="hint_about">Version och utvecklare</string>
     <string name="hint_changelog">Nyheter i den här versionen</string>
-    <string name="hint_links">Hantera Blazify-länkar som standard</string>
+    <string name="hint_links">Hantera Rymusix-länkar som standard</string>
     <string name="hint_updater">Sök efter uppdateringar</string>
     <string name="player_theme">Spelartema</string>
     <string name="player_theme_desc">Välj en spelarlayout</string>
@@ -1323,7 +1323,7 @@
     <string name="offline_mix">Sparat på den här telefonen</string>
     <string name="offline_mix_empty">Ingen anslutning, och inga låtar sparade på den här telefonen än. Ladda ner låtar för att lyssna offline.</string>
     <string name="accounts_and_channels">Konton och kanaler</string>
-    <string name="accounts_restart_note">Blazify startar om med det du väljer, och dess spellistor och bibliotek hämtas in. Dina nedladdningar finns kvar.</string>
+    <string name="accounts_restart_note">Rymusix startar om med det du väljer, och dess spellistor och bibliotek hämtas in. Dina nedladdningar finns kvar.</string>
     <string name="accounts_channels_heading">Kanaler på det här kontot</string>
     <string name="accounts_other_heading">Andra konton</string>
     <string name="accounts_add_another">Lägg till ett konto till</string>
@@ -1338,7 +1338,7 @@
     <string name="accounts_sign_in_hint">Logga in med Google för dina spellistor och ditt bibliotek</string>
     <string name="accounts_tap_to_manage">Ditt konto, kanaler och synk</string>
     <string name="update_card_title">Uppdatering tillgänglig</string>
-    <string name="update_card_text">Blazify %1$s är redo att laddas ner</string>
+    <string name="update_card_text">Rymusix %1$s är redo att laddas ner</string>
     <string name="accounts_switching">Byter…</string>
     <string name="accounts_expired">Det kontot är utloggat. Lägg till det igen för att använda det.</string>
     <string name="mini_player_buttons">Knappar</string>
@@ -1348,7 +1348,7 @@
     <string name="festival_greeting_diwali">Glad Diwali</string>
     <string name="festival_wish_lights">Ljus, kärlek och musik till dig och dina nära</string>
     <string name="festival_touches">Högtidsdetaljer</string>
-    <string name="festival_touches_desc">En festlig Blazify-logotyp under stora högtider i ditt land. Tryck på den för att fira.</string>
+    <string name="festival_touches_desc">En festlig Rymusix-logotyp under stora högtider i ditt land. Tryck på den för att fira.</string>
     <string name="festival_greeting_christmas">God jul</string>
     <string name="festival_greeting_new_year">Gott nytt år</string>
     <string name="festival_greeting_music_day">Glad världsmusikdag</string>
@@ -1362,10 +1362,10 @@
     <string name="festival_turned_off">Festläget är av. Slå på det igen under Utseende och känsla › Hem.</string>
     <string name="artist_latest_release">Senaste släppet</string>
     <string name="artist_you_and">Du och %1$s</string>
-    <string name="star_prompt_title_short">Gillar du Blazify?</string>
+    <string name="star_prompt_title_short">Gillar du Rymusix?</string>
     <string name="star_prompt_body_short">En stjärna på GitHub hjälper andra att hitta den. Den är gratis och utan reklam.</string>
     <string name="star_prompt_already">Redan stjärnmärkt</string>
-    <string name="update_prompt_title">Blazify %s är här</string>
+    <string name="update_prompt_title">Rymusix %s är här</string>
     <string name="update_prompt_body">Nya funktioner och rättningar är klara. Din musik och ditt bibliotek förblir precis som de är.</string>
     <string name="update_prompt_update">Uppdatera</string>
     <string name="import_spotify_csv_tip">För hela listan, exportera den som en CSV-fil (Exportify gör det med din egen Spotify-inloggning) och använd sedan Inställningar › Säkerhetskopiera och återställ › Importera en CSV-spellista.</string>
@@ -1399,7 +1399,7 @@
     <string name="hint_whats_new">Nya funktioner, var och en med en kort demo</string>
     <string name="whats_new_title">Nyheter i %1$s</string>
     <string name="whats_new_section_new">Nytt i den här versionen</string>
-    <string name="whats_new_section_core">Det här kan Blazify</string>
+    <string name="whats_new_section_core">Det här kan Rymusix</string>
     <string name="whats_new_see_all">Visa alla funktioner</string>
     <string name="whats_new_see_fewer">Visa färre</string>
     <string name="whats_new_release_notes">Fullständig versionsinfo</string>
@@ -1452,7 +1452,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> spelar i takt med vänner</string>
     <string name="whats_new_core_together_desc">Dela en rumskod så hör alla samma låt i samma ögonblick.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Känn igen</annotation> låten som spelas omkring dig</string>
-    <string name="whats_new_core_recognition_desc">Tryck på ljudvågen i sökfältet så säger Blazify vilken låt det är.</string>
+    <string name="whats_new_core_recognition_desc">Tryck på ljudvågen i sökfältet så säger Rymusix vilken låt det är.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Din egen musik</annotation> spelas bredvid streaming</string>
     <string name="whats_new_core_local_music_desc">Musikfilerna på din telefon delar samma bibliotek, kö och spelare.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Utseende och känsla</annotation> ger appen ny stil</string>
@@ -1462,7 +1462,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Casta</annotation> till din tv</string>
     <string name="whats_new_core_cast_desc">Skicka musiken till en Chromecast eller Google TV från spelaren.</string>
     <string name="whats_new_import_title">Hämta spellistor från <annotation type="accent">vilken app som helst</annotation></string>
-    <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Blazify känner igen appen och hittar varje låt.</string>
+    <string name="whats_new_import_desc">Klistra in en länk från Spotify, Apple Music, YouTube Music, JioSaavn, Deezer eller Gaana. Rymusix känner igen appen och hittar varje låt.</string>
     <string name="wrapped_msg_1_tease">Jag hoppas verkligen att du inte blir besviken...</string>
     <string name="wrapped_msg_1_reveal">Det blir **%d minuter**. Bara uppvärmning?</string>
     <string name="wrapped_msg_2_tease">Känner vi oss för lite?</string>
@@ -1471,7 +1471,7 @@
     <string name="wrapped_msg_3_reveal">**%d minuter** är kort, gott och rakt på sak.</string>
     <string name="wrapped_msg_4_tease">Tystnad är guld, sägs det...</string>
     <string name="wrapped_msg_4_reveal">Men du föredrog **%d minuter** oväsen.</string>
-    <string name="wrapped_msg_5_tease">Det verkar som att du hittade Blazify nyligen...</string>
+    <string name="wrapped_msg_5_tease">Det verkar som att du hittade Rymusix nyligen...</string>
     <string name="wrapped_msg_5_reveal">Och du ägnade **%d minuter** åt låtarna.</string>
     <string name="wrapped_msg_6_tease">Du har ett liv utanför musiken.</string>
     <string name="wrapped_msg_6_reveal">**%d minuter** är en sund balans. Det respekterar vi.</string>

@@ -109,7 +109,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Sedam izgleda plejera</annotation> za odabir</string>
     <string name="whats_new_core_player_designs_desc">Klasični, Prsten, Cijela naslovnica, Ploča, Kaseta, Radio i Video Art, u bojama pjesme.</string>
     <string name="whats_new_import_title">Prenesite playliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
-    <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
+    <string name="whats_new_import_desc">Zalijepite vezu iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Rymusix prepoznaje aplikaciju i pronalazi svaku pjesmu.</string>
     <string name="import_spotify_reading">Čitam playlistu…</string>
     <string name="import_spotify_done">Pronađeno %1$d od %2$d pjesama.</string>
     <string name="import_spotify_missing">Nije pronađeno: %1$s</string>

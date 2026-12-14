@@ -60,7 +60,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Сем дызайнаў плэера</annotation> на выбар</string>
     <string name="whats_new_core_player_designs_desc">Класічны, Кольца, Уся вокладка, Пласцінка, Касета, Радыё і Video Art, у колерах песні.</string>
     <string name="whats_new_import_title">Пераносьце плэй-лісты з <annotation type="accent">любой праграмы</annotation></string>
-    <string name="whats_new_import_desc">Устаўце спасылку са Spotify, Apple Music, YouTube Music, JioSaavn, Deezer або Gaana. Blazify пазнае праграму і знойдзе кожную песню.</string>
+    <string name="whats_new_import_desc">Устаўце спасылку са Spotify, Apple Music, YouTube Music, JioSaavn, Deezer або Gaana. Rymusix пазнае праграму і знойдзе кожную песню.</string>
     <string name="import_spotify_reading">Чытаем плэй-ліст…</string>
     <string name="import_spotify_done">Знойдзена %1$d з %2$d песень.</string>
     <string name="import_spotify_missing">Не знойдзена: %1$s</string>

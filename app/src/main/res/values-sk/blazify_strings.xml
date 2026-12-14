@@ -180,7 +180,7 @@
     <string name="scrobble_delay_percent">Percentuálne oneskorenie Scrobble</string>
     <string name="scrobble_delay_minutes">Minúty oneskorenia Scrobble</string>
     <string name="last_fm_send_likes">Odoslať označenia Páči sa mi to/Nepáči sa mi to</string>
-    <string name="last_fm_send_likes_description">Piesne, ktoré sa mi páčia/nepáčia, sa mi páčia na Last.fm, keď sa mi páčia/nepáčia na Blazifye</string>
+    <string name="last_fm_send_likes_description">Piesne, ktoré sa mi páčia/nepáčia, sa mi páčia na Last.fm, keď sa mi páčia/nepáčia na Rymusixe</string>
     <string name="download_playlist_desc">Stiahnuť všetky skladby na počúvanie offline</string>
     <string name="remove_download_playlist_desc">Odstrániť všetky stiahnuté skladby z tohto playlistu</string>
     <string name="download_in_progress_desc">Prebieha sťahovanie</string>
@@ -251,10 +251,10 @@
     <string name="wrapped_total_artists_subtitle">Jedineční interpreti</string>
     <string name="wrapped_total_songs_title">Vypočuli ste si</string>
     <string name="wrapped_total_songs_subtitle">Jedinečné skladby</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">Je čas zistiť, čo ste počúvali</string>
     <string name="wrapped_intro_button">poďme!</string>
-    <string name="wrapped_logo_content_description">Blazify Logo</string>
+    <string name="wrapped_logo_content_description">Rymusix Logo</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">VAŠE WRAPPED JE HOTOVÉ!</string>
     <string name="wrapped_ready_subtitle">Je čas pozrieť sa, čo sa vám tento rok páčilo.</string>
@@ -441,7 +441,7 @@
     <string name="listenbrainz_get_token_desc">Otvorí stránku nastavení ListenBrainz</string>
     <string name="listenbrainz_forget">Zabudnúť tento token</string>
     <string name="listenbrainz_forget_desc">Zastaví odosielanie a odstráni token z tohto telefónu</string>
-    <string name="sponsorblock_desc">Využíva komunitné značky SponsorBlock na preskočenie rozprávania, titulkov a reklám sponzorov v hudobných videách. Blazify sa pýta len podľa niekoľkých znakov kódu, takže server sa nikdy nedozvie, čo počúvate.</string>
+    <string name="sponsorblock_desc">Využíva komunitné značky SponsorBlock na preskočenie rozprávania, titulkov a reklám sponzorov v hudobných videách. Rymusix sa pýta len podľa niekoľkých znakov kódu, takže server sa nikdy nedozvie, čo počúvate.</string>
     <string name="sponsorblock_categories">Čo preskakovať</string>
     <string name="sponsorblock_non_music">Všetko, čo nie je hudba</string>
     <string name="sponsorblock_sponsor">Reklamy sponzorov</string>
@@ -467,22 +467,22 @@
     <string name="export_option_save">Uložiť do Dokumentov</string>
     <string name="changelog">Zoznam zmien</string>
     <string name="changelog_empty">Nie je dostupný žiadny zoznam zmien</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Zobraziť na GitHube</string>
     <string name="genres">Žánre</string>
     <string name="all_genres">Všetky žánre</string>
     <string name="fewer_genres">Menej žánrov</string>
     <string name="developer_heading">O vývojárovi</string>
-    <string name="developer_role">Vyvíja Blazify z Káthmandu</string>
-    <string name="developer_role_short">Vývojár, Káthmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Hviezdička</string>
     <string name="update_check_idle">Klepnutím skontrolujete</string>
     <string name="update_check_running">Kontroluje sa…</string>
     <string name="update_check_latest">Máte najnovšiu verziu</string>
     <string name="update_check_available">Vyšla verzia %1$s. Klepnutím ju získate</string>
     <string name="update_check_failed">Nepodarilo sa skontrolovať. Klepnutím to skúste znova</string>
-    <string name="developer_bio">Blazify vyvíjam sám a otvorene. Začalo to tým, že som chcel hudobný prehrávač, ktorý vyzerá tak, ako by podľa mňa mal, a ľudia ma stále prosili o kópiu. Do každej verzie ide hlavne to, čo mi ľudia napíšu, že je pokazené alebo chýba.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Webová stránka</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Ďalšie moje aplikácie</string>
@@ -570,7 +570,7 @@
     <string name="reconnect">Znova pripojiť</string>
     <string name="no_recognition_history">Žiadna história rozpoznávania</string>
     <string name="live">NAŽIVO</string>
-    <string name="update_new_version">Blazify %s je k dispozícii</string>
+    <string name="update_new_version">Rymusix %s je k dispozícii</string>
     <string name="update_download">Stiahnuť</string>
     <string name="update_downloading">Sťahuje sa… %1$d%%</string>
     <string name="update_downloading_indeterminate">Sťahuje sa…</string>
@@ -578,10 +578,10 @@
     <string name="update_later">Neskôr</string>
     <string name="update_saved_to_downloads">Uložené do priečinka Stiahnuté ako %s</string>
     <string name="update_failed">Sťahovanie zlyhalo: %s</string>
-    <string name="update_allow_installs">Blazify potrebuje povolenie na inštaláciu aplikácií. Udeľte ho a potom znova stlačte Inštalovať.</string>
+    <string name="update_allow_installs">Rymusix potrebuje povolenie na inštaláciu aplikácií. Udeľte ho a potom znova stlačte Inštalovať.</string>
     <string name="update_allow_installs_button">Otvoriť nastavenia</string>
     <string name="update_uninstall_first_title">Najprv odinštalujte túto verziu</string>
-    <string name="update_uninstall_first_body">Táto zostava je podpísaná iným kľúčom, takže ju Android nenainštaluje cez aktuálnu. Stiahnutý súbor zostane v priečinku Stiahnuté a bude tam aj potom.\n\n1. Najprv zálohujte: Nastavenia → Zálohovanie a obnovenie → Zálohovať.\n2. Odinštalujte Blazify.\n3. Otvorte Stiahnuté a klepnite na %s.</string>
+    <string name="update_uninstall_first_body">Táto zostava je podpísaná iným kľúčom, takže ju Android nenainštaluje cez aktuálnu. Stiahnutý súbor zostane v priečinku Stiahnuté a bude tam aj potom.\n\n1. Najprv zálohujte: Nastavenia → Zálohovanie a obnovenie → Zálohovať.\n2. Odinštalujte Rymusix.\n3. Otvorte Stiahnuté a klepnite na %s.</string>
     <string name="update_open_downloads">Otvoriť Stiahnuté</string>
     <string name="update_no_download">Toto vydanie nemá priloženú zostavu na stiahnutie.</string>
     <string name="update_up_to_date">Máte najnovšiu verziu</string>
@@ -601,7 +601,7 @@
     <string name="lastfm_own_key">Váš kľúč Last.fm API</string>
     <string name="lastfm_own_key_set">Pridaný</string>
     <string name="lastfm_own_key_missing">Potrebný pred prihlásením</string>
-    <string name="lastfm_own_key_explain">Táto verzia Blazify nemá kľúč Last.fm. Vytvorte si bezplatný kľúč na Last.fm asi za dve minúty a potom sem vložte API kľúč a zdieľaný tajný kľúč.</string>
+    <string name="lastfm_own_key_explain">Táto verzia Rymusix nemá kľúč Last.fm. Vytvorte si bezplatný kľúč na Last.fm asi za dve minúty a potom sem vložte API kľúč a zdieľaný tajný kľúč.</string>
     <string name="lastfm_own_key_create">Vytvoriť kľúč na Last.fm</string>
     <string name="lastfm_api_key">API kľúč</string>
     <string name="lastfm_shared_secret">Zdieľaný tajný kľúč</string>
@@ -642,7 +642,7 @@
     <string name="plays">prehratí</string>
     <string name="casting_to">Prenáša sa do %s</string>
     <string name="progress_percent">Priebeh %s%%</string>
-    <string name="listening_to_blazify">Počúva Blazify</string>
+    <string name="listening_to_Rymusix">Počúva Rymusix</string>
     <string name="open">Otvoriť</string>
     <string name="failed_to_create_image">Obrázok sa nepodarilo vytvoriť: %s</string>
     <string name="copied_title">Názov skopírovaný</string>
@@ -650,7 +650,7 @@
     <string name="error_playing">Chyba prehrávania</string>
     <string name="failed_to_parse_proxy">Nepodarilo sa spracovať URL proxy servera</string>
     <string name="error_playback_failed">Prehrávanie zlyhalo</string>
-    <string name="error_age_restricted">Táto skladba má vekové obmedzenie a Blazify zatiaľ nedokáže prehrávať skladby s vekovým obmedzením.</string>
+    <string name="error_age_restricted">Táto skladba má vekové obmedzenie a Rymusix zatiaľ nedokáže prehrávať skladby s vekovým obmedzením.</string>
     <string name="error_job_cancelled">Video nie je dostupné na prehrávanie. Skúste to znova alebo preskočte na ďalšiu skladbu.</string>
     <string name="error_episode_save">Epizódu sa nepodarilo uložiť</string>
     <string name="error_episode_remove">Epizódu sa nepodarilo odstrániť</string>
@@ -659,13 +659,13 @@
     <string name="view_channel">Zobraziť kanál</string>
     <string name="album_art">Obal albumu</string>
     <string name="no_song_playing">Neprehráva sa žiadna skladba</string>
-    <string name="tap_to_open">Klepnutím otvoríte Blazify</string>
+    <string name="tap_to_open">Klepnutím otvoríte Rymusix</string>
     <string name="previous">Predchádzajúca</string>
     <string name="play_pause">Prehrať/pozastaviť</string>
     <string name="next">Ďalšia</string>
     <string name="like">Páči sa mi</string>
     <string name="not_playing">Neprehráva sa žiadna skladba</string>
-    <string name="tap_to_play">Klepnutím otvoríte Blazify</string>
+    <string name="tap_to_play">Klepnutím otvoríte Rymusix</string>
     <string name="widget_description">Miniaplikácia hudobného prehrávača s ovládaním prehrávania</string>
     <string name="turntable_widget_description">Okrúhla hudobná miniaplikácia s tlačidlami prehrávania a Páči sa mi</string>
     <string name="widget_music_player">Hudobný prehrávač</string>
@@ -697,7 +697,7 @@
     <string name="listen_together_disconnected">Odpojené</string>
     <string name="listen_together_connecting">Pripája sa…</string>
     <string name="listen_together_error">Chyba pripojenia</string>
-    <string name="listen_together_host_not_allowed">Tento server zatiaľ nedovoľuje Blazify hostiť miestnosti. Stále sa však môžete pripojiť do miestnosti, ktorú vytvoril niekto iný.</string>
+    <string name="listen_together_host_not_allowed">Tento server zatiaľ nedovoľuje Rymusix hostiť miestnosti. Stále sa však môžete pripojiť do miestnosti, ktorú vytvoril niekto iný.</string>
     <string name="listen_together_create_room">Vytvoriť miestnosť</string>
     <string name="listen_together_create_room_desc">Vytvorte miestnosť a zdieľajte kód s priateľmi</string>
     <string name="listen_together_join_room">Pripojiť sa do miestnosti</string>
@@ -807,7 +807,7 @@
     <string name="together_up_next">Ďalej v poradí: %d</string>
     <string name="together_suggested_by">Navrhol(a) %s</string>
     <string name="together_share_invite">Zdieľať</string>
-    <string name="together_invite_text">Počúvajte so mnou v Blazify. Miestnosť %1$s: %2$s</string>
+    <string name="together_invite_text">Počúvajte so mnou v Rymusix. Miestnosť %1$s: %2$s</string>
     <string name="together_qr">QR kód</string>
     <string name="together_scan_to_join">Naskenujte a pripojte sa</string>
     <string name="together_scan_desc">Namierte fotoaparát telefónu na tento kód a otvorte pozvánku.</string>
@@ -857,7 +857,7 @@
     <string name="crash_description">Vyskytla sa neočakávaná chyba. Zdieľajte prosím správu o páde, aby sme mohli problém opraviť</string>
     <string name="crash_share_logs">Zdieľať záznamy</string>
     <string name="crash_share_title">Zdieľať správu o páde</string>
-    <string name="crash_report_subject">Správa o páde Blazify</string>
+    <string name="crash_report_subject">Správa o páde Rymusix</string>
     <string name="crash_close">Zatvoriť</string>
     <string name="crash_no_log">Nie je dostupný žiadny záznam o páde</string>
     <string name="palette_dynamic">Dynamická</string>
@@ -908,7 +908,7 @@
     <string name="clear_recognition_history_confirm">Naozaj chcete vymazať celú históriu rozpoznávania?</string>
     <string name="delete_from_history">Odstrániť z histórie</string>
     <string name="re_listen">Vypočuť znova</string>
-    <string name="play_on_app">Prehrať v Blazify</string>
+    <string name="play_on_app">Prehrať v Rymusix</string>
     <string name="qs_tile_music_recognizer">Rozpoznať hudbu</string>
     <string name="recognition_notification_channel_name">Rozpoznávanie hudby</string>
     <string name="recognition_notification_channel_desc">Zobrazí upozornenie počas rozpoznávania skladby z rýchlych nastavení</string>
@@ -916,7 +916,7 @@
     <string name="recognition_notification_processing">Rozpoznáva sa…</string>
     <string name="recognition_notification_no_match">Nenašla sa zhoda</string>
     <string name="recognition_notification_failed">Rozpoznanie zlyhalo</string>
-    <string name="listen_on_blazify">Počúvať v Blazify</string>
+    <string name="listen_on_Rymusix">Počúvať v Rymusix</string>
     <string name="map_csv_columns">Priradiť stĺpce CSV</string>
     <string name="first_row_is_header">Prvý riadok je hlavička</string>
     <string name="artist_name_column">Stĺpec s interpretom</string>
@@ -928,7 +928,7 @@
     <string name="recently_converted">Nedávno prevedené</string>
     <string name="column_label">Stĺpec %d</string>
     <string name="discord_connect_description">Prihláste sa cez Discord a zdieľajte, čo práve počúvate</string>
-    <string name="discord_information_warning">Blazify na zdieľanie toho, čo počúvate, používa verejné rozhrania Discord OAuth2 a Gateway. Autorizácia prebieha cez lokálnu reláciu prehliadača, ktorá sa po získaní kódu sama zatvorí, a nič sa neodosiela na servery tretích strán. Váš token je uložený v tomto zariadení v šifrovaných nastaveniach a nikdy sa nezdieľa. Blazify sa na zverejnenie vašej aktivity pripája priamo k wss://gateway.discord.gg a žiada iba minimálny potrebný rozsah (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix na zdieľanie toho, čo počúvate, používa verejné rozhrania Discord OAuth2 a Gateway. Autorizácia prebieha cez lokálnu reláciu prehliadača, ktorá sa po získaní kódu sama zatvorí, a nič sa neodosiela na servery tretích strán. Váš token je uložený v tomto zariadení v šifrovaných nastaveniach a nikdy sa nezdieľa. Rymusix sa na zverejnenie vašej aktivity pripája priamo k wss://gateway.discord.gg a žiada iba minimálny potrebný rozsah (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Pripája sa k Discordu…</string>
     <string name="discord_status_reconnecting">Znova sa pripája k Discordu…</string>
     <string name="discord_status_connected">Pripojené</string>
@@ -996,7 +996,7 @@
     <string name="jump_to_playing">Prejsť na prehrávanú</string>
     <string name="share_playlist">Zdieľať playlist</string>
     <string name="share_playlist_ways">Odkaz alebo štvorec na naskenovanie fotoaparátom</string>
-    <string name="share_playlist_hint">Ktokoľvek s Blazify ho môže otvoriť a ponechať si playlist. Skladby sú priamo v odkaze, nejdú cez žiadnu webovú stránku.</string>
+    <string name="share_playlist_hint">Ktokoľvek s Rymusix ho môže otvoriť a ponechať si playlist. Skladby sú priamo v odkaze, nejdú cez žiadnu webovú stránku.</string>
     <string name="shared_playlist_title">Ponechať tento playlist?</string>
     <string name="shared_playlist_kept">Ponechaných %1$d z %2$d skladieb</string>
     <string name="shared_playlist_failed">Tento playlist sa nepodarilo ponechať</string>
@@ -1040,7 +1040,7 @@
     <string name="like_what_i_do">Páči sa vám, čo robím?</string>
     <string name="buy_mo_a_coffee">Kúpte mi kávu!</string>
     <string name="community_and_info">Komunita a informácie</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Chcete prehrať ich obľúbenú skladbu?</string>
     <string name="yeah">Áno!</string>
     <string name="stands_with_palestine">Tento projekt stojí na strane Palestíny 🇵🇸</string>
@@ -1154,11 +1154,11 @@
     <string name="downloads">Stiahnuté</string>
     <string name="no_recently_played">Zatiaľ žiadne nedávno prehrávané skladby.</string>
     <string name="no_recommendations">Zatiaľ žiadne odporúčania.</string>
-    <string name="about_developer_role">Vývojár</string>
-    <string name="about_me_body">Som Rajendra Pandey, nezávislý vývojár aplikácií z Nepálu, ktorý rád mení nápady na vyladené každodenné zážitky. Blazify je môj pohľad na streamovanie hudby: rýchle, krásne a osobné, vytvorené od základov v Kotline a Jetpack Compose. Záleží mi na drobnostiach, vďaka ktorým pôsobí aplikácia ľahko, a neustále ju vylepšujem. Ďakujem, že ste tu a že moja práca môže byť súčasťou vášho dňa.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Kúpte mi kávu</string>
     <string name="coffee_dialog_subtitle">Naskenujte kód a podporte Blazify</string>
-    <string name="made_with_love">Vytvoril s ❤️ Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Slobodný softvér s otvoreným kódom pod licenciou GPL-3.0</string>
     <string name="arrange">Usporiadať</string>
     <string name="created_by_you">Vytvorené vami</string>
@@ -1213,17 +1213,17 @@
     <string name="local_music_kb">%1$d kB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Upraviť podrobnosti</string>
-    <string name="edit_tags_desc">Zmeniť názov, interpreta alebo album zobrazený v Blazify</string>
+    <string name="edit_tags_desc">Zmeniť názov, interpreta alebo album zobrazený v Rymusix</string>
     <string name="edit_tags_title">Názov</string>
     <string name="edit_tags_artist">Interpret</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Uložiť</string>
     <string name="edit_tags_reset">Použiť značky zo súboru</string>
-    <string name="edit_tags_note">Zobrazuje sa iba v Blazify. Samotný súbor zostane nezmenený, takže ostatné aplikácie stále vidia jeho pôvodné značky.</string>
-    <string name="local_music_permission">Blazify potrebuje povolenie na čítanie zvukových súborov</string>
+    <string name="edit_tags_note">Zobrazuje sa iba v Rymusix. Samotný súbor zostane nezmenený, takže ostatné aplikácie stále vidia jeho pôvodné značky.</string>
+    <string name="local_music_permission">Rymusix potrebuje povolenie na čítanie zvukových súborov</string>
     <string name="blaze_greeting_default_name">Milovník hudby</string>
-    <string name="star_on_github">Dajte Blazify hviezdičku na GitHube</string>
-    <string name="star_prompt_title">Darí sa vám s Blazify?</string>
+    <string name="star_on_github">Dajte Rymusix hviezdičku na GitHube</string>
+    <string name="star_prompt_title">Darí sa vám s Rymusix?</string>
     <string name="star_prompt_body">Vytvára ho jeden človek a rozdáva ho zadarmo, bez reklám a bez sledovania. Hviezdička na GitHube je hlavný spôsob, ako ho nájdu ďalší ľudia.</string>
     <string name="star_prompt_yes">Dať hviezdičku</string>
     <string name="star_prompt_later">Neskôr</string>
@@ -1280,7 +1280,7 @@
     <string name="hint_backup">Exportujte alebo importujte knižnicu</string>
     <string name="hint_about">Verzia a vývojár</string>
     <string name="hint_changelog">Čo je nové v tejto verzii</string>
-    <string name="hint_links">Predvolene otvárať odkazy Blazify</string>
+    <string name="hint_links">Predvolene otvárať odkazy Rymusix</string>
     <string name="hint_updater">Skontrolovať aktualizácie</string>
     <string name="player_theme">Téma prehrávača</string>
     <string name="player_theme_desc">Vyberte rozloženie prehrávača</string>
@@ -1339,7 +1339,7 @@
     <string name="offline_mix">Uložené v tomto telefóne</string>
     <string name="offline_mix_empty">Žiadne pripojenie a v tomto telefóne zatiaľ nie sú uložené žiadne skladby. Stiahnite si skladby na počúvanie offline.</string>
     <string name="accounts_and_channels">Účty a kanály</string>
-    <string name="accounts_restart_note">Blazify sa reštartuje s účtom, ktorý vyberiete, a načítajú sa jeho playlisty a knižnica. Vaše stiahnuté súbory zostanú.</string>
+    <string name="accounts_restart_note">Rymusix sa reštartuje s účtom, ktorý vyberiete, a načítajú sa jeho playlisty a knižnica. Vaše stiahnuté súbory zostanú.</string>
     <string name="accounts_channels_heading">Kanály v tomto účte</string>
     <string name="accounts_other_heading">Ďalšie účty</string>
     <string name="accounts_add_another">Pridať ďalší účet</string>
@@ -1354,7 +1354,7 @@
     <string name="accounts_sign_in_hint">Prihláste sa cez Google a získajte svoje playlisty a knižnicu</string>
     <string name="accounts_tap_to_manage">Váš účet, kanály a synchronizácia</string>
     <string name="update_card_title">Aktualizácia je k dispozícii</string>
-    <string name="update_card_text">Blazify %1$s je pripravené na stiahnutie</string>
+    <string name="update_card_text">Rymusix %1$s je pripravené na stiahnutie</string>
     <string name="accounts_switching">Prepína sa…</string>
     <string name="accounts_expired">Tento účet je odhlásený. Ak ho chcete používať, pridajte ho znova.</string>
     <string name="mini_player_buttons">Tlačidlá</string>
@@ -1364,7 +1364,7 @@
     <string name="festival_greeting_diwali">Šťastný Diwali</string>
     <string name="festival_wish_lights">Svetlo, lásku a hudbu vám a vašim blízkym</string>
     <string name="festival_touches">Sviatočné prvky</string>
-    <string name="festival_touches_desc">Sviatočné logo Blazify počas hlavných sviatkov vo vašej krajine. Klepnite naň a oslávte to.</string>
+    <string name="festival_touches_desc">Sviatočné logo Rymusix počas hlavných sviatkov vo vašej krajine. Klepnite naň a oslávte to.</string>
     <string name="festival_greeting_christmas">Veselé Vianoce</string>
     <string name="festival_greeting_new_year">Šťastný nový rok</string>
     <string name="festival_greeting_music_day">Šťastný Svetový deň hudby</string>
@@ -1378,10 +1378,10 @@
     <string name="festival_turned_off">Sviatočný režim je vypnutý. Znova ho zapnete vo Vzhľad a dojem › Domov.</string>
     <string name="artist_latest_release">Najnovšie vydanie</string>
     <string name="artist_you_and">Vy a %1$s</string>
-    <string name="star_prompt_title_short">Páči sa vám Blazify?</string>
+    <string name="star_prompt_title_short">Páči sa vám Rymusix?</string>
     <string name="star_prompt_body_short">Hviezdička na GitHube pomôže ostatným nájsť ho. Je zadarmo a bez reklám.</string>
     <string name="star_prompt_already">Hviezdičku už som dal(a)</string>
-    <string name="update_prompt_title">Blazify %s je tu</string>
+    <string name="update_prompt_title">Rymusix %s je tu</string>
     <string name="update_prompt_body">Nové funkcie a opravy sú pripravené. Vaša hudba a knižnica zostanú presne také, aké sú.</string>
     <string name="update_prompt_update">Aktualizovať</string>
     <string name="import_spotify_csv_tip">Ak chcete celý zoznam, exportujte ho ako súbor CSV (Exportify to urobí s vaším vlastným prihlásením do Spotify) a potom použite Nastavenia › Zálohovanie a obnovenie › Importovať playlist CSV.</string>
@@ -1415,7 +1415,7 @@
     <string name="hint_whats_new">Nové funkcie, každá s krátkou ukážkou</string>
     <string name="whats_new_title">Čo je nové vo verzii %1$s</string>
     <string name="whats_new_section_new">Novinky v tejto verzii</string>
-    <string name="whats_new_section_core">Čo Blazify dokáže</string>
+    <string name="whats_new_section_core">Čo Rymusix dokáže</string>
     <string name="whats_new_see_all">Zobraziť všetky funkcie</string>
     <string name="whats_new_see_fewer">Zobraziť menej</string>
     <string name="whats_new_release_notes">Úplné poznámky k vydaniu</string>
@@ -1468,7 +1468,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> hrá synchronizovane s priateľmi</string>
     <string name="whats_new_core_together_desc">Zdieľajte kód miestnosti a všetci počujú tú istú skladbu v tom istom okamihu.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Rozpoznajte</annotation> skladbu, ktorá hrá okolo vás</string>
-    <string name="whats_new_core_recognition_desc">Klepnite na zvukovú vlnu vo vyhľadávacom paneli a Blazify skladbu pomenuje.</string>
+    <string name="whats_new_core_recognition_desc">Klepnite na zvukovú vlnu vo vyhľadávacom paneli a Rymusix skladbu pomenuje.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Vaša vlastná hudba</annotation> hrá popri streamovaní</string>
     <string name="whats_new_core_local_music_desc">Hudobné súbory v telefóne zdieľajú tú istú knižnicu, front aj prehrávač.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Vzhľad a dojem</annotation> zmení štýl aplikácie</string>
@@ -1478,7 +1478,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Prenášajte</annotation> do televízora</string>
     <string name="whats_new_core_cast_desc">Pošlite hudbu z prehrávača do Chromecastu alebo Google TV.</string>
     <string name="whats_new_import_title">Preneste playlisty z <annotation type="accent">akejkoľvek aplikácie</annotation></string>
-    <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana. Blazify spozná aplikáciu a nájde každú skladbu.</string>
+    <string name="whats_new_import_desc">Vložte odkaz zo Spotify, Apple Music, YouTube Music, JioSaavn, Deezer alebo Gaana. Rymusix spozná aplikáciu a nájde každú skladbu.</string>
     <string name="wrapped_msg_1_tease">Naozaj dúfam, že nebudete sklamaní...</string>
     <string name="wrapped_msg_1_reveal">To je **%d minút**. Len sa rozohrievate?</string>
     <string name="wrapped_msg_2_tease">Zatiaľ len skúmate terén?</string>
@@ -1487,7 +1487,7 @@
     <string name="wrapped_msg_3_reveal">**%d minút** je krátko, sladko a k veci.</string>
     <string name="wrapped_msg_4_tease">Mlčať je zlato, hovorí sa...</string>
     <string name="wrapped_msg_4_reveal">Ale vy ste uprednostnili **%d minút** hluku.</string>
-    <string name="wrapped_msg_5_tease">Zdá sa, že ste Blazify objavili len nedávno...</string>
+    <string name="wrapped_msg_5_tease">Zdá sa, že ste Rymusix objavili len nedávno...</string>
     <string name="wrapped_msg_5_reveal">A hudbe ste venovali **%d minút**.</string>
     <string name="wrapped_msg_6_tease">Máte život aj mimo hudby.</string>
     <string name="wrapped_msg_6_reveal">**%d minút** je zdravá rovnováha. To rešpektujeme.</string>

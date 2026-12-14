@@ -7,7 +7,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Septiņi atskaņotāja dizaini</annotation>, no kuriem izvēlēties</string>
     <string name="whats_new_core_player_designs_desc">Klasisks, Gredzens, Pilns vāciņš, Plate, Kasete, Radio un Video Art, dziesmas krāsās.</string>
     <string name="whats_new_import_title">Pārnesiet sarakstus no <annotation type="accent">jebkuras lietotnes</annotation></string>
-    <string name="whats_new_import_desc">Ielīmējiet saiti no Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vai Gaana. Blazify atpazīst lietotni un atrod katru dziesmu.</string>
+    <string name="whats_new_import_desc">Ielīmējiet saiti no Spotify, Apple Music, YouTube Music, JioSaavn, Deezer vai Gaana. Rymusix atpazīst lietotni un atrod katru dziesmu.</string>
     <string name="import_spotify_reading">Nolasa sarakstu…</string>
     <string name="import_spotify_done">Atrastas %1$d no %2$d dziesmām.</string>
     <string name="import_spotify_missing">Nav atrasts: %1$s</string>

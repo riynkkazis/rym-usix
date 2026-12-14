@@ -22,7 +22,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">ការរចនាកម្មវិធីចាក់ប្រាំពីរ</annotation>សម្រាប់ជ្រើសរើស</string>
     <string name="whats_new_core_player_designs_desc">បុរាណ ចិញ្ចៀន រូបភាពពេញ ថាស កាសែត វិទ្យុ និង Video Art ដែលមានពណ៌តាមបទចម្រៀង។</string>
     <string name="whats_new_import_title">នាំបញ្ជីចាក់មកពី<annotation type="accent">កម្មវិធីណាក៏បាន</annotation></string>
-    <string name="whats_new_import_desc">បិទភ្ជាប់តំណពី Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ឬ Gaana។ Blazify ស្គាល់កម្មវិធី ហើយរកឃើញបទចម្រៀងគ្រប់បទ។</string>
+    <string name="whats_new_import_desc">បិទភ្ជាប់តំណពី Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ឬ Gaana។ Rymusix ស្គាល់កម្មវិធី ហើយរកឃើញបទចម្រៀងគ្រប់បទ។</string>
     <string name="import_spotify_reading">កំពុងអានបញ្ជីចាក់…</string>
     <string name="import_spotify_done">រកឃើញ %1$d នៃ %2$d បទ។</string>
     <string name="import_spotify_missing">រកមិនឃើញ៖ %1$s</string>

@@ -142,7 +142,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Seitse pleierikujundust</annotation> valikus</string>
     <string name="whats_new_core_player_designs_desc">Klassikaline, Rõngas, Täiskaanepilt, Vinüülplaat, Kassett, Raadio ja Video Art, loo värvides.</string>
     <string name="whats_new_import_title">Too esitusloendid <annotation type="accent">mis tahes rakendusest</annotation></string>
-    <string name="whats_new_import_desc">Kleebi link ühest neist: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer või Gaana. Blazify tunneb rakenduse ära ja leiab iga loo.</string>
+    <string name="whats_new_import_desc">Kleebi link ühest neist: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer või Gaana. Rymusix tunneb rakenduse ära ja leiab iga loo.</string>
     <string name="import_spotify_reading">Esitusloendi lugemine…</string>
     <string name="import_spotify_done">Leiti %1$d lugu %2$d-st.</string>
     <string name="import_spotify_missing">Ei leitud: %1$s</string>

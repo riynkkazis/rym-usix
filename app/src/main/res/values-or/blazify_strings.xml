@@ -26,7 +26,7 @@
     <string name="whats_new_core_player_designs_title">ବାଛିବା ପାଇଁ <annotation type="accent">ସାତଟି ପ୍ଲେୟାର ଡିଜାଇନ୍</annotation></string>
     <string name="whats_new_core_player_designs_desc">କ୍ଲାସିକ୍, ରିଙ୍ଗ, ଫୁଲ୍ ଆର୍ଟ, ରେକର୍ଡ, କ୍ୟାସେଟ୍, ରେଡିଓ ଓ ଭିଡିଓ ଆର୍ଟ, ଗୀତର ରଙ୍ଗରେ।</string>
     <string name="whats_new_import_title"><annotation type="accent">ଯେକୌଣସି ଆପ</annotation> ରୁ ପ୍ଲେଲିଷ୍ଟ ଆଣନ୍ତୁ</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer କିମ୍ବା Gaana ର ଲିଙ୍କ ପେଷ୍ଟ କରନ୍ତୁ। Blazify ଆପକୁ ଚିହ୍ନିନିଏ ଏବଂ ପ୍ରତ୍ୟେକ ଗୀତ ଖୋଜିଦିଏ।</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer କିମ୍ବା Gaana ର ଲିଙ୍କ ପେଷ୍ଟ କରନ୍ତୁ। Rymusix ଆପକୁ ଚିହ୍ନିନିଏ ଏବଂ ପ୍ରତ୍ୟେକ ଗୀତ ଖୋଜିଦିଏ।</string>
     <string name="import_spotify_reading">ପ୍ଲେଲିଷ୍ଟ ପଢ଼ୁଛି…</string>
     <string name="import_spotify_done">%2$d ଗୀତ ମଧ୍ୟରୁ %1$d ମିଳିଲା।</string>
     <string name="import_spotify_missing">ମିଳିଲା ନାହିଁ: %1$s</string>

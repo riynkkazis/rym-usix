@@ -270,7 +270,7 @@
     <string name="listenbrainz_get_token_desc">Otvara stranicu ListenBrainz podešavanja</string>
     <string name="listenbrainz_forget">Zaboravi ovaj token</string>
     <string name="listenbrainz_forget_desc">Zaustavlja slanje i uklanja token sa ovog telefona</string>
-    <string name="sponsorblock_desc">Koristi oznake zajednice SponsorBlock da preskoči priču, odjavnu špicu i sponzorske delove u muzičkim spotovima. Blazify pita samo po nekoliko znakova koda, tako da server nikad ne sazna šta slušaš.</string>
+    <string name="sponsorblock_desc">Koristi oznake zajednice SponsorBlock da preskoči priču, odjavnu špicu i sponzorske delove u muzičkim spotovima. Rymusix pita samo po nekoliko znakova koda, tako da server nikad ne sazna šta slušaš.</string>
     <string name="sponsorblock_categories">Šta preskočiti</string>
     <string name="sponsorblock_non_music">Sve što nije muzika</string>
     <string name="sponsorblock_sponsor">Sponzorski delovi</string>
@@ -309,22 +309,22 @@
     <string name="release_notes">Beleške o izdanju</string>
     <string name="changelog">Spisak izmena</string>
     <string name="changelog_empty">Nema dostupnih spiskova izmena</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Pogledaj na GitHub-u</string>
     <string name="genres">Žanrovi</string>
     <string name="all_genres">Svi žanrovi</string>
     <string name="fewer_genres">Manje žanrova</string>
     <string name="developer_heading">Upoznaj programera</string>
-    <string name="developer_role">Pravi Blazify, iz Katmandua</string>
-    <string name="developer_role_short">Programer, Katmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Zvezdica</string>
     <string name="update_check_idle">Dodirni za proveru</string>
     <string name="update_check_running">Proveravam…</string>
     <string name="update_check_latest">Imaš najnoviju verziju</string>
     <string name="update_check_available">Izašla je verzija %1$s. Dodirni da je preuzmeš</string>
     <string name="update_check_failed">Provera nije uspela. Dodirni da pokušaš ponovo</string>
-    <string name="developer_bio">Blazify pravim sam, javno. Počelo je zato što sam želeo muzički plejer koji izgleda onako kako mislim da treba, a ljudi su me stalno pitali za kopiju. Šta ulazi u svaku verziju uglavnom zavisi od toga šta mi ljudi kažu da ne radi ili nedostaje.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Veb-sajt</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Još mojih aplikacija</string>
@@ -468,7 +468,7 @@
     <string name="update_available_title">Dostupno je ažuriranje</string>
     <string name="update_channel_name">Ažuriranja aplikacije</string>
     <string name="update_channel_desc">Obaveštenja o novim verzijama aplikacije</string>
-    <string name="update_new_version">Blazify %s je dostupan</string>
+    <string name="update_new_version">Rymusix %s je dostupan</string>
     <string name="update_download">Preuzmi</string>
     <string name="update_downloading">Preuzimam… %1$d%%</string>
     <string name="update_downloading_indeterminate">Preuzimam…</string>
@@ -476,10 +476,10 @@
     <string name="update_later">Kasnije</string>
     <string name="update_saved_to_downloads">Sačuvano u Preuzimanja kao %s</string>
     <string name="update_failed">Preuzimanje nije uspelo: %s</string>
-    <string name="update_allow_installs">Blazify-u je potrebna dozvola za instaliranje aplikacija. Daj je, pa ponovo pritisni Instaliraj.</string>
+    <string name="update_allow_installs">Rymusix-u je potrebna dozvola za instaliranje aplikacija. Daj je, pa ponovo pritisni Instaliraj.</string>
     <string name="update_allow_installs_button">Otvori podešavanja</string>
     <string name="update_uninstall_first_title">Prvo deinstaliraj ovu verziju</string>
-    <string name="update_uninstall_first_body">Ovo izdanje je potpisano drugim ključem, pa ga Android neće instalirati preko trenutnog. Preuzeta datoteka ostaje u fascikli Preuzimanja i biće tu i posle.\n\n1. Prvo napravi rezervnu kopiju: Podešavanja → Rezervne kopije i vraćanje → Rezervna kopija.\n2. Deinstaliraj Blazify.\n3. Otvori Preuzimanja i dodirni %s.</string>
+    <string name="update_uninstall_first_body">Ovo izdanje je potpisano drugim ključem, pa ga Android neće instalirati preko trenutnog. Preuzeta datoteka ostaje u fascikli Preuzimanja i biće tu i posle.\n\n1. Prvo napravi rezervnu kopiju: Podešavanja → Rezervne kopije i vraćanje → Rezervna kopija.\n2. Deinstaliraj Rymusix.\n3. Otvori Preuzimanja i dodirni %s.</string>
     <string name="update_open_downloads">Otvori Preuzimanja</string>
     <string name="update_no_download">Uz ovo izdanje nije priložena datoteka za preuzimanje.</string>
     <string name="update_up_to_date">Imaš najnoviju verziju</string>
@@ -502,7 +502,7 @@
     <string name="enable_scrobbling">Omogući skroblovanje</string>
     <string name="lastfm_now_playing">Šalji status „Trenutno svira“</string>
     <string name="last_fm_send_likes">Sinhronizuj omiljene</string>
-    <string name="last_fm_send_likes_description">Označi ili ukloni pesme kao omiljene na Last.fm-u kada ih lajkuješ ili ukloniš lajk u Blazify-u</string>
+    <string name="last_fm_send_likes_description">Označi ili ukloni pesme kao omiljene na Last.fm-u kada ih lajkuješ ili ukloniš lajk u Rymusix-u</string>
     <string name="logging_in">Prijavljujem se…</string>
     <string name="japanese_dict_title">Rečnik čitanja japanskog</string>
     <string name="japanese_dict_needed">Preuzmi ga da bi se japanski tekstovi prikazivali latinicom (%1$d MB, jednom)</string>
@@ -515,7 +515,7 @@
     <string name="lastfm_own_key">Tvoj Last.fm API ključ</string>
     <string name="lastfm_own_key_set">Dodat</string>
     <string name="lastfm_own_key_missing">Potreban pre prijave</string>
-    <string name="lastfm_own_key_explain">Ova verzija Blazify-a dolazi bez Last.fm ključa. Napravi besplatan na Last.fm-u za oko dva minuta, pa ovde nalepi API ključ i deljenu tajnu.</string>
+    <string name="lastfm_own_key_explain">Ova verzija Rymusix-a dolazi bez Last.fm ključa. Napravi besplatan na Last.fm-u za oko dva minuta, pa ovde nalepi API ključ i deljenu tajnu.</string>
     <string name="lastfm_own_key_create">Napravi ključ na Last.fm-u</string>
     <string name="lastfm_api_key">API ključ</string>
     <string name="lastfm_shared_secret">Deljena tajna</string>
@@ -582,10 +582,10 @@
     <string name="wrapped_total_artists_subtitle">različitih izvođača!</string>
     <string name="wrapped_total_songs_title">Slušao si</string>
     <string name="wrapped_total_songs_subtitle">različitih pesama!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">vreme je da vidiš šta si slušao cele ove godine…</string>
     <string name="wrapped_intro_button">idemo!</string>
-    <string name="wrapped_logo_content_description">Blazify logotip</string>
+    <string name="wrapped_logo_content_description">Rymusix logotip</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">TVOJ WRAPPED JE SPREMAN!</string>
     <string name="wrapped_ready_subtitle">Vreme je da vidiš šta si voleo cele ove godine…</string>
@@ -627,7 +627,7 @@
     <string name="plays">puštanja</string>
     <string name="casting_to">Prebacuje se na %s</string>
     <string name="progress_percent">Napredak %s%%</string>
-    <string name="listening_to_blazify">Sluša Blazify</string>
+    <string name="listening_to_Rymusix">Sluša Rymusix</string>
     <string name="open">Otvori</string>
     <string name="failed_to_create_image">Pravljenje slike nije uspelo: %s</string>
     <string name="copied_title">Naslov je kopiran</string>
@@ -635,7 +635,7 @@
     <string name="error_playing">Greška pri reprodukciji</string>
     <string name="failed_to_parse_proxy">Čitanje URL-a proksija nije uspelo</string>
     <string name="error_playback_failed">Reprodukcija nije uspela</string>
-    <string name="error_age_restricted">Ova pesma ima starosno ograničenje, a Blazify još ne može da pušta takve pesme.</string>
+    <string name="error_age_restricted">Ova pesma ima starosno ograničenje, a Rymusix još ne može da pušta takve pesme.</string>
     <string name="error_job_cancelled">Video nije dostupan za reprodukciju. Pokušaj ponovo ili pređi na sledeću pesmu.</string>
     <string name="error_episode_save">Čuvanje epizode nije uspelo</string>
     <string name="error_episode_remove">Uklanjanje epizode nije uspelo</string>
@@ -644,13 +644,13 @@
     <string name="view_channel">Pogledaj kanal</string>
     <string name="album_art">Omot albuma</string>
     <string name="no_song_playing">Nijedna pesma ne svira</string>
-    <string name="tap_to_open">Dodirni da otvoriš Blazify</string>
+    <string name="tap_to_open">Dodirni da otvoriš Rymusix</string>
     <string name="previous">Prethodna</string>
     <string name="play_pause">Pusti/Pauziraj</string>
     <string name="next">Sledeća</string>
     <string name="like">Lajkuj</string>
     <string name="not_playing">Nijedna pesma ne svira</string>
-    <string name="tap_to_play">Dodirni da otvoriš Blazify</string>
+    <string name="tap_to_play">Dodirni da otvoriš Rymusix</string>
     <string name="widget_description">Vidžet muzičkog plejera sa kontrolama reprodukcije</string>
     <string name="turntable_widget_description">Okrugli muzički vidžet sa dugmadima za puštanje i lajk</string>
     <string name="widget_music_player">Muzički plejer</string>
@@ -682,7 +682,7 @@
     <string name="listen_together_disconnected">Veza prekinuta</string>
     <string name="listen_together_connecting">Povezujem se…</string>
     <string name="listen_together_error">Greška u vezi</string>
-    <string name="listen_together_host_not_allowed">Ovaj server još ne dozvoljava Blazify-u da bude domaćin sobe. I dalje možeš ući u sobu koju je neko drugi napravio.</string>
+    <string name="listen_together_host_not_allowed">Ovaj server još ne dozvoljava Rymusix-u da bude domaćin sobe. I dalje možeš ući u sobu koju je neko drugi napravio.</string>
     <string name="listen_together_create_room">Napravi sobu</string>
     <string name="listen_together_create_room_desc">Napravi sobu i podeli kod sa prijateljima</string>
     <string name="listen_together_join_room">Uđi u sobu</string>
@@ -792,7 +792,7 @@
     <string name="together_up_next">Sledeće u redu: %d</string>
     <string name="together_suggested_by">Predložio/la %s</string>
     <string name="together_share_invite">Podeli</string>
-    <string name="together_invite_text">Slušaj sa mnom na Blazify-u. Soba %1$s: %2$s</string>
+    <string name="together_invite_text">Slušaj sa mnom na Rymusix-u. Soba %1$s: %2$s</string>
     <string name="together_qr">QR kod</string>
     <string name="together_scan_to_join">Skeniraj za ulazak</string>
     <string name="together_scan_desc">Usmeri kameru telefona ka ovom kodu da otvoriš poziv.</string>
@@ -842,7 +842,7 @@
     <string name="crash_description">Došlo je do neočekivane greške. Podeli izveštaj o padu da nam pomogneš da rešimo problem</string>
     <string name="crash_share_logs">Podeli zapise</string>
     <string name="crash_share_title">Podeli izveštaj o padu</string>
-    <string name="crash_report_subject">Blazify izveštaj o padu</string>
+    <string name="crash_report_subject">Rymusix izveštaj o padu</string>
     <string name="crash_close">Zatvori</string>
     <string name="crash_no_log">Nema dostupnog zapisa o padu</string>
     <string name="palette_dynamic">Dinamička</string>
@@ -893,7 +893,7 @@
     <string name="clear_recognition_history_confirm">Da li sigurno želiš da obrišeš svu istoriju prepoznavanja?</string>
     <string name="delete_from_history">Obriši iz istorije</string>
     <string name="re_listen">Slušaj ponovo</string>
-    <string name="play_on_app">Pusti na Blazify-u</string>
+    <string name="play_on_app">Pusti na Rymusix-u</string>
     <string name="qs_tile_music_recognizer">Prepoznaj muziku</string>
     <string name="recognition_notification_channel_name">Prepoznavanje muzike</string>
     <string name="recognition_notification_channel_desc">Prikazuje obaveštenje dok se pesma prepoznaje iz brzih podešavanja</string>
@@ -901,7 +901,7 @@
     <string name="recognition_notification_processing">Prepoznajem…</string>
     <string name="recognition_notification_no_match">Nema poklapanja</string>
     <string name="recognition_notification_failed">Prepoznavanje nije uspelo</string>
-    <string name="listen_on_blazify">Slušaj na Blazify-u</string>
+    <string name="listen_on_Rymusix">Slušaj na Rymusix-u</string>
     <string name="map_csv_columns">Poveži CSV kolone</string>
     <string name="first_row_is_header">Prvi red je zaglavlje</string>
     <string name="artist_name_column">Kolona sa imenom izvođača</string>
@@ -913,7 +913,7 @@
     <string name="recently_converted">Nedavno konvertovano</string>
     <string name="column_label">Kolona %d</string>
     <string name="discord_connect_description">Prijavi se preko Discord-a da deliš šta slušaš</string>
-    <string name="discord_information_warning">Blazify koristi javne Discord OAuth2 i Gateway API-je da deli šta slušaš. Ovlašćenje se obavlja kroz lokalnu sesiju pregledača koja se sama zatvara nakon preuzimanja koda, i ništa se ne šalje serverima trećih strana. Tvoj token se čuva na ovom uređaju u šifrovanim podešavanjima i nikada se ne deli. Blazify se povezuje direktno na wss://gateway.discord.gg da objavi tvoju aktivnost i traži samo minimalni potrebni opseg (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix koristi javne Discord OAuth2 i Gateway API-je da deli šta slušaš. Ovlašćenje se obavlja kroz lokalnu sesiju pregledača koja se sama zatvara nakon preuzimanja koda, i ništa se ne šalje serverima trećih strana. Tvoj token se čuva na ovom uređaju u šifrovanim podešavanjima i nikada se ne deli. Rymusix se povezuje direktno na wss://gateway.discord.gg da objavi tvoju aktivnost i traži samo minimalni potrebni opseg (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Povezujem se sa Discord-om…</string>
     <string name="discord_status_reconnecting">Ponovo se povezujem sa Discord-om…</string>
     <string name="discord_status_connected">Povezano</string>
@@ -981,7 +981,7 @@
     <string name="jump_to_playing">Idi na pesmu koja svira</string>
     <string name="share_playlist">Podeli plejlistu</string>
     <string name="share_playlist_ways">Link ili kvadrat za skeniranje kamerom</string>
-    <string name="share_playlist_hint">Svako sa Blazify-om može ovo da otvori i zadrži plejlistu. Pesme putuju u samom linku, ne preko nekog veb-sajta.</string>
+    <string name="share_playlist_hint">Svako sa Rymusix-om može ovo da otvori i zadrži plejlistu. Pesme putuju u samom linku, ne preko nekog veb-sajta.</string>
     <string name="shared_playlist_title">Zadržati ovu plejlistu?</string>
     <string name="shared_playlist_kept">Zadržano %1$d od %2$d pesama</string>
     <string name="shared_playlist_failed">Nije moguće zadržati tu plejlistu</string>
@@ -1025,7 +1025,7 @@
     <string name="like_what_i_do">Sviđa ti se šta radim?</string>
     <string name="buy_mo_a_coffee">Časti me kafom!</string>
     <string name="community_and_info">Zajednica i informacije</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Želiš da pustiš njihovu omiljenu pesmu?</string>
     <string name="yeah">Da!</string>
     <string name="stands_with_palestine">Ovaj projekat podržava Palestinu 🇵🇸</string>
@@ -1140,11 +1140,11 @@
     <string name="downloads">Preuzimanja</string>
     <string name="no_recently_played">Još nema nedavno puštanih pesama.</string>
     <string name="no_recommendations">Još nema preporuka.</string>
-    <string name="about_developer_role">Programer</string>
-    <string name="about_me_body">Ja sam Rajendra Pandey, nezavisni programer aplikacija iz Nepala koji voli da pretvara ideje u doterane, svakodnevne doživljaje. Blazify je moje viđenje striminga muzike: brz, lep i ličan, napravljen od nule u Kotlin-u i Jetpack Compose-u. Stalo mi je do sitnih detalja zbog kojih aplikacija deluje lako, i stalno je dorađujem. Hvala što si tu i što dopuštaš da moj rad bude deo tvog dana.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Časti me kafom</string>
     <string name="coffee_dialog_subtitle">Skeniraj kod da podržiš Blazify</string>
-    <string name="made_with_love">Sa ❤️ napravio Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Besplatan i otvorenog koda pod GPL-3.0</string>
     <string name="arrange">Rasporedi</string>
     <string name="created_by_you">Tvoje kreacije</string>
@@ -1199,17 +1199,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Izmeni detalje</string>
-    <string name="edit_tags_desc">Promeni naslov, izvođača ili album prikazan u Blazify-u</string>
+    <string name="edit_tags_desc">Promeni naslov, izvođača ili album prikazan u Rymusix-u</string>
     <string name="edit_tags_title">Naslov</string>
     <string name="edit_tags_artist">Izvođač</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">Sačuvaj</string>
     <string name="edit_tags_reset">Koristi oznake iz datoteke</string>
-    <string name="edit_tags_note">Prikazuje se samo u Blazify-u. Sama datoteka ostaje netaknuta, pa druge aplikacije i dalje vide njene originalne oznake.</string>
-    <string name="local_music_permission">Blazify-u je potrebna dozvola za čitanje audio datoteka</string>
+    <string name="edit_tags_note">Prikazuje se samo u Rymusix-u. Sama datoteka ostaje netaknuta, pa druge aplikacije i dalje vide njene originalne oznake.</string>
+    <string name="local_music_permission">Rymusix-u je potrebna dozvola za čitanje audio datoteka</string>
     <string name="blaze_greeting_default_name">Ljubitelju muzike</string>
-    <string name="star_on_github">Daj Blazify-u zvezdicu na GitHub-u</string>
-    <string name="star_prompt_title">Kako ti ide sa Blazify-om?</string>
+    <string name="star_on_github">Daj Rymusix-u zvezdicu na GitHub-u</string>
+    <string name="star_prompt_title">Kako ti ide sa Rymusix-om?</string>
     <string name="star_prompt_body">Pravi ga jedna osoba i daje besplatno, bez reklama i bez praćenja. Zvezdica na GitHub-u je glavni način na koji ga drugi pronalaze.</string>
     <string name="star_prompt_yes">Daj zvezdicu</string>
     <string name="star_prompt_later">Kasnije</string>
@@ -1266,7 +1266,7 @@
     <string name="hint_backup">Izvezi ili uvezi biblioteku</string>
     <string name="hint_about">Verzija i programer</string>
     <string name="hint_changelog">Šta je novo u ovoj verziji</string>
-    <string name="hint_links">Podrazumevano otvaraj Blazify linkove</string>
+    <string name="hint_links">Podrazumevano otvaraj Rymusix linkove</string>
     <string name="hint_updater">Proveri ažuriranja</string>
     <string name="player_theme">Tema plejera</string>
     <string name="player_theme_desc">Izaberi izgled plejera</string>
@@ -1325,7 +1325,7 @@
     <string name="offline_mix">Sačuvano na ovom telefonu</string>
     <string name="offline_mix_empty">Nema veze, a na ovom telefonu još nema sačuvanih pesama. Preuzmi pesme da slušaš van mreže.</string>
     <string name="accounts_and_channels">Nalozi i kanali</string>
-    <string name="accounts_restart_note">Blazify se ponovo pokreće na nalogu koji izabereš i učitava njegove plejliste i biblioteku. Tvoja preuzimanja ostaju.</string>
+    <string name="accounts_restart_note">Rymusix se ponovo pokreće na nalogu koji izabereš i učitava njegove plejliste i biblioteku. Tvoja preuzimanja ostaju.</string>
     <string name="accounts_channels_heading">Kanali na ovom nalogu</string>
     <string name="accounts_other_heading">Drugi nalozi</string>
     <string name="accounts_add_another">Dodaj još jedan nalog</string>
@@ -1340,7 +1340,7 @@
     <string name="accounts_sign_in_hint">Prijavi se preko Google-a za svoje plejliste i biblioteku</string>
     <string name="accounts_tap_to_manage">Tvoj nalog, kanali i sinhronizacija</string>
     <string name="update_card_title">Dostupno je ažuriranje</string>
-    <string name="update_card_text">Blazify %1$s je spreman za preuzimanje</string>
+    <string name="update_card_text">Rymusix %1$s je spreman za preuzimanje</string>
     <string name="accounts_switching">Menjam nalog…</string>
     <string name="accounts_expired">Taj nalog je odjavljen. Dodaj ga ponovo da bi ga koristio.</string>
     <string name="mini_player_buttons">Dugmad</string>
@@ -1350,7 +1350,7 @@
     <string name="festival_greeting_diwali">Srećan Divali</string>
     <string name="festival_wish_lights">Svetlost, ljubav i muzika tebi i tvojima</string>
     <string name="festival_touches">Praznični detalji</string>
-    <string name="festival_touches_desc">Praznični Blazify logotip tokom velikih praznika u tvojoj zemlji. Dodirni ga da proslaviš.</string>
+    <string name="festival_touches_desc">Praznični Rymusix logotip tokom velikih praznika u tvojoj zemlji. Dodirni ga da proslaviš.</string>
     <string name="festival_greeting_christmas">Srećan Božić</string>
     <string name="festival_greeting_new_year">Srećna Nova godina</string>
     <string name="festival_greeting_music_day">Srećan Svetski dan muzike</string>
@@ -1364,10 +1364,10 @@
     <string name="festival_turned_off">Praznični režim je isključen. Ponovo ga uključi u Izgled i osećaj › Početna.</string>
     <string name="artist_latest_release">Najnovije izdanje</string>
     <string name="artist_you_and">Ti i %1$s</string>
-    <string name="star_prompt_title_short">Uživaš u Blazify-u?</string>
+    <string name="star_prompt_title_short">Uživaš u Rymusix-u?</string>
     <string name="star_prompt_body_short">Zvezdica na GitHub-u pomaže drugima da ga pronađu. Besplatan je i bez reklama.</string>
     <string name="star_prompt_already">Već sam dao zvezdicu</string>
-    <string name="update_prompt_title">Blazify %s je stigao</string>
+    <string name="update_prompt_title">Rymusix %s je stigao</string>
     <string name="update_prompt_body">Nove funkcije i ispravke su spremne. Tvoja muzika i biblioteka ostaju onakve kakve jesu.</string>
     <string name="update_prompt_update">Ažuriraj</string>
     <string name="import_spotify_csv_tip">Za celu listu izvezi je kao CSV datoteku (Exportify to radi uz tvoju Spotify prijavu), pa koristi Podešavanja › Rezervne kopije i vraćanje › Uvezi CSV plejlistu.</string>
@@ -1401,7 +1401,7 @@
     <string name="hint_whats_new">Nove funkcije, svaka sa kratkom demonstracijom</string>
     <string name="whats_new_title">Šta je novo u %1$s</string>
     <string name="whats_new_section_new">Novo u ovoj verziji</string>
-    <string name="whats_new_section_core">Šta Blazify ume</string>
+    <string name="whats_new_section_core">Šta Rymusix ume</string>
     <string name="whats_new_see_all">Prikaži sve funkcije</string>
     <string name="whats_new_see_fewer">Prikaži manje</string>
     <string name="whats_new_release_notes">Pune beleške o izdanju</string>
@@ -1454,7 +1454,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> svira usklađeno sa prijateljima</string>
     <string name="whats_new_core_together_desc">Podeli kod sobe i svi čuju istu pesmu u istom trenutku.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Prepoznaj</annotation> pesmu koja svira oko tebe</string>
-    <string name="whats_new_core_recognition_desc">Dodirni zvučni talas u traci za pretragu i Blazify će reći koja je pesma.</string>
+    <string name="whats_new_core_recognition_desc">Dodirni zvučni talas u traci za pretragu i Rymusix će reći koja je pesma.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Tvoja muzika</annotation> svira uz striming</string>
     <string name="whats_new_core_local_music_desc">Muzičke datoteke na telefonu dele istu biblioteku, red i plejer.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Izgled i osećaj</annotation> menja stil aplikacije</string>
@@ -1464,7 +1464,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Prebaci</annotation> na televizor</string>
     <string name="whats_new_core_cast_desc">Pošalji muziku na Chromecast ili Google TV iz plejera.</string>
     <string name="whats_new_import_title">Prebaci plejliste iz <annotation type="accent">bilo koje aplikacije</annotation></string>
-    <string name="whats_new_import_desc">Nalepi link iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Blazify prepoznaje aplikaciju i pronalazi svaku pesmu.</string>
+    <string name="whats_new_import_desc">Nalepi link iz aplikacije Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ili Gaana. Rymusix prepoznaje aplikaciju i pronalazi svaku pesmu.</string>
     <string name="wrapped_msg_1_tease">Stvarno se nadam da nisi razočaran...</string>
     <string name="wrapped_msg_1_reveal">To je **%d minuta**. Tek se zagrevaš?</string>
     <string name="wrapped_msg_2_tease">Ispitujemo teren, a?</string>
@@ -1473,7 +1473,7 @@
     <string name="wrapped_msg_3_reveal">**%d minuta**: kratko, slatko i jasno.</string>
     <string name="wrapped_msg_4_tease">Kažu da je ćutanje zlato...</string>
     <string name="wrapped_msg_4_reveal">Ali ti si više voleo **%d minuta** buke.</string>
-    <string name="wrapped_msg_5_tease">Izgleda da si nedavno otkrio Blazify...</string>
+    <string name="wrapped_msg_5_tease">Izgleda da si nedavno otkrio Rymusix...</string>
     <string name="wrapped_msg_5_reveal">I posvetio si melodijama **%d minuta**.</string>
     <string name="wrapped_msg_6_tease">Imaš život i van muzike.</string>
     <string name="wrapped_msg_6_reveal">**%d minuta** je zdrava ravnoteža. Poštujemo to.</string>

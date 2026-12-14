@@ -202,10 +202,10 @@
     <string name="wrapped_total_artists_subtitle">unikalių kūrėjų</string>
     <string name="wrapped_total_songs_title">Jūs klausėtės</string>
     <string name="wrapped_total_songs_subtitle">unikalių dainų</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">laikas pamatyti, ką jūs klausėtės</string>
     <string name="wrapped_intro_button">pirmyn!</string>
-    <string name="wrapped_logo_content_description">„Blazify” logotipas</string>
+    <string name="wrapped_logo_content_description">„Rymusix” logotipas</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">JŪSŲ WRAPPED YRA PARUOŠTAS!</string>
     <string name="wrapped_ready_subtitle">Metas pamatyti, kas jums patiko šiais metais.</string>
@@ -239,7 +239,7 @@
     <string name="error_title">Klaida</string>
     <string name="error_eq_apply_failed">Klaida, įkeliant ekvalaizerio profilį %1$s</string>
     <string name="progress_percent">Progresas %s%%</string>
-    <string name="listening_to_blazify">Klausomasi „Blazify”</string>
+    <string name="listening_to_Rymusix">Klausomasi „Rymusix”</string>
     <string name="open">Atidaryti</string>
     <string name="failed_to_create_image">Klaida, kuriant nuotrauką %s</string>
     <string name="copied_title">Nukopijuotas pavadinimas</string>
@@ -249,7 +249,7 @@
     <string name="error_playback_failed">Atkūrimo klaida</string>
     <string name="album_art">Albumo viršelis</string>
     <string name="no_song_playing">Nėra grojančios dainos</string>
-    <string name="tap_to_open">Spauskite, kad atidarytumėte „Blazify”</string>
+    <string name="tap_to_open">Spauskite, kad atidarytumėte „Rymusix”</string>
     <string name="previous">Ankstesnis</string>
     <string name="play_pause">Leisti / pristabdyti</string>
     <string name="next">Kitas</string>
@@ -323,7 +323,7 @@
     <string name="release_notes">Leidimo pastabos</string>
     <string name="changelog">Pakeitimų sąrašas</string>
     <string name="changelog_empty">Nėra galimų pakeitimų sąrašų</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/Blazify/releases</string>
+    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Peržiūrėti GitHub</string>
     <string name="current_version">Dabartinė versija</string>
@@ -392,7 +392,7 @@
     <string name="lyrics_romanize_as_main">Rodyti romanizuotus dainų žodžius kaip pagrindinius</string>
     <string name="lastfm_now_playing">Siųsti dabar grojančią dainą</string>
     <string name="last_fm_send_likes">Siųsti Mėgiamus/Nemėgiamus</string>
-    <string name="last_fm_send_likes_description">Mylėti/Nemylėti dainas Last.fm kai jos yra susietos su Mėgiamomis/Nemėgiamomis Blazify</string>
+    <string name="last_fm_send_likes_description">Mylėti/Nemylėti dainas Last.fm kai jos yra susietos su Mėgiamomis/Nemėgiamomis Rymusix</string>
     <string name="logging_in">Prisijungiama…</string>
     <string name="scrobbling_configuration">Skroblavimo konfigūracija</string>
     <string name="scrobble_min_track_duration">Skrobluoti dainas ilgesnes nei</string>
@@ -507,7 +507,7 @@
     <string name="listenbrainz_get_token_desc">Atidaro jūsų ListenBrainz nustatymų puslapį</string>
     <string name="listenbrainz_forget">Pamiršti šį žetoną</string>
     <string name="listenbrainz_forget_desc">Nustoja siųsti ir pašalina žetoną iš šio telefono</string>
-    <string name="sponsorblock_desc">Naudoja SponsorBlock bendruomenės žymes, kad muzikiniuose vaizdo klipuose peršoktų kalbas, titrus ir rėmėjų intarpus. Blazify klausia pagal kelis kodo simbolius, todėl serveris niekada nesužino, ką klausotės.</string>
+    <string name="sponsorblock_desc">Naudoja SponsorBlock bendruomenės žymes, kad muzikiniuose vaizdo klipuose peršoktų kalbas, titrus ir rėmėjų intarpus. Rymusix klausia pagal kelis kodo simbolius, todėl serveris niekada nesužino, ką klausotės.</string>
     <string name="sponsorblock_categories">Ką praleisti</string>
     <string name="sponsorblock_non_music">Viską, kas nėra muzika</string>
     <string name="sponsorblock_sponsor">Rėmėjų intarpus</string>
@@ -528,15 +528,15 @@
     <string name="all_genres">Visi žanrai</string>
     <string name="fewer_genres">Mažiau žanrų</string>
     <string name="developer_heading">Apie kūrėją</string>
-    <string name="developer_role">Kuria Blazify Katmandu</string>
-    <string name="developer_role_short">Kūrėjas, Katmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Žvaigždutė</string>
     <string name="update_check_idle">Palieskite, kad patikrintumėte</string>
     <string name="update_check_running">Tikrinama…</string>
     <string name="update_check_latest">Turite naujausią versiją</string>
     <string name="update_check_available">Išleista %1$s. Palieskite, kad gautumėte</string>
     <string name="update_check_failed">Nepavyko patikrinti. Palieskite, kad bandytumėte dar kartą</string>
-    <string name="developer_bio">Blazify kuriu vienas ir atvirai. Viskas prasidėjo, nes norėjau muzikos grotuvo, kuris atrodytų taip, kaip, mano manymu, turėtų atrodyti, o žmonės vis prašė manęs kopijos. Į kiekvieną versiją daugiausia patenka tai, ką žmonės man praneša kaip neveikiantį ar trūkstamą.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Svetainė</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Daugiau mano programėlių</string>
@@ -594,7 +594,7 @@
     <string name="reconnect">Prisijungti iš naujo</string>
     <string name="no_recognition_history">Atpažinimo istorijos nėra</string>
     <string name="live">TIESIOGIAI</string>
-    <string name="update_new_version">Galima Blazify %s</string>
+    <string name="update_new_version">Galima Rymusix %s</string>
     <string name="update_download">Atsisiųsti</string>
     <string name="update_downloading">Atsisiunčiama… %1$d%%</string>
     <string name="update_downloading_indeterminate">Atsisiunčiama…</string>
@@ -602,10 +602,10 @@
     <string name="update_later">Vėliau</string>
     <string name="update_saved_to_downloads">Išsaugota aplanke „Atsisiuntimai“ kaip %s</string>
     <string name="update_failed">Atsisiųsti nepavyko: %s</string>
-    <string name="update_allow_installs">Blazify reikia leidimo diegti programėles. Suteikite jį ir vėl paspauskite Įdiegti.</string>
+    <string name="update_allow_installs">Rymusix reikia leidimo diegti programėles. Suteikite jį ir vėl paspauskite Įdiegti.</string>
     <string name="update_allow_installs_button">Atidaryti nustatymus</string>
     <string name="update_uninstall_first_title">Pirmiausia pašalinkite šią versiją</string>
-    <string name="update_uninstall_first_body">Ši versija pasirašyta kitu raktu, todėl Android jos neįdiegs ant dabartinės. Atsisiųstas failas lieka aplanke „Atsisiuntimai“ ir ten išliks.\n\n1. Pirmiausia sukurkite atsarginę kopiją: Nustatymai → Atsarginė kopija ir atkūrimas → Atsarginė kopija.\n2. Pašalinkite Blazify.\n3. Atidarykite „Atsisiuntimai“ ir palieskite %s.</string>
+    <string name="update_uninstall_first_body">Ši versija pasirašyta kitu raktu, todėl Android jos neįdiegs ant dabartinės. Atsisiųstas failas lieka aplanke „Atsisiuntimai“ ir ten išliks.\n\n1. Pirmiausia sukurkite atsarginę kopiją: Nustatymai → Atsarginė kopija ir atkūrimas → Atsarginė kopija.\n2. Pašalinkite Rymusix.\n3. Atidarykite „Atsisiuntimai“ ir palieskite %s.</string>
     <string name="update_open_downloads">Atidaryti „Atsisiuntimai“</string>
     <string name="update_no_download">Prie šio leidimo nėra pridėto atsisiunčiamo failo.</string>
     <string name="update_up_to_date">Naudojate naujausią versiją</string>
@@ -625,7 +625,7 @@
     <string name="lastfm_own_key">Jūsų Last.fm API raktas</string>
     <string name="lastfm_own_key_set">Pridėtas</string>
     <string name="lastfm_own_key_missing">Reikalingas prieš prisijungiant</string>
-    <string name="lastfm_own_key_explain">Ši Blazify versija neturi Last.fm rakto. Per maždaug dvi minutes susikurkite nemokamą raktą Last.fm, tada įklijuokite čia API raktą ir bendrinamą slaptą raktą.</string>
+    <string name="lastfm_own_key_explain">Ši Rymusix versija neturi Last.fm rakto. Per maždaug dvi minutes susikurkite nemokamą raktą Last.fm, tada įklijuokite čia API raktą ir bendrinamą slaptą raktą.</string>
     <string name="lastfm_own_key_create">Sukurti raktą Last.fm</string>
     <string name="lastfm_api_key">API raktas</string>
     <string name="lastfm_shared_secret">Bendrinamas slaptas raktas</string>
@@ -659,7 +659,7 @@
     <string name="your_daily_discover">Jūsų dienos atradimai</string>
     <string name="plays">grojimai</string>
     <string name="casting_to">Perduodama į %s</string>
-    <string name="error_age_restricted">Šiai dainai taikomas amžiaus apribojimas, o Blazify kol kas negali groti tokių dainų.</string>
+    <string name="error_age_restricted">Šiai dainai taikomas amžiaus apribojimas, o Rymusix kol kas negali groti tokių dainų.</string>
     <string name="error_job_cancelled">Vaizdo įrašo negalima atkurti. Bandykite dar kartą arba pereikite prie kitos dainos.</string>
     <string name="error_episode_save">Nepavyko išsaugoti epizodo</string>
     <string name="error_episode_remove">Nepavyko pašalinti epizodo</string>
@@ -667,7 +667,7 @@
     <string name="error_podcast_unsubscribe">Nepavyko atsisakyti tinklalaidės prenumeratos</string>
     <string name="view_channel">Žiūrėti kanalą</string>
     <string name="not_playing">Niekas negroja</string>
-    <string name="tap_to_play">Palieskite, kad atidarytumėte Blazify</string>
+    <string name="tap_to_play">Palieskite, kad atidarytumėte Rymusix</string>
     <string name="widget_music_player">Muzikos grotuvas</string>
     <string name="widget_turntable">Patefonas</string>
     <string name="widget_recognizer_name">Muzikos atpažinimas</string>
@@ -697,7 +697,7 @@
     <string name="listen_together_disconnected">Atsijungta</string>
     <string name="listen_together_connecting">Jungiamasi…</string>
     <string name="listen_together_error">Ryšio klaida</string>
-    <string name="listen_together_host_not_allowed">Šis serveris kol kas neleidžia Blazify kurti kambarių. Vis tiek galite prisijungti prie kito žmogaus sukurto kambario.</string>
+    <string name="listen_together_host_not_allowed">Šis serveris kol kas neleidžia Rymusix kurti kambarių. Vis tiek galite prisijungti prie kito žmogaus sukurto kambario.</string>
     <string name="listen_together_create_room">Sukurti kambarį</string>
     <string name="listen_together_create_room_desc">Sukurkite kambarį ir pasidalykite kodu su draugais</string>
     <string name="listen_together_join_room">Prisijungti prie kambario</string>
@@ -807,7 +807,7 @@
     <string name="together_up_next">Toliau eilėje: %d</string>
     <string name="together_suggested_by">Pasiūlė %s</string>
     <string name="together_share_invite">Bendrinti</string>
-    <string name="together_invite_text">Klausykis kartu su manimi per Blazify. Kambarys %1$s: %2$s</string>
+    <string name="together_invite_text">Klausykis kartu su manimi per Rymusix. Kambarys %1$s: %2$s</string>
     <string name="together_qr">QR kodas</string>
     <string name="together_scan_to_join">Nuskenuokite, kad prisijungtumėte</string>
     <string name="together_scan_desc">Nukreipkite telefono kamerą į šį kodą, kad atidarytumėte kvietimą.</string>
@@ -857,7 +857,7 @@
     <string name="crash_description">Įvyko netikėta klaida. Pasidalykite strigties ataskaita, kad padėtumėte mums ją ištaisyti</string>
     <string name="crash_share_logs">Bendrinti žurnalus</string>
     <string name="crash_share_title">Bendrinti strigties ataskaitą</string>
-    <string name="crash_report_subject">Blazify strigties ataskaita</string>
+    <string name="crash_report_subject">Rymusix strigties ataskaita</string>
     <string name="crash_close">Uždaryti</string>
     <string name="crash_no_log">Strigties žurnalo nėra</string>
     <string name="palette_dynamic">Dinaminė</string>
@@ -908,7 +908,7 @@
     <string name="clear_recognition_history_confirm">Ar tikrai norite išvalyti visą atpažinimo istoriją?</string>
     <string name="delete_from_history">Ištrinti iš istorijos</string>
     <string name="re_listen">Klausytis dar kartą</string>
-    <string name="play_on_app">Groti per Blazify</string>
+    <string name="play_on_app">Groti per Rymusix</string>
     <string name="qs_tile_music_recognizer">Atpažinti muziką</string>
     <string name="recognition_notification_channel_name">Muzikos atpažinimas</string>
     <string name="recognition_notification_channel_desc">Rodo pranešimą, kol atpažįstama daina iš sparčiųjų nustatymų</string>
@@ -916,7 +916,7 @@
     <string name="recognition_notification_processing">Atpažįstama…</string>
     <string name="recognition_notification_no_match">Atitikmenų nerasta</string>
     <string name="recognition_notification_failed">Atpažinti nepavyko</string>
-    <string name="listen_on_blazify">Klausytis per Blazify</string>
+    <string name="listen_on_Rymusix">Klausytis per Rymusix</string>
     <string name="map_csv_columns">Susieti CSV stulpelius</string>
     <string name="first_row_is_header">Pirmoji eilutė yra antraštė</string>
     <string name="artist_name_column">Atlikėjo vardo stulpelis</string>
@@ -928,7 +928,7 @@
     <string name="recently_converted">Neseniai konvertuoti</string>
     <string name="column_label">Stulpelis %d</string>
     <string name="discord_connect_description">Prisijunkite su Discord, kad galėtumėte rodyti, ko klausotės</string>
-    <string name="discord_information_warning">Blazify naudoja viešas Discord OAuth2 ir Gateway API, kad rodytų, ko klausotės. Autorizacija vyksta per vietinę naršyklės sesiją, kuri užsidaro gavusi kodą, ir niekas nesiunčiama trečiųjų šalių serveriams. Jūsų žetonas saugomas šiame įrenginyje šifruotuose nustatymuose ir niekada nebendrinamas. Blazify jungiasi tiesiai prie wss://gateway.discord.gg jūsų veiklai skelbti ir prašo tik minimalios būtinos teisės (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix naudoja viešas Discord OAuth2 ir Gateway API, kad rodytų, ko klausotės. Autorizacija vyksta per vietinę naršyklės sesiją, kuri užsidaro gavusi kodą, ir niekas nesiunčiama trečiųjų šalių serveriams. Jūsų žetonas saugomas šiame įrenginyje šifruotuose nustatymuose ir niekada nebendrinamas. Rymusix jungiasi tiesiai prie wss://gateway.discord.gg jūsų veiklai skelbti ir prašo tik minimalios būtinos teisės (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Jungiamasi prie Discord…</string>
     <string name="discord_status_reconnecting">Iš naujo jungiamasi prie Discord…</string>
     <string name="discord_status_connected">Prisijungta</string>
@@ -996,7 +996,7 @@
     <string name="jump_to_playing">Pereiti prie grojančios</string>
     <string name="share_playlist">Bendrinti grojaraštį</string>
     <string name="share_playlist_ways">Nuoroda arba kodas, į kurį galima nukreipti kamerą</string>
-    <string name="share_playlist_hint">Kiekvienas, turintis Blazify, gali tai atidaryti ir išsaugoti grojaraštį. Dainos keliauja pačioje nuorodoje, ne per kokią nors svetainę.</string>
+    <string name="share_playlist_hint">Kiekvienas, turintis Rymusix, gali tai atidaryti ir išsaugoti grojaraštį. Dainos keliauja pačioje nuorodoje, ne per kokią nors svetainę.</string>
     <string name="shared_playlist_title">Išsaugoti šį grojaraštį?</string>
     <string name="shared_playlist_kept">Išsaugota %1$d iš %2$d dainų</string>
     <string name="shared_playlist_failed">Nepavyko išsaugoti šio grojaraščio</string>
@@ -1040,7 +1040,7 @@
     <string name="like_what_i_do">Patinka, ką darau?</string>
     <string name="buy_mo_a_coffee">Nupirkite man kavos!</string>
     <string name="community_and_info">Bendruomenė ir informacija</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Norite paleisti jų mėgstamiausią dainą?</string>
     <string name="yeah">Taip!</string>
     <string name="stands_with_palestine">Šis projektas palaiko Palestiną 🇵🇸</string>
@@ -1154,11 +1154,11 @@
     <string name="downloads">Atsisiuntimai</string>
     <string name="no_recently_played">Neseniai grotų dainų dar nėra.</string>
     <string name="no_recommendations">Rekomendacijų dar nėra.</string>
-    <string name="about_developer_role">Kūrėjas</string>
-    <string name="about_me_body">Esu Rajendra Pandey, nepriklausomas programėlių kūrėjas iš Nepalo, mėgstantis idėjas paversti išbaigtomis kasdienėmis patirtimis. Blazify – tai mano požiūris į muzikos transliavimą: greita, gražu ir asmeniška, sukurta nuo nulio su Kotlin ir Jetpack Compose. Man rūpi smulkmenos, dėl kurių programėlė atrodo lengva, ir nuolat ją tobulinu. Ačiū, kad esate čia ir leidžiate mano darbui būti jūsų dienos dalimi.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Nupirkite man kavos</string>
     <string name="coffee_dialog_subtitle">Nuskenuokite kodą, kad paremtumėte Blazify</string>
-    <string name="made_with_love">Su ❤️ sukūrė Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Nemokama ir atvirojo kodo pagal GPL-3.0</string>
     <string name="arrange">Išdėstyti</string>
     <string name="created_by_you">Sukurta jūsų</string>
@@ -1213,17 +1213,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Redaguoti informaciją</string>
-    <string name="edit_tags_desc">Pakeisti Blazify rodomą pavadinimą, atlikėją ar albumą</string>
+    <string name="edit_tags_desc">Pakeisti Rymusix rodomą pavadinimą, atlikėją ar albumą</string>
     <string name="edit_tags_title">Pavadinimas</string>
     <string name="edit_tags_artist">Atlikėjas</string>
     <string name="edit_tags_album">Albumas</string>
     <string name="edit_tags_save">Išsaugoti</string>
     <string name="edit_tags_reset">Naudoti failo žymes</string>
-    <string name="edit_tags_note">Rodoma tik Blazify. Pats failas nekeičiamas, todėl kitos programėlės mato pradines jo žymes.</string>
-    <string name="local_music_permission">Blazify reikia leidimo skaityti garso failus</string>
+    <string name="edit_tags_note">Rodoma tik Rymusix. Pats failas nekeičiamas, todėl kitos programėlės mato pradines jo žymes.</string>
+    <string name="local_music_permission">Rymusix reikia leidimo skaityti garso failus</string>
     <string name="blaze_greeting_default_name">Muzikos mylėtojau</string>
-    <string name="star_on_github">Pažymėkite Blazify žvaigždute GitHub</string>
-    <string name="star_prompt_title">Kaip sekasi su Blazify?</string>
+    <string name="star_on_github">Pažymėkite Rymusix žvaigždute GitHub</string>
+    <string name="star_prompt_title">Kaip sekasi su Rymusix?</string>
     <string name="star_prompt_body">Ją kuria vienas žmogus ir dalija nemokamai, be reklamų ir be jokio sekimo. Žvaigždutė GitHub – pagrindinis būdas, kaip kiti ją atranda.</string>
     <string name="star_prompt_yes">Pažymėti žvaigždute</string>
     <string name="star_prompt_later">Vėliau</string>
@@ -1280,7 +1280,7 @@
     <string name="hint_backup">Eksportuokite ar importuokite biblioteką</string>
     <string name="hint_about">Versija ir kūrėjas</string>
     <string name="hint_changelog">Kas naujo šioje versijoje</string>
-    <string name="hint_links">Pagal numatytuosius nustatymus atidaryti Blazify nuorodas</string>
+    <string name="hint_links">Pagal numatytuosius nustatymus atidaryti Rymusix nuorodas</string>
     <string name="hint_updater">Tikrinti, ar yra atnaujinimų</string>
     <string name="player_theme">Grotuvo tema</string>
     <string name="player_theme_desc">Pasirinkite grotuvo išdėstymą</string>
@@ -1339,7 +1339,7 @@
     <string name="offline_mix">Išsaugota šiame telefone</string>
     <string name="offline_mix_empty">Nėra ryšio, o šiame telefone dar nėra išsaugotų dainų. Atsisiųskite dainas, kad galėtumėte klausytis neprisijungę.</string>
     <string name="accounts_and_channels">Paskyros ir kanalai</string>
-    <string name="accounts_restart_note">Blazify pasileis iš naujo su pasirinkta paskyra ir įkels jos grojaraščius bei biblioteką. Jūsų atsisiuntimai liks.</string>
+    <string name="accounts_restart_note">Rymusix pasileis iš naujo su pasirinkta paskyra ir įkels jos grojaraščius bei biblioteką. Jūsų atsisiuntimai liks.</string>
     <string name="accounts_channels_heading">Šios paskyros kanalai</string>
     <string name="accounts_other_heading">Kitos paskyros</string>
     <string name="accounts_add_another">Pridėti kitą paskyrą</string>
@@ -1354,7 +1354,7 @@
     <string name="accounts_sign_in_hint">Prisijunkite su Google, kad matytumėte savo grojaraščius ir biblioteką</string>
     <string name="accounts_tap_to_manage">Jūsų paskyra, kanalai ir sinchronizavimas</string>
     <string name="update_card_title">Galimas atnaujinimas</string>
-    <string name="update_card_text">Blazify %1$s paruošta atsisiųsti</string>
+    <string name="update_card_text">Rymusix %1$s paruošta atsisiųsti</string>
     <string name="accounts_switching">Perjungiama…</string>
     <string name="accounts_expired">Ši paskyra atjungta. Pridėkite ją iš naujo, kad galėtumėte naudoti.</string>
     <string name="mini_player_buttons">Mygtukai</string>
@@ -1364,7 +1364,7 @@
     <string name="festival_greeting_diwali">Linksmo Divalio</string>
     <string name="festival_wish_lights">Šviesos, meilės ir muzikos jums ir jūsų artimiesiems</string>
     <string name="festival_touches">Šventiniai akcentai</string>
-    <string name="festival_touches_desc">Šventinis Blazify logotipas per svarbiausias jūsų šalies šventes. Palieskite jį ir švęskite.</string>
+    <string name="festival_touches_desc">Šventinis Rymusix logotipas per svarbiausias jūsų šalies šventes. Palieskite jį ir švęskite.</string>
     <string name="festival_greeting_christmas">Linksmų Kalėdų</string>
     <string name="festival_greeting_new_year">Laimingų Naujųjų metų</string>
     <string name="festival_greeting_music_day">Su Pasaulio muzikos diena</string>
@@ -1378,10 +1378,10 @@
     <string name="festival_turned_off">Šventinis režimas išjungtas. Vėl įjungti galite skiltyje „Išvaizda ir pojūtis“ › Pradžia.</string>
     <string name="artist_latest_release">Naujausias leidinys</string>
     <string name="artist_you_and">Jūs ir %1$s</string>
-    <string name="star_prompt_title_short">Patinka Blazify?</string>
+    <string name="star_prompt_title_short">Patinka Rymusix?</string>
     <string name="star_prompt_body_short">Žvaigždutė GitHub padeda kitiems ją rasti. Ji nemokama ir be reklamų.</string>
     <string name="star_prompt_already">Jau pažymėjau</string>
-    <string name="update_prompt_title">Pasirodė Blazify %s</string>
+    <string name="update_prompt_title">Pasirodė Rymusix %s</string>
     <string name="update_prompt_body">Naujos funkcijos ir pataisymai paruošti. Jūsų muzika ir biblioteka liks tokios pat.</string>
     <string name="update_prompt_update">Atnaujinti</string>
     <string name="import_spotify_csv_tip">Norėdami viso sąrašo, eksportuokite jį kaip CSV failą (Exportify tai padaro prisijungus jūsų Spotify paskyra), tada naudokite Nustatymai › Atsarginė kopija ir atkūrimas › Importuoti CSV grojaraštį.</string>
@@ -1415,7 +1415,7 @@
     <string name="hint_whats_new">Naujos funkcijos, kiekviena su trumpa demonstracija</string>
     <string name="whats_new_title">Kas naujo versijoje %1$s</string>
     <string name="whats_new_section_new">Nauja šioje versijoje</string>
-    <string name="whats_new_section_core">Ką gali Blazify</string>
+    <string name="whats_new_section_core">Ką gali Rymusix</string>
     <string name="whats_new_see_all">Žiūrėti visas funkcijas</string>
     <string name="whats_new_see_fewer">Rodyti mažiau</string>
     <string name="whats_new_release_notes">Visos leidimo pastabos</string>
@@ -1468,7 +1468,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> groja sinchroniškai su draugais</string>
     <string name="whats_new_core_together_desc">Pasidalykite kambario kodu ir visi girdės tą pačią dainą tą pačią akimirką.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Atpažinkite</annotation> aplink grojančią dainą</string>
-    <string name="whats_new_core_recognition_desc">Paieškos juostoje palieskite garso bangą ir Blazify pasakys dainos pavadinimą.</string>
+    <string name="whats_new_core_recognition_desc">Paieškos juostoje palieskite garso bangą ir Rymusix pasakys dainos pavadinimą.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Jūsų muzika</annotation> groja šalia transliacijų</string>
     <string name="whats_new_core_local_music_desc">Muzikos failai telefone naudoja tą pačią biblioteką, eilę ir grotuvą.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Išvaizda ir pojūtis</annotation> pertvarko programėlę</string>
@@ -1478,7 +1478,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Perduokite</annotation> į televizorių</string>
     <string name="whats_new_core_cast_desc">Siųskite muziką į Chromecast ar Google TV tiesiai iš grotuvo.</string>
     <string name="whats_new_import_title">Perkelkite grojaraščius iš <annotation type="accent">bet kurios programėlės</annotation></string>
-    <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana. Blazify atpažįsta programėlę ir suranda kiekvieną dainą.</string>
+    <string name="whats_new_import_desc">Įklijuokite nuorodą iš Spotify, Apple Music, YouTube Music, JioSaavn, Deezer arba Gaana. Rymusix atpažįsta programėlę ir suranda kiekvieną dainą.</string>
     <string name="wrapped_msg_1_tease">Labai tikiuosi, kad nenusivylėte...</string>
     <string name="wrapped_msg_1_reveal">Tai **%d min.** Tik apšilimas?</string>
     <string name="wrapped_msg_2_tease">Tik bandote vandenį, ar ne?</string>
@@ -1487,7 +1487,7 @@
     <string name="wrapped_msg_3_reveal">**%d min.** – trumpai, mielai ir aiškiai.</string>
     <string name="wrapped_msg_4_tease">Sakoma, tyla – auksas...</string>
     <string name="wrapped_msg_4_reveal">Bet jūs rinkotės **%d min.** triukšmo.</string>
-    <string name="wrapped_msg_5_tease">Atrodo, Blazify atradote neseniai...</string>
+    <string name="wrapped_msg_5_tease">Atrodo, Rymusix atradote neseniai...</string>
     <string name="wrapped_msg_5_reveal">Ir melodijoms skyrėte **%d min.**</string>
     <string name="wrapped_msg_6_tease">Turite gyvenimą ir be muzikos.</string>
     <string name="wrapped_msg_6_reveal">**%d min.** – sveika pusiausvyra. Gerbiame tai.</string>

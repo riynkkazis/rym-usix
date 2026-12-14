@@ -254,7 +254,7 @@
     <string name="listenbrainz_get_token_desc">ਤੁਹਾਡਾ ListenBrainz ਸੈਟਿੰਗਾਂ ਪੰਨਾ ਖੋਲ੍ਹਦਾ ਹੈ</string>
     <string name="listenbrainz_forget">ਇਹ ਟੋਕਨ ਭੁੱਲ ਜਾਓ</string>
     <string name="listenbrainz_forget_desc">ਭੇਜਣਾ ਬੰਦ ਕਰਦਾ ਹੈ ਅਤੇ ਇਸ ਫ਼ੋਨ ਤੋਂ ਟੋਕਨ ਹਟਾਉਂਦਾ ਹੈ</string>
-    <string name="sponsorblock_desc">ਸੰਗੀਤ ਵੀਡੀਓਜ਼ ਵਿੱਚ ਗੱਲਬਾਤ, ਕ੍ਰੈਡਿਟ ਅਤੇ ਸਪਾਂਸਰ ਬ੍ਰੇਕ ਲੰਘਾਉਣ ਲਈ SponsorBlock ਦੇ ਭਾਈਚਾਰਕ ਨਿਸ਼ਾਨ ਵਰਤਦਾ ਹੈ। Blazify ਕੋਡ ਦੇ ਸਿਰਫ਼ ਕੁਝ ਅੱਖਰਾਂ ਨਾਲ ਪੁੱਛਦਾ ਹੈ, ਇਸ ਲਈ ਸਰਵਰ ਨੂੰ ਕਦੇ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਤੁਸੀਂ ਕੀ ਚਲਾ ਰਹੇ ਹੋ।</string>
+    <string name="sponsorblock_desc">ਸੰਗੀਤ ਵੀਡੀਓਜ਼ ਵਿੱਚ ਗੱਲਬਾਤ, ਕ੍ਰੈਡਿਟ ਅਤੇ ਸਪਾਂਸਰ ਬ੍ਰੇਕ ਲੰਘਾਉਣ ਲਈ SponsorBlock ਦੇ ਭਾਈਚਾਰਕ ਨਿਸ਼ਾਨ ਵਰਤਦਾ ਹੈ। Rymusix ਕੋਡ ਦੇ ਸਿਰਫ਼ ਕੁਝ ਅੱਖਰਾਂ ਨਾਲ ਪੁੱਛਦਾ ਹੈ, ਇਸ ਲਈ ਸਰਵਰ ਨੂੰ ਕਦੇ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਤੁਸੀਂ ਕੀ ਚਲਾ ਰਹੇ ਹੋ।</string>
     <string name="sponsorblock_categories">ਕੀ ਛੱਡਣਾ ਹੈ</string>
     <string name="sponsorblock_non_music">ਜੋ ਵੀ ਸੰਗੀਤ ਨਹੀਂ ਹੈ</string>
     <string name="sponsorblock_sponsor">ਸਪਾਂਸਰ ਬ੍ਰੇਕ</string>
@@ -293,22 +293,22 @@
     <string name="release_notes">ਰਿਲੀਜ਼ ਨੋਟਸ</string>
     <string name="changelog">ਬਦਲਾਅ ਸੂਚੀ</string>
     <string name="changelog_empty">ਕੋਈ ਬਦਲਾਅ ਸੂਚੀ ਉਪਲਬਧ ਨਹੀਂ</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub ’ਤੇ ਵੇਖੋ</string>
     <string name="genres">ਸ਼ੈਲੀਆਂ</string>
     <string name="all_genres">ਸਾਰੀਆਂ ਸ਼ੈਲੀਆਂ</string>
     <string name="fewer_genres">ਘੱਟ ਸ਼ੈਲੀਆਂ</string>
     <string name="developer_heading">ਡਿਵੈਲਪਰ ਬਾਰੇ ਜਾਣੋ</string>
-    <string name="developer_role">ਕਾਠਮੰਡੂ ਤੋਂ Blazify ਬਣਾਉਂਦਾ ਹੈ</string>
-    <string name="developer_role_short">ਡਿਵੈਲਪਰ, ਕਾਠਮੰਡੂ</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">ਸਟਾਰ</string>
     <string name="update_check_idle">ਜਾਂਚਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="update_check_running">ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ…</string>
     <string name="update_check_latest">ਤੁਹਾਡੇ ਕੋਲ ਸਭ ਤੋਂ ਨਵਾਂ ਸੰਸਕਰਣ ਹੈ</string>
     <string name="update_check_available">%1$s ਆ ਗਿਆ ਹੈ। ਲੈਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="update_check_failed">ਜਾਂਚ ਨਹੀਂ ਹੋ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
-    <string name="developer_bio">ਮੈਂ Blazify ਇਕੱਲਾ, ਖੁੱਲ੍ਹੇਆਮ ਬਣਾਉਂਦਾ ਹਾਂ। ਇਹ ਇਸ ਲਈ ਸ਼ੁਰੂ ਹੋਇਆ ਕਿਉਂਕਿ ਮੈਨੂੰ ਅਜਿਹਾ ਸੰਗੀਤ ਪਲੇਅਰ ਚਾਹੀਦਾ ਸੀ ਜੋ ਉਵੇਂ ਦਿਖੇ ਜਿਵੇਂ ਮੈਂ ਸੋਚਦਾ ਸੀ, ਅਤੇ ਲੋਕ ਮੈਥੋਂ ਇਸ ਦੀ ਕਾਪੀ ਮੰਗਦੇ ਰਹੇ। ਹਰ ਸੰਸਕਰਣ ਵਿੱਚ ਜ਼ਿਆਦਾਤਰ ਉਹੀ ਆਉਂਦਾ ਹੈ ਜੋ ਲੋਕ ਮੈਨੂੰ ਦੱਸਦੇ ਹਨ ਕਿ ਖ਼ਰਾਬ ਜਾਂ ਗਾਇਬ ਹੈ।</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">ਵੈੱਬਸਾਈਟ</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">ਮੇਰੀਆਂ ਹੋਰ ਐਪਾਂ</string>
@@ -453,7 +453,7 @@
     <string name="update_available_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
     <string name="update_channel_name">ਐਪ ਅੱਪਡੇਟ</string>
     <string name="update_channel_desc">ਐਪ ਦੇ ਨਵੇਂ ਸੰਸਕਰਣਾਂ ਬਾਰੇ ਸੂਚਨਾਵਾਂ</string>
-    <string name="update_new_version">Blazify %s ਉਪਲਬਧ ਹੈ</string>
+    <string name="update_new_version">Rymusix %s ਉਪਲਬਧ ਹੈ</string>
     <string name="update_download">ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="update_downloading">ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ… %1$d%%</string>
     <string name="update_downloading_indeterminate">ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
@@ -461,10 +461,10 @@
     <string name="update_later">ਬਾਅਦ ਵਿੱਚ</string>
     <string name="update_saved_to_downloads">ਡਾਊਨਲੋਡਾਂ ਵਿੱਚ %s ਵਜੋਂ ਸਾਂਭਿਆ ਗਿਆ</string>
     <string name="update_failed">ਡਾਊਨਲੋਡ ਅਸਫਲ ਰਿਹਾ: %s</string>
-    <string name="update_allow_installs">Blazify ਨੂੰ ਐਪਾਂ ਇੰਸਟਾਲ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਦੁਬਾਰਾ ਇੰਸਟਾਲ ਦਬਾਓ।</string>
+    <string name="update_allow_installs">Rymusix ਨੂੰ ਐਪਾਂ ਇੰਸਟਾਲ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਦੁਬਾਰਾ ਇੰਸਟਾਲ ਦਬਾਓ।</string>
     <string name="update_allow_installs_button">ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="update_uninstall_first_title">ਪਹਿਲਾਂ ਇਹ ਸੰਸਕਰਣ ਅਣਇੰਸਟਾਲ ਕਰੋ</string>
-    <string name="update_uninstall_first_body">ਇਹ ਬਿਲਡ ਵੱਖਰੀ ਕੁੰਜੀ ਨਾਲ ਸਾਈਨ ਕੀਤਾ ਗਿਆ ਹੈ, ਇਸ ਲਈ Android ਇਸ ਨੂੰ ਮੌਜੂਦਾ ਵਾਲੇ ਉੱਤੇ ਇੰਸਟਾਲ ਨਹੀਂ ਕਰੇਗਾ। ਡਾਊਨਲੋਡ ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਫੋਲਡਰ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਵੀ ਉੱਥੇ ਹੀ ਰਹੇਗਾ।\n\n1. ਪਹਿਲਾਂ ਬੈਕਅੱਪ ਲਓ: ਸੈਟਿੰਗਾਂ → ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ → ਬੈਕਅੱਪ।\n2. Blazify ਅਣਇੰਸਟਾਲ ਕਰੋ।\n3. ਡਾਊਨਲੋਡ ਖੋਲ੍ਹੋ ਅਤੇ %s ’ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="update_uninstall_first_body">ਇਹ ਬਿਲਡ ਵੱਖਰੀ ਕੁੰਜੀ ਨਾਲ ਸਾਈਨ ਕੀਤਾ ਗਿਆ ਹੈ, ਇਸ ਲਈ Android ਇਸ ਨੂੰ ਮੌਜੂਦਾ ਵਾਲੇ ਉੱਤੇ ਇੰਸਟਾਲ ਨਹੀਂ ਕਰੇਗਾ। ਡਾਊਨਲੋਡ ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਫੋਲਡਰ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਵੀ ਉੱਥੇ ਹੀ ਰਹੇਗਾ।\n\n1. ਪਹਿਲਾਂ ਬੈਕਅੱਪ ਲਓ: ਸੈਟਿੰਗਾਂ → ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ → ਬੈਕਅੱਪ।\n2. Rymusix ਅਣਇੰਸਟਾਲ ਕਰੋ।\n3. ਡਾਊਨਲੋਡ ਖੋਲ੍ਹੋ ਅਤੇ %s ’ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="update_open_downloads">ਡਾਊਨਲੋਡ ਖੋਲ੍ਹੋ</string>
     <string name="update_no_download">ਇਸ ਰਿਲੀਜ਼ ਨਾਲ ਕੋਈ ਡਾਊਨਲੋਡ ਕਰਨਯੋਗ ਬਿਲਡ ਨਹੀਂ ਜੁੜਿਆ।</string>
     <string name="update_up_to_date">ਤੁਸੀਂ ਨਵੀਨਤਮ ਸੰਸਕਰਣ ’ਤੇ ਹੋ</string>
@@ -487,7 +487,7 @@
     <string name="enable_scrobbling">ਸਕ੍ਰੌਬਲਿੰਗ ਚਾਲੂ ਕਰੋ</string>
     <string name="lastfm_now_playing">ਹੁਣ ਚੱਲ ਰਿਹਾ ਸਥਿਤੀ ਭੇਜੋ</string>
     <string name="last_fm_send_likes">Loved ਅਤੇ Unloved ਸਿੰਕ ਕਰੋ</string>
-    <string name="last_fm_send_likes_description">Blazify ਵਿੱਚ ਗੀਤ ਪਸੰਦ ਜਾਂ ਨਾਪਸੰਦ ਕਰਨ ’ਤੇ Last.fm ਵਿੱਚ ਵੀ love ਜਾਂ unlove ਕਰੋ</string>
+    <string name="last_fm_send_likes_description">Rymusix ਵਿੱਚ ਗੀਤ ਪਸੰਦ ਜਾਂ ਨਾਪਸੰਦ ਕਰਨ ’ਤੇ Last.fm ਵਿੱਚ ਵੀ love ਜਾਂ unlove ਕਰੋ</string>
     <string name="logging_in">ਲਾਗ-ਇਨ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="japanese_dict_title">ਜਾਪਾਨੀ ਪੜ੍ਹਨ ਵਾਲਾ ਸ਼ਬਦਕੋਸ਼</string>
     <string name="japanese_dict_needed">ਜਾਪਾਨੀ ਬੋਲ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰਾਂ ਵਿੱਚ ਦਿਖਾਉਣ ਲਈ ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰੋ (%1$d MB, ਇੱਕ ਵਾਰ)</string>
@@ -500,7 +500,7 @@
     <string name="lastfm_own_key">ਤੁਹਾਡੀ Last.fm API ਕੁੰਜੀ</string>
     <string name="lastfm_own_key_set">ਜੋੜੀ ਗਈ</string>
     <string name="lastfm_own_key_missing">ਲਾਗ-ਇਨ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਲੋੜੀਂਦੀ</string>
-    <string name="lastfm_own_key_explain">Blazify ਦਾ ਇਹ ਸੰਸਕਰਣ Last.fm ਕੁੰਜੀ ਤੋਂ ਬਿਨਾਂ ਆਉਂਦਾ ਹੈ। ਲਗਭਗ ਦੋ ਮਿੰਟਾਂ ਵਿੱਚ Last.fm ’ਤੇ ਮੁਫ਼ਤ ਕੁੰਜੀ ਬਣਾਓ, ਫਿਰ API ਕੁੰਜੀ ਅਤੇ ਸਾਂਝਾ ਭੇਤ ਇੱਥੇ ਪੇਸਟ ਕਰੋ।</string>
+    <string name="lastfm_own_key_explain">Rymusix ਦਾ ਇਹ ਸੰਸਕਰਣ Last.fm ਕੁੰਜੀ ਤੋਂ ਬਿਨਾਂ ਆਉਂਦਾ ਹੈ। ਲਗਭਗ ਦੋ ਮਿੰਟਾਂ ਵਿੱਚ Last.fm ’ਤੇ ਮੁਫ਼ਤ ਕੁੰਜੀ ਬਣਾਓ, ਫਿਰ API ਕੁੰਜੀ ਅਤੇ ਸਾਂਝਾ ਭੇਤ ਇੱਥੇ ਪੇਸਟ ਕਰੋ।</string>
     <string name="lastfm_own_key_create">Last.fm ’ਤੇ ਕੁੰਜੀ ਬਣਾਓ</string>
     <string name="lastfm_api_key">API ਕੁੰਜੀ</string>
     <string name="lastfm_shared_secret">ਸਾਂਝਾ ਭੇਤ</string>
@@ -567,10 +567,10 @@
     <string name="wrapped_total_artists_subtitle">ਵੱਖ-ਵੱਖ ਕਲਾਕਾਰ!</string>
     <string name="wrapped_total_songs_title">ਤੁਸੀਂ ਸੁਣੇ ਹਨ</string>
     <string name="wrapped_total_songs_subtitle">ਵੱਖ-ਵੱਖ ਗੀਤ!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">ਵੇਖਣ ਦਾ ਸਮਾਂ ਆ ਗਿਆ ਕਿ ਤੁਸੀਂ ਇਸ ਸਾਲ ਕੀ-ਕੀ ਸੁਣਿਆ…</string>
     <string name="wrapped_intro_button">ਚੱਲੋ ਸ਼ੁਰੂ ਕਰੀਏ!</string>
-    <string name="wrapped_logo_content_description">Blazify ਲੋਗੋ</string>
+    <string name="wrapped_logo_content_description">Rymusix ਲੋਗੋ</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">ਤੁਹਾਡਾ WRAPPED ਤਿਆਰ ਹੈ!</string>
     <string name="wrapped_ready_subtitle">ਵੇਖਣ ਦਾ ਸਮਾਂ ਕਿ ਤੁਹਾਨੂੰ ਇਸ ਸਾਲ ਕੀ ਪਸੰਦ ਆਇਆ…</string>
@@ -612,7 +612,7 @@
     <string name="plays">ਵਾਰ ਚੱਲਿਆ</string>
     <string name="casting_to">%s ’ਤੇ ਕਾਸਟ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="progress_percent">ਪ੍ਰਗਤੀ %s%%</string>
-    <string name="listening_to_blazify">Blazify ਸੁਣ ਰਹੇ ਹਾਂ</string>
+    <string name="listening_to_Rymusix">Rymusix ਸੁਣ ਰਹੇ ਹਾਂ</string>
     <string name="open">ਖੋਲ੍ਹੋ</string>
     <string name="failed_to_create_image">ਚਿੱਤਰ ਬਣਾਉਣਾ ਅਸਫਲ ਰਿਹਾ: %s</string>
     <string name="copied_title">ਸਿਰਲੇਖ ਕਾਪੀ ਹੋਇਆ</string>
@@ -620,7 +620,7 @@
     <string name="error_playing">ਚਲਾਉਣ ਵਿੱਚ ਤਰੁੱਟੀ</string>
     <string name="failed_to_parse_proxy">ਪ੍ਰੌਕਸੀ URL ਸਮਝਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="error_playback_failed">ਚਲਾਉਣਾ ਅਸਫਲ ਰਿਹਾ</string>
-    <string name="error_age_restricted">ਇਸ ਗੀਤ ’ਤੇ ਉਮਰ ਦੀ ਪਾਬੰਦੀ ਹੈ, ਅਤੇ Blazify ਹਾਲੇ ਉਮਰ-ਪਾਬੰਦੀ ਵਾਲੇ ਗੀਤ ਨਹੀਂ ਚਲਾ ਸਕਦਾ।</string>
+    <string name="error_age_restricted">ਇਸ ਗੀਤ ’ਤੇ ਉਮਰ ਦੀ ਪਾਬੰਦੀ ਹੈ, ਅਤੇ Rymusix ਹਾਲੇ ਉਮਰ-ਪਾਬੰਦੀ ਵਾਲੇ ਗੀਤ ਨਹੀਂ ਚਲਾ ਸਕਦਾ।</string>
     <string name="error_job_cancelled">ਇਹ ਵੀਡੀਓ ਚਲਾਉਣ ਲਈ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ ਅਗਲੇ ਗੀਤ ’ਤੇ ਜਾਓ।</string>
     <string name="error_episode_save">ਐਪੀਸੋਡ ਸਾਂਭਣਾ ਅਸਫਲ ਰਿਹਾ</string>
     <string name="error_episode_remove">ਐਪੀਸੋਡ ਹਟਾਉਣਾ ਅਸਫਲ ਰਿਹਾ</string>
@@ -629,13 +629,13 @@
     <string name="view_channel">ਚੈਨਲ ਵੇਖੋ</string>
     <string name="album_art">ਐਲਬਮ ਆਰਟ</string>
     <string name="no_song_playing">ਕੋਈ ਗੀਤ ਨਹੀਂ ਚੱਲ ਰਿਹਾ</string>
-    <string name="tap_to_open">Blazify ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="tap_to_open">Rymusix ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="previous">ਪਿਛਲਾ</string>
     <string name="play_pause">ਚਲਾਓ/ਰੋਕੋ</string>
     <string name="next">ਅਗਲਾ</string>
     <string name="like">ਪਸੰਦ ਕਰੋ</string>
     <string name="not_playing">ਕੋਈ ਗੀਤ ਨਹੀਂ ਚੱਲ ਰਿਹਾ</string>
-    <string name="tap_to_play">Blazify ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="tap_to_play">Rymusix ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="widget_description">ਚਲਾਉਣ ਦੇ ਕੰਟਰੋਲਾਂ ਵਾਲਾ ਸੰਗੀਤ ਪਲੇਅਰ ਵਿਜੇਟ</string>
     <string name="turntable_widget_description">ਚਲਾਓ ਅਤੇ ਪਸੰਦ ਕੰਟਰੋਲਾਂ ਵਾਲਾ ਗੋਲ ਸੰਗੀਤ ਵਿਜੇਟ</string>
     <string name="widget_music_player">ਸੰਗੀਤ ਪਲੇਅਰ</string>
@@ -667,7 +667,7 @@
     <string name="listen_together_disconnected">ਡਿਸਕਨੈਕਟ ਹੈ</string>
     <string name="listen_together_connecting">ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="listen_together_error">ਕਨੈਕਸ਼ਨ ਤਰੁੱਟੀ</string>
-    <string name="listen_together_host_not_allowed">ਇਹ ਸਰਵਰ ਹਾਲੇ Blazify ਨੂੰ ਕਮਰੇ ਹੋਸਟ ਕਰਨ ਨਹੀਂ ਦਿੰਦਾ। ਤੁਸੀਂ ਫਿਰ ਵੀ ਕਿਸੇ ਹੋਰ ਦੇ ਬਣਾਏ ਕਮਰੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹੋ।</string>
+    <string name="listen_together_host_not_allowed">ਇਹ ਸਰਵਰ ਹਾਲੇ Rymusix ਨੂੰ ਕਮਰੇ ਹੋਸਟ ਕਰਨ ਨਹੀਂ ਦਿੰਦਾ। ਤੁਸੀਂ ਫਿਰ ਵੀ ਕਿਸੇ ਹੋਰ ਦੇ ਬਣਾਏ ਕਮਰੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹੋ।</string>
     <string name="listen_together_create_room">ਕਮਰਾ ਬਣਾਓ</string>
     <string name="listen_together_create_room_desc">ਕਮਰਾ ਬਣਾਓ ਅਤੇ ਕੋਡ ਆਪਣੇ ਦੋਸਤਾਂ ਨਾਲ ਸਾਂਝਾ ਕਰੋ</string>
     <string name="listen_together_join_room">ਕਮਰੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ</string>
@@ -777,7 +777,7 @@
     <string name="together_up_next">%d ਅੱਗੇ ਆਉਣ ਵਾਲੇ</string>
     <string name="together_suggested_by">%s ਵੱਲੋਂ ਸੁਝਾਇਆ</string>
     <string name="together_share_invite">ਸਾਂਝਾ ਕਰੋ</string>
-    <string name="together_invite_text">ਮੇਰੇ ਨਾਲ Blazify ’ਤੇ ਸੁਣੋ। ਕਮਰਾ %1$s: %2$s</string>
+    <string name="together_invite_text">ਮੇਰੇ ਨਾਲ Rymusix ’ਤੇ ਸੁਣੋ। ਕਮਰਾ %1$s: %2$s</string>
     <string name="together_qr">QR ਕੋਡ</string>
     <string name="together_scan_to_join">ਸ਼ਾਮਲ ਹੋਣ ਲਈ ਸਕੈਨ ਕਰੋ</string>
     <string name="together_scan_desc">ਸੱਦਾ ਖੋਲ੍ਹਣ ਲਈ ਫ਼ੋਨ ਦਾ ਕੈਮਰਾ ਇਸ ਕੋਡ ਵੱਲ ਕਰੋ।</string>
@@ -827,7 +827,7 @@
     <string name="crash_description">ਇੱਕ ਅਣਕਿਆਸੀ ਤਰੁੱਟੀ ਹੋਈ। ਸਮੱਸਿਆ ਠੀਕ ਕਰਨ ਵਿੱਚ ਸਾਡੀ ਮਦਦ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰੋ</string>
     <string name="crash_share_logs">ਲੌਗ ਸਾਂਝੇ ਕਰੋ</string>
     <string name="crash_share_title">ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ ਸਾਂਝੀ ਕਰੋ</string>
-    <string name="crash_report_subject">Blazify ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ</string>
+    <string name="crash_report_subject">Rymusix ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟ</string>
     <string name="crash_close">ਬੰਦ ਕਰੋ</string>
     <string name="crash_no_log">ਕੋਈ ਕ੍ਰੈਸ਼ ਲੌਗ ਉਪਲਬਧ ਨਹੀਂ</string>
     <string name="palette_dynamic">ਡਾਇਨੈਮਿਕ</string>
@@ -878,7 +878,7 @@
     <string name="clear_recognition_history_confirm">ਕੀ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਪਛਾਣ ਦਾ ਸਾਰਾ ਅਤੀਤ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
     <string name="delete_from_history">ਅਤੀਤ ਵਿੱਚੋਂ ਮਿਟਾਓ</string>
     <string name="re_listen">ਦੁਬਾਰਾ ਸੁਣੋ</string>
-    <string name="play_on_app">Blazify ’ਤੇ ਚਲਾਓ</string>
+    <string name="play_on_app">Rymusix ’ਤੇ ਚਲਾਓ</string>
     <string name="qs_tile_music_recognizer">ਸੰਗੀਤ ਪਛਾਣੋ</string>
     <string name="recognition_notification_channel_name">ਸੰਗੀਤ ਪਛਾਣ</string>
     <string name="recognition_notification_channel_desc">ਤੁਰੰਤ ਸੈਟਿੰਗਾਂ ਤੋਂ ਗੀਤ ਪਛਾਣਦੇ ਸਮੇਂ ਸੂਚਨਾ ਦਿਖਾਉਂਦਾ ਹੈ</string>
@@ -886,7 +886,7 @@
     <string name="recognition_notification_processing">ਪਛਾਣ ਰਿਹਾ ਹੈ…</string>
     <string name="recognition_notification_no_match">ਕੋਈ ਮੇਲ ਨਹੀਂ ਮਿਲਿਆ</string>
     <string name="recognition_notification_failed">ਪਛਾਣ ਅਸਫਲ ਰਹੀ</string>
-    <string name="listen_on_blazify">Blazify ’ਤੇ ਸੁਣੋ</string>
+    <string name="listen_on_Rymusix">Rymusix ’ਤੇ ਸੁਣੋ</string>
     <string name="map_csv_columns">CSV ਕਾਲਮ ਮਿਲਾਓ</string>
     <string name="first_row_is_header">ਪਹਿਲੀ ਕਤਾਰ ਸਿਰਲੇਖ ਹੈ</string>
     <string name="artist_name_column">ਕਲਾਕਾਰ ਦੇ ਨਾਮ ਦਾ ਕਾਲਮ</string>
@@ -898,7 +898,7 @@
     <string name="recently_converted">ਹਾਲ ਹੀ ਵਿੱਚ ਬਦਲੇ</string>
     <string name="column_label">ਕਾਲਮ %d</string>
     <string name="discord_connect_description">ਤੁਸੀਂ ਕੀ ਸੁਣ ਰਹੇ ਹੋ ਸਾਂਝਾ ਕਰਨ ਲਈ Discord ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ</string>
-    <string name="discord_information_warning">ਤੁਸੀਂ ਕੀ ਸੁਣ ਰਹੇ ਹੋ ਸਾਂਝਾ ਕਰਨ ਲਈ Blazify Discord ਦੀਆਂ ਜਨਤਕ OAuth2 ਅਤੇ Gateway API ਵਰਤਦਾ ਹੈ। ਪ੍ਰਮਾਣੀਕਰਨ ਇੱਕ ਸਥਾਨਕ ਬ੍ਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ ਜੋ ਕੋਡ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਆਪਣੇ-ਆਪ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਕੁਝ ਵੀ ਤੀਜੀ-ਧਿਰ ਸਰਵਰਾਂ ਨੂੰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਤੁਹਾਡਾ ਟੋਕਨ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਇਨਕ੍ਰਿਪਟ ਕੀਤੀਆਂ ਤਰਜੀਹਾਂ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕਦੇ ਸਾਂਝਾ ਨਹੀਂ ਹੁੰਦਾ। Blazify ਤੁਹਾਡੀ ਗਤੀਵਿਧੀ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਲਈ ਸਿੱਧਾ wss://gateway.discord.gg ਨਾਲ ਕਨੈਕਟ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਸਿਰਫ਼ ਘੱਟੋ-ਘੱਟ ਲੋੜੀਂਦੀ ਇਜਾਜ਼ਤ (sdk.social_layer_presence) ਮੰਗਦਾ ਹੈ।</string>
+    <string name="discord_information_warning">ਤੁਸੀਂ ਕੀ ਸੁਣ ਰਹੇ ਹੋ ਸਾਂਝਾ ਕਰਨ ਲਈ Rymusix Discord ਦੀਆਂ ਜਨਤਕ OAuth2 ਅਤੇ Gateway API ਵਰਤਦਾ ਹੈ। ਪ੍ਰਮਾਣੀਕਰਨ ਇੱਕ ਸਥਾਨਕ ਬ੍ਰਾਊਜ਼ਰ ਸੈਸ਼ਨ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ ਜੋ ਕੋਡ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਆਪਣੇ-ਆਪ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਕੁਝ ਵੀ ਤੀਜੀ-ਧਿਰ ਸਰਵਰਾਂ ਨੂੰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਤੁਹਾਡਾ ਟੋਕਨ ਇਸ ਡਿਵਾਈਸ ’ਤੇ ਇਨਕ੍ਰਿਪਟ ਕੀਤੀਆਂ ਤਰਜੀਹਾਂ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕਦੇ ਸਾਂਝਾ ਨਹੀਂ ਹੁੰਦਾ। Rymusix ਤੁਹਾਡੀ ਗਤੀਵਿਧੀ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਲਈ ਸਿੱਧਾ wss://gateway.discord.gg ਨਾਲ ਕਨੈਕਟ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਸਿਰਫ਼ ਘੱਟੋ-ਘੱਟ ਲੋੜੀਂਦੀ ਇਜਾਜ਼ਤ (sdk.social_layer_presence) ਮੰਗਦਾ ਹੈ।</string>
     <string name="discord_status_connecting">Discord ਨਾਲ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="discord_status_reconnecting">Discord ਨਾਲ ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="discord_status_connected">ਕਨੈਕਟ ਹੈ</string>
@@ -966,7 +966,7 @@
     <string name="jump_to_playing">ਚੱਲ ਰਹੇ ’ਤੇ ਜਾਓ</string>
     <string name="share_playlist">ਪਲੇਲਿਸਟ ਸਾਂਝੀ ਕਰੋ</string>
     <string name="share_playlist_ways">ਇੱਕ ਲਿੰਕ ਜਾਂ ਕੈਮਰੇ ਨਾਲ ਸਕੈਨ ਕਰਨ ਵਾਲਾ ਚੌਰਸ ਕੋਡ</string>
-    <string name="share_playlist_hint">Blazify ਵਾਲਾ ਕੋਈ ਵੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਪਲੇਲਿਸਟ ਰੱਖ ਸਕਦਾ ਹੈ। ਗੀਤ ਲਿੰਕ ਵਿੱਚ ਹੀ ਜਾਂਦੇ ਹਨ, ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਰਾਹੀਂ ਨਹੀਂ।</string>
+    <string name="share_playlist_hint">Rymusix ਵਾਲਾ ਕੋਈ ਵੀ ਇਸ ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਪਲੇਲਿਸਟ ਰੱਖ ਸਕਦਾ ਹੈ। ਗੀਤ ਲਿੰਕ ਵਿੱਚ ਹੀ ਜਾਂਦੇ ਹਨ, ਕਿਸੇ ਵੈੱਬਸਾਈਟ ਰਾਹੀਂ ਨਹੀਂ।</string>
     <string name="shared_playlist_title">ਇਹ ਪਲੇਲਿਸਟ ਰੱਖੀਏ?</string>
     <string name="shared_playlist_kept">%2$d ਵਿੱਚੋਂ %1$d ਗੀਤ ਰੱਖੇ</string>
     <string name="shared_playlist_failed">ਉਹ ਪਲੇਲਿਸਟ ਰੱਖੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
@@ -1010,7 +1010,7 @@
     <string name="like_what_i_do">ਮੇਰਾ ਕੰਮ ਪਸੰਦ ਹੈ?</string>
     <string name="buy_mo_a_coffee">ਮੈਨੂੰ ਇੱਕ ਕੌਫ਼ੀ ਪਿਲਾਓ!</string>
     <string name="community_and_info">ਭਾਈਚਾਰਾ ਅਤੇ ਜਾਣਕਾਰੀ</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">ਉਹਨਾਂ ਦਾ ਮਨਪਸੰਦ ਗੀਤ ਚਲਾਉਣਾ ਹੈ?</string>
     <string name="yeah">ਹਾਂ!</string>
     <string name="stands_with_palestine">ਇਹ ਪ੍ਰੋਜੈਕਟ ਫ਼ਲਸਤੀਨ ਦੇ ਨਾਲ ਖੜ੍ਹਾ ਹੈ 🇵🇸</string>
@@ -1125,11 +1125,11 @@
     <string name="downloads">ਡਾਊਨਲੋਡ</string>
     <string name="no_recently_played">ਹਾਲੇ ਕੋਈ ਹਾਲੀਆ ਚਲਾਇਆ ਗੀਤ ਨਹੀਂ।</string>
     <string name="no_recommendations">ਹਾਲੇ ਕੋਈ ਸਿਫ਼ਾਰਸ਼ ਨਹੀਂ।</string>
-    <string name="about_developer_role">ਡਿਵੈਲਪਰ</string>
-    <string name="about_me_body">ਮੈਂ Rajendra Pandey ਹਾਂ, ਨੇਪਾਲ ਦਾ ਇੱਕ ਸੁਤੰਤਰ ਐਪ ਡਿਵੈਲਪਰ ਜਿਸ ਨੂੰ ਵਿਚਾਰਾਂ ਨੂੰ ਨਿਖਰੇ ਹੋਏ, ਰੋਜ਼ਾਨਾ ਦੇ ਤਜਰਬਿਆਂ ਵਿੱਚ ਬਦਲਣਾ ਪਸੰਦ ਹੈ। Blazify ਸੰਗੀਤ ਸਟ੍ਰੀਮਿੰਗ ਬਾਰੇ ਮੇਰਾ ਨਜ਼ਰੀਆ ਹੈ: ਤੇਜ਼, ਸੋਹਣਾ ਅਤੇ ਨਿੱਜੀ, ਜੋ Kotlin ਅਤੇ Jetpack Compose ਨਾਲ ਮੁੱਢ ਤੋਂ ਬਣਾਇਆ ਗਿਆ ਹੈ। ਮੈਨੂੰ ਉਹਨਾਂ ਛੋਟੀਆਂ-ਛੋਟੀਆਂ ਗੱਲਾਂ ਦੀ ਪਰਵਾਹ ਹੈ ਜੋ ਐਪ ਨੂੰ ਸੌਖਾ ਮਹਿਸੂਸ ਕਰਾਉਂਦੀਆਂ ਹਨ, ਅਤੇ ਮੈਂ ਇਸ ਨੂੰ ਹੋਰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਲੱਗਾ ਰਹਿੰਦਾ ਹਾਂ। ਇੱਥੇ ਹੋਣ ਅਤੇ ਮੇਰੇ ਕੰਮ ਨੂੰ ਆਪਣੇ ਦਿਨ ਦਾ ਹਿੱਸਾ ਬਣਾਉਣ ਲਈ ਧੰਨਵਾਦ।</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">ਮੈਨੂੰ ਇੱਕ ਕੌਫ਼ੀ ਪਿਲਾਓ</string>
     <string name="coffee_dialog_subtitle">Blazify ਦੀ ਸਹਾਇਤਾ ਲਈ ਕੋਡ ਸਕੈਨ ਕਰੋ</string>
-    <string name="made_with_love">Rajendra Pandey ਵੱਲੋਂ ❤️ ਨਾਲ ਬਣਾਇਆ</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">GPL-3.0 ਅਧੀਨ ਮੁਫ਼ਤ ਅਤੇ ਓਪਨ ਸੋਰਸ</string>
     <string name="arrange">ਕ੍ਰਮ ਲਾਓ</string>
     <string name="created_by_you">ਤੁਹਾਡੇ ਵੱਲੋਂ ਬਣਾਈਆਂ</string>
@@ -1184,17 +1184,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">ਵੇਰਵੇ ਸੰਪਾਦਿਤ ਕਰੋ</string>
-    <string name="edit_tags_desc">Blazify ਵਿੱਚ ਦਿਖਣ ਵਾਲਾ ਸਿਰਲੇਖ, ਕਲਾਕਾਰ ਜਾਂ ਐਲਬਮ ਬਦਲੋ</string>
+    <string name="edit_tags_desc">Rymusix ਵਿੱਚ ਦਿਖਣ ਵਾਲਾ ਸਿਰਲੇਖ, ਕਲਾਕਾਰ ਜਾਂ ਐਲਬਮ ਬਦਲੋ</string>
     <string name="edit_tags_title">ਸਿਰਲੇਖ</string>
     <string name="edit_tags_artist">ਕਲਾਕਾਰ</string>
     <string name="edit_tags_album">ਐਲਬਮ</string>
     <string name="edit_tags_save">ਸਾਂਭੋ</string>
     <string name="edit_tags_reset">ਫਾਈਲ ਦੇ ਟੈਗ ਵਰਤੋ</string>
-    <string name="edit_tags_note">ਸਿਰਫ਼ Blazify ਵਿੱਚ ਦਿਖਦਾ ਹੈ। ਫਾਈਲ ਨੂੰ ਨਹੀਂ ਛੇੜਿਆ ਜਾਂਦਾ, ਇਸ ਲਈ ਹੋਰ ਐਪਾਂ ਨੂੰ ਇਸ ਦੇ ਅਸਲ ਟੈਗ ਹੀ ਦਿਖਦੇ ਹਨ।</string>
-    <string name="local_music_permission">Blazify ਨੂੰ ਆਡੀਓ ਫਾਈਲਾਂ ਪੜ੍ਹਨ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ</string>
+    <string name="edit_tags_note">ਸਿਰਫ਼ Rymusix ਵਿੱਚ ਦਿਖਦਾ ਹੈ। ਫਾਈਲ ਨੂੰ ਨਹੀਂ ਛੇੜਿਆ ਜਾਂਦਾ, ਇਸ ਲਈ ਹੋਰ ਐਪਾਂ ਨੂੰ ਇਸ ਦੇ ਅਸਲ ਟੈਗ ਹੀ ਦਿਖਦੇ ਹਨ।</string>
+    <string name="local_music_permission">Rymusix ਨੂੰ ਆਡੀਓ ਫਾਈਲਾਂ ਪੜ੍ਹਨ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ</string>
     <string name="blaze_greeting_default_name">ਸੰਗੀਤ ਪ੍ਰੇਮੀ</string>
-    <string name="star_on_github">GitHub ’ਤੇ Blazify ਨੂੰ ਸਟਾਰ ਦਿਓ</string>
-    <string name="star_prompt_title">Blazify ਪਸੰਦ ਆ ਰਿਹਾ ਹੈ?</string>
+    <string name="star_on_github">GitHub ’ਤੇ Rymusix ਨੂੰ ਸਟਾਰ ਦਿਓ</string>
+    <string name="star_prompt_title">Rymusix ਪਸੰਦ ਆ ਰਿਹਾ ਹੈ?</string>
     <string name="star_prompt_body">ਇਹ ਇੱਕ ਵਿਅਕਤੀ ਵੱਲੋਂ ਬਣਾਇਆ ਅਤੇ ਮੁਫ਼ਤ ਦਿੱਤਾ ਗਿਆ ਹੈ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਅਤੇ ਬਿਨਾਂ ਕੋਈ ਟ੍ਰੈਕਿੰਗ। GitHub ’ਤੇ ਇੱਕ ਸਟਾਰ ਹੀ ਮੁੱਖ ਤਰੀਕਾ ਹੈ ਜਿਸ ਨਾਲ ਹੋਰ ਲੋਕ ਇਸ ਨੂੰ ਲੱਭਦੇ ਹਨ।</string>
     <string name="star_prompt_yes">ਸਟਾਰ ਦਿਓ</string>
     <string name="star_prompt_later">ਬਾਅਦ ਵਿੱਚ</string>
@@ -1251,7 +1251,7 @@
     <string name="hint_backup">ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਐਕਸਪੋਰਟ ਜਾਂ ਇੰਪੋਰਟ ਕਰੋ</string>
     <string name="hint_about">ਸੰਸਕਰਣ ਅਤੇ ਡਿਵੈਲਪਰ</string>
     <string name="hint_changelog">ਇਸ ਸੰਸਕਰਣ ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
-    <string name="hint_links">Blazify ਲਿੰਕ ਡੀਫ਼ਾਲਟ ਰੂਪ ਵਿੱਚ ਖੋਲ੍ਹੋ</string>
+    <string name="hint_links">Rymusix ਲਿੰਕ ਡੀਫ਼ਾਲਟ ਰੂਪ ਵਿੱਚ ਖੋਲ੍ਹੋ</string>
     <string name="hint_updater">ਅੱਪਡੇਟਾਂ ਦੀ ਜਾਂਚ ਕਰੋ</string>
     <string name="player_theme">ਪਲੇਅਰ ਥੀਮ</string>
     <string name="player_theme_desc">ਪਲੇਅਰ ਲੇਆਊਟ ਚੁਣੋ</string>
@@ -1311,7 +1311,7 @@
     <string name="offline_mix">ਇਸ ਫ਼ੋਨ ’ਤੇ ਸਾਂਭੇ</string>
     <string name="offline_mix_empty">ਕੋਈ ਕਨੈਕਸ਼ਨ ਨਹੀਂ, ਅਤੇ ਇਸ ਫ਼ੋਨ ’ਤੇ ਹਾਲੇ ਕੋਈ ਗੀਤ ਸਾਂਭਿਆ ਨਹੀਂ। ਆਫ਼ਲਾਈਨ ਸੁਣਨ ਲਈ ਗੀਤ ਡਾਊਨਲੋਡ ਕਰੋ।</string>
     <string name="accounts_and_channels">ਖਾਤੇ ਅਤੇ ਚੈਨਲ</string>
-    <string name="accounts_restart_note">Blazify ਤੁਹਾਡੇ ਚੁਣੇ ਖਾਤੇ ’ਤੇ ਮੁੜ-ਚਾਲੂ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਸ ਦੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਆ ਜਾਂਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਬਣੇ ਰਹਿੰਦੇ ਹਨ।</string>
+    <string name="accounts_restart_note">Rymusix ਤੁਹਾਡੇ ਚੁਣੇ ਖਾਤੇ ’ਤੇ ਮੁੜ-ਚਾਲੂ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਸ ਦੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਆ ਜਾਂਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਡਾਊਨਲੋਡ ਬਣੇ ਰਹਿੰਦੇ ਹਨ।</string>
     <string name="accounts_channels_heading">ਇਸ ਖਾਤੇ ਦੇ ਚੈਨਲ</string>
     <string name="accounts_other_heading">ਹੋਰ ਖਾਤੇ</string>
     <string name="accounts_add_another">ਇੱਕ ਹੋਰ ਖਾਤਾ ਜੋੜੋ</string>
@@ -1326,7 +1326,7 @@
     <string name="accounts_sign_in_hint">ਆਪਣੀਆਂ ਪਲੇਲਿਸਟਾਂ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਲਈ Google ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ</string>
     <string name="accounts_tap_to_manage">ਤੁਹਾਡਾ ਖਾਤਾ, ਚੈਨਲ ਅਤੇ ਸਿੰਕ</string>
     <string name="update_card_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
-    <string name="update_card_text">Blazify %1$s ਡਾਊਨਲੋਡ ਲਈ ਤਿਆਰ ਹੈ</string>
+    <string name="update_card_text">Rymusix %1$s ਡਾਊਨਲੋਡ ਲਈ ਤਿਆਰ ਹੈ</string>
     <string name="accounts_switching">ਬਦਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="accounts_expired">ਉਹ ਖਾਤਾ ਸਾਈਨ ਆਊਟ ਹੈ। ਵਰਤਣ ਲਈ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਜੋੜੋ।</string>
     <string name="mini_player_buttons">ਬਟਨ</string>
@@ -1336,7 +1336,7 @@
     <string name="festival_greeting_diwali">ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ</string>
     <string name="festival_wish_lights">ਤੁਹਾਨੂੰ ਅਤੇ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਨੂੰ ਰੌਸ਼ਨੀ, ਪਿਆਰ ਅਤੇ ਸੰਗੀਤ</string>
     <string name="festival_touches">ਤਿਉਹਾਰਾਂ ਦੀ ਰੌਣਕ</string>
-    <string name="festival_touches_desc">ਤੁਹਾਡੇ ਦੇਸ਼ ਦੇ ਵੱਡੇ ਤਿਉਹਾਰਾਂ ’ਤੇ ਤਿਉਹਾਰੀ Blazify ਲੋਗੋ। ਜਸ਼ਨ ਮਨਾਉਣ ਲਈ ਇਸ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="festival_touches_desc">ਤੁਹਾਡੇ ਦੇਸ਼ ਦੇ ਵੱਡੇ ਤਿਉਹਾਰਾਂ ’ਤੇ ਤਿਉਹਾਰੀ Rymusix ਲੋਗੋ। ਜਸ਼ਨ ਮਨਾਉਣ ਲਈ ਇਸ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="festival_greeting_christmas">ਕ੍ਰਿਸਮਸ ਦੀਆਂ ਵਧਾਈਆਂ</string>
     <string name="festival_greeting_new_year">ਨਵਾਂ ਸਾਲ ਮੁਬਾਰਕ</string>
     <string name="festival_greeting_music_day">ਵਿਸ਼ਵ ਸੰਗੀਤ ਦਿਵਸ ਮੁਬਾਰਕ</string>
@@ -1350,10 +1350,10 @@
     <string name="festival_turned_off">ਤਿਉਹਾਰੀ ਮੋਡ ਬੰਦ ਹੈ। ਇਸ ਨੂੰ ਦਿੱਖ ਅਤੇ ਅਹਿਸਾਸ › ਘਰ ਵਿੱਚ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰੋ।</string>
     <string name="artist_latest_release">ਨਵੀਨਤਮ ਰਿਲੀਜ਼</string>
     <string name="artist_you_and">ਤੁਸੀਂ ਅਤੇ %1$s</string>
-    <string name="star_prompt_title_short">Blazify ਪਸੰਦ ਆ ਰਿਹਾ ਹੈ?</string>
+    <string name="star_prompt_title_short">Rymusix ਪਸੰਦ ਆ ਰਿਹਾ ਹੈ?</string>
     <string name="star_prompt_body_short">GitHub ’ਤੇ ਇੱਕ ਸਟਾਰ ਦੂਜਿਆਂ ਨੂੰ ਇਸ ਨੂੰ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਇਹ ਮੁਫ਼ਤ ਹੈ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਦੇ।</string>
     <string name="star_prompt_already">ਪਹਿਲਾਂ ਹੀ ਸਟਾਰ ਦਿੱਤਾ</string>
-    <string name="update_prompt_title">Blazify %s ਆ ਗਿਆ ਹੈ</string>
+    <string name="update_prompt_title">Rymusix %s ਆ ਗਿਆ ਹੈ</string>
     <string name="update_prompt_body">ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਸੁਧਾਰ ਤਿਆਰ ਹਨ। ਤੁਹਾਡਾ ਸੰਗੀਤ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਬਿਲਕੁਲ ਉਵੇਂ ਹੀ ਰਹਿਣਗੇ।</string>
     <string name="update_prompt_update">ਅੱਪਡੇਟ ਕਰੋ</string>
     <string name="import_spotify_csv_tip">ਪੂਰੀ ਸੂਚੀ ਲਈ, ਇਸ ਨੂੰ CSV ਫਾਈਲ ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ (Exportify ਇਹ ਤੁਹਾਡੇ ਆਪਣੇ Spotify ਸਾਈਨ-ਇਨ ਨਾਲ ਕਰਦਾ ਹੈ), ਫਿਰ ਸੈਟਿੰਗਾਂ › ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ › CSV ਪਲੇਲਿਸਟ ਇੰਪੋਰਟ ਕਰੋ ਵਰਤੋ।</string>
@@ -1387,7 +1387,7 @@
     <string name="hint_whats_new">ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ, ਹਰੇਕ ਦੇ ਛੋਟੇ ਡੈਮੋ ਨਾਲ</string>
     <string name="whats_new_title">%1$s ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_section_new">ਇਸ ਸੰਸਕਰਣ ਵਿੱਚ ਨਵਾਂ</string>
-    <string name="whats_new_section_core">Blazify ਕੀ ਕਰ ਸਕਦਾ ਹੈ</string>
+    <string name="whats_new_section_core">Rymusix ਕੀ ਕਰ ਸਕਦਾ ਹੈ</string>
     <string name="whats_new_see_all">ਸਾਰੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵੇਖੋ</string>
     <string name="whats_new_see_fewer">ਘੱਟ ਦਿਖਾਓ</string>
     <string name="whats_new_release_notes">ਪੂਰੇ ਰਿਲੀਜ਼ ਨੋਟਸ</string>
@@ -1444,7 +1444,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> ਦੋਸਤਾਂ ਨਾਲ ਇੱਕਸਾਰ ਚਲਾਉਂਦਾ ਹੈ</string>
     <string name="whats_new_core_together_desc">ਕਮਰੇ ਦਾ ਕੋਡ ਸਾਂਝਾ ਕਰੋ ਅਤੇ ਹਰ ਕੋਈ ਇੱਕੋ ਪਲ ਇੱਕੋ ਗੀਤ ਸੁਣਦਾ ਹੈ।</string>
     <string name="whats_new_core_recognition_title">ਆਲੇ-ਦੁਆਲੇ ਚੱਲ ਰਿਹਾ ਗੀਤ <annotation type="accent">ਪਛਾਣੋ</annotation></string>
-    <string name="whats_new_core_recognition_desc">ਖੋਜ ਬਾਰ ਵਿੱਚ ਧੁਨੀ ਲਹਿਰ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ Blazify ਗੀਤ ਦਾ ਨਾਮ ਦੱਸਦਾ ਹੈ।</string>
+    <string name="whats_new_core_recognition_desc">ਖੋਜ ਬਾਰ ਵਿੱਚ ਧੁਨੀ ਲਹਿਰ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ Rymusix ਗੀਤ ਦਾ ਨਾਮ ਦੱਸਦਾ ਹੈ।</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">ਤੁਹਾਡਾ ਆਪਣਾ ਸੰਗੀਤ</annotation> ਸਟ੍ਰੀਮਿੰਗ ਦੇ ਨਾਲ ਚੱਲਦਾ ਹੈ</string>
     <string name="whats_new_core_local_music_desc">ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀਆਂ ਸੰਗੀਤ ਫਾਈਲਾਂ ਉਹੀ ਲਾਇਬ੍ਰੇਰੀ, ਕਤਾਰ ਅਤੇ ਪਲੇਅਰ ਵਰਤਦੀਆਂ ਹਨ।</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">ਦਿੱਖ ਅਤੇ ਅਹਿਸਾਸ</annotation> ਐਪ ਦੀ ਸ਼ੈਲੀ ਬਦਲਦਾ ਹੈ</string>
@@ -1454,7 +1454,7 @@
     <string name="whats_new_core_cast_title">ਆਪਣੇ TV ’ਤੇ <annotation type="accent">ਕਾਸਟ ਕਰੋ</annotation></string>
     <string name="whats_new_core_cast_desc">ਪਲੇਅਰ ਤੋਂ ਸੰਗੀਤ ਨੂੰ Chromecast ਜਾਂ Google TV ’ਤੇ ਭੇਜੋ।</string>
     <string name="whats_new_import_title"><annotation type="accent">ਕਿਸੇ ਵੀ ਐਪ</annotation> ਤੋਂ ਪਲੇਲਿਸਟਾਂ ਲਿਆਓ</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Blazify ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ਜਾਂ Gaana ਦਾ ਲਿੰਕ ਪੇਸਟ ਕਰੋ। Rymusix ਐਪ ਨੂੰ ਪਛਾਣ ਲੈਂਦਾ ਹੈ ਅਤੇ ਹਰ ਗੀਤ ਲੱਭ ਲੈਂਦਾ ਹੈ।</string>
     <string name="wrapped_msg_1_tease">ਮੈਨੂੰ ਸੱਚਮੁੱਚ ਉਮੀਦ ਹੈ ਕਿ ਤੁਸੀਂ ਨਿਰਾਸ਼ ਨਹੀਂ ਹੋ...</string>
     <string name="wrapped_msg_1_reveal">ਇਹ **%d ਮਿੰਟ** ਹਨ। ਹਾਲੇ ਤਾਂ ਸ਼ੁਰੂਆਤ ਹੈ?</string>
     <string name="wrapped_msg_2_tease">ਪਾਣੀ ਪਰਖ ਰਹੇ ਹੋ, ਹੈ ਨਾ?</string>
@@ -1463,7 +1463,7 @@
     <string name="wrapped_msg_3_reveal">**%d ਮਿੰਟ** ਛੋਟੇ, ਮਿੱਠੇ ਅਤੇ ਮੁੱਦੇ ਦੀ ਗੱਲ।</string>
     <string name="wrapped_msg_4_tease">ਕਹਿੰਦੇ ਹਨ, ਚੁੱਪ ਸੋਨਾ ਹੈ...</string>
     <string name="wrapped_msg_4_reveal">ਪਰ ਤੁਸੀਂ **%d ਮਿੰਟ** ਦਾ ਸ਼ੋਰ ਚੁਣਿਆ।</string>
-    <string name="wrapped_msg_5_tease">ਲੱਗਦਾ ਹੈ ਤੁਹਾਨੂੰ Blazify ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਲਿਆ...</string>
+    <string name="wrapped_msg_5_tease">ਲੱਗਦਾ ਹੈ ਤੁਹਾਨੂੰ Rymusix ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਲਿਆ...</string>
     <string name="wrapped_msg_5_reveal">ਅਤੇ ਤੁਸੀਂ **%d ਮਿੰਟ** ਧੁਨਾਂ ਦੇ ਨਾਮ ਕੀਤੇ।</string>
     <string name="wrapped_msg_6_tease">ਸੰਗੀਤ ਤੋਂ ਬਾਹਰ ਵੀ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਹੈ।</string>
     <string name="wrapped_msg_6_reveal">**%d ਮਿੰਟ** ਇੱਕ ਸਿਹਤਮੰਦ ਸੰਤੁਲਨ ਹੈ। ਅਸੀਂ ਇਸ ਦੀ ਕਦਰ ਕਰਦੇ ਹਾਂ।</string>

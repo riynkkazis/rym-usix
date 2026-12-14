@@ -263,7 +263,7 @@
     <string name="listenbrainz_get_token_desc">ListenBrainz ayarlar səhifənizi açır</string>
     <string name="listenbrainz_forget">Bu tokeni unut</string>
     <string name="listenbrainz_forget_desc">Göndərməni dayandırır və tokeni bu telefondan silir</string>
-    <string name="sponsorblock_desc">Musiqi videolarında danışıq, titr və sponsor fasilələrini keçmək üçün SponsorBlock icmasının qeydlərindən istifadə edir. Blazify kodun yalnız bir neçə simvolu ilə soruşur, ona görə server nə dinlədiyinizi heç vaxt bilmir.</string>
+    <string name="sponsorblock_desc">Musiqi videolarında danışıq, titr və sponsor fasilələrini keçmək üçün SponsorBlock icmasının qeydlərindən istifadə edir. Rymusix kodun yalnız bir neçə simvolu ilə soruşur, ona görə server nə dinlədiyinizi heç vaxt bilmir.</string>
     <string name="sponsorblock_categories">Nə ötürülsün</string>
     <string name="sponsorblock_non_music">Musiqi olmayan hər şey</string>
     <string name="sponsorblock_sponsor">Sponsor fasilələri</string>
@@ -302,22 +302,22 @@
     <string name="release_notes">Buraxılış qeydləri</string>
     <string name="changelog">Dəyişikliklər</string>
     <string name="changelog_empty">Dəyişiklik siyahısı yoxdur</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub-da bax</string>
     <string name="genres">Janrlar</string>
     <string name="all_genres">Bütün janrlar</string>
     <string name="fewer_genres">Daha az janr</string>
     <string name="developer_heading">Tərtibatçı ilə tanış olun</string>
-    <string name="developer_role">Blazify-ı Kathmandudan hazırlayır</string>
-    <string name="developer_role_short">Tərtibatçı, Kathmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Ulduz ver</string>
     <string name="update_check_idle">Yoxlamaq üçün toxunun</string>
     <string name="update_check_running">Yoxlanılır…</string>
     <string name="update_check_latest">Ən yeni versiya sizdədir</string>
     <string name="update_check_available">%1$s çıxıb. Almaq üçün toxunun</string>
     <string name="update_check_failed">Yoxlamaq alınmadı. Yenidən cəhd üçün toxunun</string>
-    <string name="developer_bio">Blazify-ı tək özüm, açıq şəkildə hazırlayıram. Hər şey ona görə başladı ki, mənim düşündüyüm kimi görünən musiqi pleyeri istəyirdim, insanlar da məndən onun surətini istəməyə başladılar. Hər versiyaya daxil olanlar əsasən insanların mənə xarab və ya çatışmayan dediyi şeylərdir.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Veb sayt</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Mənim digər tətbiqlərim</string>
@@ -462,7 +462,7 @@
     <string name="update_available_title">Yeniləmə mövcuddur</string>
     <string name="update_channel_name">Tətbiq yeniləmələri</string>
     <string name="update_channel_desc">Yeni tətbiq versiyaları haqqında bildirişlər</string>
-    <string name="update_new_version">Blazify %s mövcuddur</string>
+    <string name="update_new_version">Rymusix %s mövcuddur</string>
     <string name="update_download">Yüklə</string>
     <string name="update_downloading">Yüklənir… %1$d%%</string>
     <string name="update_downloading_indeterminate">Yüklənir…</string>
@@ -470,10 +470,10 @@
     <string name="update_later">Sonra</string>
     <string name="update_saved_to_downloads">Yükləmələr qovluğuna %s adı ilə saxlanıldı</string>
     <string name="update_failed">Yükləmə alınmadı: %s</string>
-    <string name="update_allow_installs">Blazify-a tətbiq quraşdırmaq icazəsi lazımdır. İcazə verin, sonra yenidən Quraşdır düyməsini basın.</string>
+    <string name="update_allow_installs">Rymusix-a tətbiq quraşdırmaq icazəsi lazımdır. İcazə verin, sonra yenidən Quraşdır düyməsini basın.</string>
     <string name="update_allow_installs_button">Ayarları aç</string>
     <string name="update_uninstall_first_title">Əvvəlcə bu versiyanı silin</string>
-    <string name="update_uninstall_first_body">Bu versiya fərqli açarla imzalanıb, ona görə Android onu cari versiyanın üzərinə quraşdırmayacaq. Yüklənmiş fayl Yükləmələr qovluğunda saxlanılır və sonra da orada olacaq.\n\n1. Əvvəlcə ehtiyat nüsxə çıxarın: Ayarlar → Ehtiyat nüsxə və bərpa → Ehtiyat nüsxə.\n2. Blazify-ı silin.\n3. Yükləmələri açın və %s faylına toxunun.</string>
+    <string name="update_uninstall_first_body">Bu versiya fərqli açarla imzalanıb, ona görə Android onu cari versiyanın üzərinə quraşdırmayacaq. Yüklənmiş fayl Yükləmələr qovluğunda saxlanılır və sonra da orada olacaq.\n\n1. Əvvəlcə ehtiyat nüsxə çıxarın: Ayarlar → Ehtiyat nüsxə və bərpa → Ehtiyat nüsxə.\n2. Rymusix-ı silin.\n3. Yükləmələri açın və %s faylına toxunun.</string>
     <string name="update_open_downloads">Yükləmələri aç</string>
     <string name="update_no_download">Bu buraxılışa yüklənə bilən fayl əlavə edilməyib.</string>
     <string name="update_up_to_date">Ən son versiyadan istifadə edirsiniz</string>
@@ -496,7 +496,7 @@
     <string name="enable_scrobbling">Skrobblinqi aktiv et</string>
     <string name="lastfm_now_playing">\"İndi oxunur\" statusunu göndər</string>
     <string name="last_fm_send_likes">Sevimliləri sinxronlaşdır</string>
-    <string name="last_fm_send_likes_description">Blazify-da mahnını bəyəndikdə və ya bəyənməni geri götürdükdə Last.fm-də də sevimlilərə əlavə et və ya çıxar</string>
+    <string name="last_fm_send_likes_description">Rymusix-da mahnını bəyəndikdə və ya bəyənməni geri götürdükdə Last.fm-də də sevimlilərə əlavə et və ya çıxar</string>
     <string name="logging_in">Daxil olunur…</string>
     <string name="japanese_dict_title">Yapon oxunuş lüğəti</string>
     <string name="japanese_dict_needed">Yapon mahnı sözlərini latın hərfləri ilə göstərmək üçün yükləyin (%1$d MB, bir dəfə)</string>
@@ -509,7 +509,7 @@
     <string name="lastfm_own_key">Last.fm API açarınız</string>
     <string name="lastfm_own_key_set">Əlavə edilib</string>
     <string name="lastfm_own_key_missing">Daxil olmazdan əvvəl lazımdır</string>
-    <string name="lastfm_own_key_explain">Blazify-ın bu versiyası Last.fm açarı olmadan gəlir. Last.fm-də təxminən iki dəqiqəyə pulsuz açar yaradın, sonra API açarını və paylaşılan sirri bura yapışdırın.</string>
+    <string name="lastfm_own_key_explain">Rymusix-ın bu versiyası Last.fm açarı olmadan gəlir. Last.fm-də təxminən iki dəqiqəyə pulsuz açar yaradın, sonra API açarını və paylaşılan sirri bura yapışdırın.</string>
     <string name="lastfm_own_key_create">Last.fm-də açar yarat</string>
     <string name="lastfm_api_key">API açarı</string>
     <string name="lastfm_shared_secret">Paylaşılan sirr</string>
@@ -576,10 +576,10 @@
     <string name="wrapped_total_artists_subtitle">fərqli sənətçi!</string>
     <string name="wrapped_total_songs_title">Siz dinləmisiniz</string>
     <string name="wrapped_total_songs_subtitle">fərqli mahnı!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">bu il boyu nə dinlədiyinizə baxmaq vaxtıdır…</string>
     <string name="wrapped_intro_button">başlayaq!</string>
-    <string name="wrapped_logo_content_description">Blazify loqosu</string>
+    <string name="wrapped_logo_content_description">Rymusix loqosu</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">WRAPPED-İNİZ HAZIRDIR!</string>
     <string name="wrapped_ready_subtitle">Bu il nələri sevdiyinizə baxmaq vaxtıdır…</string>
@@ -621,7 +621,7 @@
     <string name="plays">dinlənmə</string>
     <string name="casting_to">%s cihazına ötürülür</string>
     <string name="progress_percent">İrəliləmə %s%%</string>
-    <string name="listening_to_blazify">Blazify-da dinləyir</string>
+    <string name="listening_to_Rymusix">Rymusix-da dinləyir</string>
     <string name="open">Aç</string>
     <string name="failed_to_create_image">Şəkil yaratmaq alınmadı: %s</string>
     <string name="copied_title">Ad kopyalandı</string>
@@ -629,7 +629,7 @@
     <string name="error_playing">Oxutma xətası</string>
     <string name="failed_to_parse_proxy">Proksi URL-ni emal etmək alınmadı</string>
     <string name="error_playback_failed">Oxutma alınmadı</string>
-    <string name="error_age_restricted">Bu mahnının yaş məhdudiyyəti var və Blazify hələ yaş məhdudiyyətli mahnıları oxuda bilmir.</string>
+    <string name="error_age_restricted">Bu mahnının yaş məhdudiyyəti var və Rymusix hələ yaş məhdudiyyətli mahnıları oxuda bilmir.</string>
     <string name="error_job_cancelled">Video oxutmaq üçün əlçatan deyil. Yenidən cəhd edin və ya növbəti mahnıya keçin.</string>
     <string name="error_episode_save">Epizodu saxlamaq alınmadı</string>
     <string name="error_episode_remove">Epizodu silmək alınmadı</string>
@@ -638,13 +638,13 @@
     <string name="view_channel">Kanala bax</string>
     <string name="album_art">Albom üzlüyü</string>
     <string name="no_song_playing">Heç bir mahnı oxunmur</string>
-    <string name="tap_to_open">Blazify-ı açmaq üçün toxunun</string>
+    <string name="tap_to_open">Rymusix-ı açmaq üçün toxunun</string>
     <string name="previous">Əvvəlki</string>
     <string name="play_pause">Oxut/Dayandır</string>
     <string name="next">Növbəti</string>
     <string name="like">Bəyən</string>
     <string name="not_playing">Heç bir mahnı oxunmur</string>
-    <string name="tap_to_play">Blazify-ı açmaq üçün toxunun</string>
+    <string name="tap_to_play">Rymusix-ı açmaq üçün toxunun</string>
     <string name="widget_description">İdarəetmə düymələri olan musiqi pleyeri vidceti</string>
     <string name="turntable_widget_description">Oxutma və bəyənmə düymələri olan dairəvi musiqi vidceti</string>
     <string name="widget_music_player">Musiqi pleyeri</string>
@@ -676,7 +676,7 @@
     <string name="listen_together_disconnected">Bağlantı kəsilib</string>
     <string name="listen_together_connecting">Qoşulur…</string>
     <string name="listen_together_error">Bağlantı xətası</string>
-    <string name="listen_together_host_not_allowed">Bu server hələ Blazify-a otaq yaratmağa icazə vermir. Başqasının yaratdığı otağa yenə də qoşula bilərsiniz.</string>
+    <string name="listen_together_host_not_allowed">Bu server hələ Rymusix-a otaq yaratmağa icazə vermir. Başqasının yaratdığı otağa yenə də qoşula bilərsiniz.</string>
     <string name="listen_together_create_room">Otaq yarat</string>
     <string name="listen_together_create_room_desc">Otaq yaradın və kodu dostlarınızla paylaşın</string>
     <string name="listen_together_join_room">Otağa qoşul</string>
@@ -786,7 +786,7 @@
     <string name="together_up_next">Növbədə %d</string>
     <string name="together_suggested_by">%s təklif edib</string>
     <string name="together_share_invite">Paylaş</string>
-    <string name="together_invite_text">Mənimlə Blazify-da dinlə. Otaq %1$s: %2$s</string>
+    <string name="together_invite_text">Mənimlə Rymusix-da dinlə. Otaq %1$s: %2$s</string>
     <string name="together_qr">QR kod</string>
     <string name="together_scan_to_join">Qoşulmaq üçün skan edin</string>
     <string name="together_scan_desc">Dəvəti açmaq üçün telefon kamerasını bu koda tutun.</string>
@@ -836,7 +836,7 @@
     <string name="crash_description">Gözlənilməz xəta baş verdi. Problemi düzəltməyimizə kömək etmək üçün çökmə hesabatını paylaşın</string>
     <string name="crash_share_logs">Jurnalı paylaş</string>
     <string name="crash_share_title">Çökmə hesabatını paylaş</string>
-    <string name="crash_report_subject">Blazify çökmə hesabatı</string>
+    <string name="crash_report_subject">Rymusix çökmə hesabatı</string>
     <string name="crash_close">Bağla</string>
     <string name="crash_no_log">Çökmə jurnalı yoxdur</string>
     <string name="palette_dynamic">Dinamik</string>
@@ -887,7 +887,7 @@
     <string name="clear_recognition_history_confirm">Bütün tanıma tarixçəsini təmizləmək istədiyinizə əminsiniz?</string>
     <string name="delete_from_history">Tarixçədən sil</string>
     <string name="re_listen">Yenidən dinlə</string>
-    <string name="play_on_app">Blazify-da oxut</string>
+    <string name="play_on_app">Rymusix-da oxut</string>
     <string name="qs_tile_music_recognizer">Musiqini tanı</string>
     <string name="recognition_notification_channel_name">Musiqi tanıma</string>
     <string name="recognition_notification_channel_desc">Sürətli ayarlardan mahnı tanınarkən bildiriş göstərir</string>
@@ -895,7 +895,7 @@
     <string name="recognition_notification_processing">Tanınır…</string>
     <string name="recognition_notification_no_match">Uyğunluq tapılmadı</string>
     <string name="recognition_notification_failed">Tanıma alınmadı</string>
-    <string name="listen_on_blazify">Blazify-da dinlə</string>
+    <string name="listen_on_Rymusix">Rymusix-da dinlə</string>
     <string name="map_csv_columns">CSV sütunlarını uyğunlaşdır</string>
     <string name="first_row_is_header">Birinci sətir başlıqdır</string>
     <string name="artist_name_column">Sənətçi adı sütunu</string>
@@ -907,7 +907,7 @@
     <string name="recently_converted">Son çevrilənlər</string>
     <string name="column_label">Sütun %d</string>
     <string name="discord_connect_description">Nə dinlədiyinizi paylaşmaq üçün Discord ilə daxil olun</string>
-    <string name="discord_information_warning">Blazify nə dinlədiyinizi paylaşmaq üçün Discord-un açıq OAuth2 və Gateway API-lərindən istifadə edir. Avtorizasiya kodu aldıqdan sonra özü bağlanan lokal brauzer sessiyası vasitəsilə həyata keçirilir və heç nə üçüncü tərəf serverlərinə göndərilmir. Tokeniniz bu cihazda şifrələnmiş ayarlarda saxlanılır və heç vaxt paylaşılmır. Blazify fəaliyyətinizi dərc etmək üçün birbaşa wss://gateway.discord.gg ünvanına qoşulur və yalnız tələb olunan minimum icazəni (sdk.social_layer_presence) istəyir.</string>
+    <string name="discord_information_warning">Rymusix nə dinlədiyinizi paylaşmaq üçün Discord-un açıq OAuth2 və Gateway API-lərindən istifadə edir. Avtorizasiya kodu aldıqdan sonra özü bağlanan lokal brauzer sessiyası vasitəsilə həyata keçirilir və heç nə üçüncü tərəf serverlərinə göndərilmir. Tokeniniz bu cihazda şifrələnmiş ayarlarda saxlanılır və heç vaxt paylaşılmır. Rymusix fəaliyyətinizi dərc etmək üçün birbaşa wss://gateway.discord.gg ünvanına qoşulur və yalnız tələb olunan minimum icazəni (sdk.social_layer_presence) istəyir.</string>
     <string name="discord_status_connecting">Discord-a qoşulur…</string>
     <string name="discord_status_reconnecting">Discord-a yenidən qoşulur…</string>
     <string name="discord_status_connected">Qoşulub</string>
@@ -975,7 +975,7 @@
     <string name="jump_to_playing">Oxunana keç</string>
     <string name="share_playlist">Pleylisti paylaş</string>
     <string name="share_playlist_ways">Link və ya kamera ilə skan ediləcək kvadrat</string>
-    <string name="share_playlist_hint">Blazify olan hər kəs bunu açıb pleylisti saxlaya bilər. Mahnılar heç bir veb saytdan deyil, linkin özündə ötürülür.</string>
+    <string name="share_playlist_hint">Rymusix olan hər kəs bunu açıb pleylisti saxlaya bilər. Mahnılar heç bir veb saytdan deyil, linkin özündə ötürülür.</string>
     <string name="shared_playlist_title">Bu pleylist saxlanılsın?</string>
     <string name="shared_playlist_kept">%2$d mahnıdan %1$d saxlanıldı</string>
     <string name="shared_playlist_failed">Bu pleylisti saxlamaq mümkün olmadı</string>
@@ -1019,7 +1019,7 @@
     <string name="like_what_i_do">Gördüyüm işi bəyənirsiniz?</string>
     <string name="buy_mo_a_coffee">Mənə bir qəhvə alın!</string>
     <string name="community_and_info">İcma və məlumat</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Onların sevimli mahnısını oxutmaq istəyirsiniz?</string>
     <string name="yeah">Bəli!</string>
     <string name="stands_with_palestine">Bu layihə Fələstinin yanındadır 🇵🇸</string>
@@ -1134,11 +1134,11 @@
     <string name="downloads">Yükləmələr</string>
     <string name="no_recently_played">Hələ son dinlənilən mahnı yoxdur.</string>
     <string name="no_recommendations">Hələ tövsiyə yoxdur.</string>
-    <string name="about_developer_role">Tərtibatçı</string>
-    <string name="about_me_body">Mən Rajendra Pandey, Nepaldan olan müstəqil tətbiq tərtibatçısıyam və ideyaları gündəlik istifadə üçün səliqəli məhsullara çevirməyi sevirəm. Blazify musiqi yayımına mənim baxışımdır: sürətli, gözəl və şəxsi, Kotlin və Jetpack Compose ilə sıfırdan hazırlanıb. Tətbiqi rahat hiss etdirən kiçik detallara önəm verirəm və onu daha yaxşı etmək üçün daim üzərində işləyirəm. Burada olduğunuz və işimin gününüzün bir parçası olmasına imkan verdiyiniz üçün təşəkkürlər.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Mənə bir qəhvə alın</string>
     <string name="coffee_dialog_subtitle">Blazify-ı dəstəkləmək üçün kodu skan edin</string>
-    <string name="made_with_love">Rajendra Pandey tərəfindən ❤️ ilə hazırlanıb</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">GPL-3.0 lisenziyası ilə pulsuz və açıq mənbəli</string>
     <string name="arrange">Sırala</string>
     <string name="created_by_you">Sizin yaratdıqlarınız</string>
@@ -1193,17 +1193,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Təfərrüatları redaktə et</string>
-    <string name="edit_tags_desc">Blazify-da göstərilən adı, sənətçini və ya albomu dəyişin</string>
+    <string name="edit_tags_desc">Rymusix-da göstərilən adı, sənətçini və ya albomu dəyişin</string>
     <string name="edit_tags_title">Ad</string>
     <string name="edit_tags_artist">Sənətçi</string>
     <string name="edit_tags_album">Albom</string>
     <string name="edit_tags_save">Saxla</string>
     <string name="edit_tags_reset">Faylın teqlərindən istifadə et</string>
-    <string name="edit_tags_note">Yalnız Blazify-da göstərilir. Faylın özünə toxunulmur, ona görə digər tətbiqlər hələ də onun orijinal teqlərini görür.</string>
-    <string name="local_music_permission">Blazify-a audio faylları oxumaq üçün icazə lazımdır</string>
+    <string name="edit_tags_note">Yalnız Rymusix-da göstərilir. Faylın özünə toxunulmur, ona görə digər tətbiqlər hələ də onun orijinal teqlərini görür.</string>
+    <string name="local_music_permission">Rymusix-a audio faylları oxumaq üçün icazə lazımdır</string>
     <string name="blaze_greeting_default_name">Musiqisevər</string>
-    <string name="star_on_github">GitHub-da Blazify-a ulduz verin</string>
-    <string name="star_prompt_title">Blazify-ı bəyənirsiniz?</string>
+    <string name="star_on_github">GitHub-da Rymusix-a ulduz verin</string>
+    <string name="star_prompt_title">Rymusix-ı bəyənirsiniz?</string>
     <string name="star_prompt_body">Onu bir nəfər hazırlayır və pulsuz paylayır, reklamsız və heç nə izlənmədən. GitHub-dakı ulduz başqalarının onu tapmasının əsas yoludur.</string>
     <string name="star_prompt_yes">Ulduz ver</string>
     <string name="star_prompt_later">Sonra</string>
@@ -1260,7 +1260,7 @@
     <string name="hint_backup">Kitabxananızı ixrac və ya idxal edin</string>
     <string name="hint_about">Versiya və tərtibatçı</string>
     <string name="hint_changelog">Bu versiyada nə yenilik var</string>
-    <string name="hint_links">Blazify linklərini standart olaraq aç</string>
+    <string name="hint_links">Rymusix linklərini standart olaraq aç</string>
     <string name="hint_updater">Yeniləmələri yoxla</string>
     <string name="player_theme">Pleyer teması</string>
     <string name="player_theme_desc">Pleyer tərtibatını seçin</string>
@@ -1319,7 +1319,7 @@
     <string name="offline_mix">Bu telefonda saxlananlar</string>
     <string name="offline_mix_empty">Bağlantı yoxdur və bu telefonda hələ saxlanmış mahnı yoxdur. Oflayn dinləmək üçün mahnıları yükləyin.</string>
     <string name="accounts_and_channels">Hesablar və kanallar</string>
-    <string name="accounts_restart_note">Blazify seçdiyiniz hesabla yenidən başlayır və onun pleylistləri və kitabxanası gəlir. Yükləmələriniz qalır.</string>
+    <string name="accounts_restart_note">Rymusix seçdiyiniz hesabla yenidən başlayır və onun pleylistləri və kitabxanası gəlir. Yükləmələriniz qalır.</string>
     <string name="accounts_channels_heading">Bu hesabdakı kanallar</string>
     <string name="accounts_other_heading">Digər hesablar</string>
     <string name="accounts_add_another">Başqa hesab əlavə et</string>
@@ -1334,7 +1334,7 @@
     <string name="accounts_sign_in_hint">Pleylistləriniz və kitabxananız üçün Google ilə daxil olun</string>
     <string name="accounts_tap_to_manage">Hesabınız, kanallar və sinxronizasiya</string>
     <string name="update_card_title">Yeniləmə mövcuddur</string>
-    <string name="update_card_text">Blazify %1$s yükləməyə hazırdır</string>
+    <string name="update_card_text">Rymusix %1$s yükləməyə hazırdır</string>
     <string name="accounts_switching">Keçid edilir…</string>
     <string name="accounts_expired">Bu hesabdan çıxış edilib. İstifadə etmək üçün onu yenidən əlavə edin.</string>
     <string name="mini_player_buttons">Düymələr</string>
@@ -1344,7 +1344,7 @@
     <string name="festival_greeting_diwali">Divali bayramınız mübarək</string>
     <string name="festival_wish_lights">Sizə və yaxınlarınıza işıq, sevgi və musiqi</string>
     <string name="festival_touches">Bayram detalları</string>
-    <string name="festival_touches_desc">Ölkənizdəki böyük bayramlarda bayram Blazify loqosu. Bayramı qeyd etmək üçün ona toxunun.</string>
+    <string name="festival_touches_desc">Ölkənizdəki böyük bayramlarda bayram Rymusix loqosu. Bayramı qeyd etmək üçün ona toxunun.</string>
     <string name="festival_greeting_christmas">Milad bayramınız mübarək</string>
     <string name="festival_greeting_new_year">Yeni iliniz mübarək</string>
     <string name="festival_greeting_music_day">Ümumdünya Musiqi Gününüz mübarək</string>
@@ -1358,10 +1358,10 @@
     <string name="festival_turned_off">Bayram rejimi söndürülüb. Onu Görünüş və hiss › Ana səhifə bölməsində yenidən yandırın.</string>
     <string name="artist_latest_release">Son buraxılış</string>
     <string name="artist_you_and">Siz və %1$s</string>
-    <string name="star_prompt_title_short">Blazify xoşunuza gəlir?</string>
+    <string name="star_prompt_title_short">Rymusix xoşunuza gəlir?</string>
     <string name="star_prompt_body_short">GitHub-dakı ulduz başqalarının onu tapmasına kömək edir. Pulsuzdur və reklamsızdır.</string>
     <string name="star_prompt_already">Artıq ulduz verilib</string>
-    <string name="update_prompt_title">Blazify %s gəldi</string>
+    <string name="update_prompt_title">Rymusix %s gəldi</string>
     <string name="update_prompt_body">Yeni funksiyalar və düzəlişlər hazırdır. Musiqiniz və kitabxananız olduğu kimi qalır.</string>
     <string name="update_prompt_update">Yenilə</string>
     <string name="import_spotify_csv_tip">Bütün siyahı üçün onu CSV faylı kimi ixrac edin (Exportify bunu sizin Spotify girişinizlə edir), sonra Ayarlar › Ehtiyat nüsxə və bərpa › CSV pleylisti idxal et bölməsindən istifadə edin.</string>
@@ -1395,7 +1395,7 @@
     <string name="hint_whats_new">Yeni funksiyalar, hər biri qısa nümayişlə</string>
     <string name="whats_new_title">%1$s versiyasında yeniliklər</string>
     <string name="whats_new_section_new">Bu versiyada yeni</string>
-    <string name="whats_new_section_core">Blazify nələri bacarır</string>
+    <string name="whats_new_section_core">Rymusix nələri bacarır</string>
     <string name="whats_new_see_all">Bütün funksiyalara bax</string>
     <string name="whats_new_see_fewer">Daha az göstər</string>
     <string name="whats_new_release_notes">Tam buraxılış qeydləri</string>
@@ -1448,7 +1448,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> dostlarla sinxron oxudur</string>
     <string name="whats_new_core_together_desc">Otaq kodunu paylaşın, hamı eyni mahnını eyni anda eşitsin.</string>
     <string name="whats_new_core_recognition_title">Ətrafınızda oxunan mahnını <annotation type="accent">tanıyın</annotation></string>
-    <string name="whats_new_core_recognition_desc">Axtarış panelindəki səs dalğasına toxunun, Blazify mahnının adını desin.</string>
+    <string name="whats_new_core_recognition_desc">Axtarış panelindəki səs dalğasına toxunun, Rymusix mahnının adını desin.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Öz musiqiniz</annotation> yayımla yanaşı oxunur</string>
     <string name="whats_new_core_local_music_desc">Telefonunuzdakı musiqi faylları eyni kitabxana, növbə və pleyerdən istifadə edir.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Görünüş və hiss</annotation> tətbiqin üslubunu dəyişir</string>
@@ -1458,7 +1458,7 @@
     <string name="whats_new_core_cast_title">Televizorunuza <annotation type="accent">ötürün</annotation></string>
     <string name="whats_new_core_cast_desc">Musiqini pleyerdən Chromecast və ya Google TV-yə göndərin.</string>
     <string name="whats_new_import_title">Pleylistləri <annotation type="accent">istənilən tətbiqdən</annotation> gətirin</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana linkini yapışdırın. Blazify tətbiqi tanıyır və hər mahnını tapır.</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer və ya Gaana linkini yapışdırın. Rymusix tətbiqi tanıyır və hər mahnını tapır.</string>
     <string name="wrapped_msg_1_tease">Ümid edirəm, məyus olmamısınız...</string>
     <string name="wrapped_msg_1_reveal">Cəmi **%d dəqiqə**. Hələ isinirsiniz?</string>
     <string name="wrapped_msg_2_tease">Suyu yoxlayırsınız, deyəsən?</string>
@@ -1467,7 +1467,7 @@
     <string name="wrapped_msg_3_reveal">**%d dəqiqə**: qısa, şirin və mətləbə uyğun.</string>
     <string name="wrapped_msg_4_tease">Deyirlər, sükut qızıldır...</string>
     <string name="wrapped_msg_4_reveal">Amma siz **%d dəqiqə** səsi üstün tutdunuz.</string>
-    <string name="wrapped_msg_5_tease">Deyəsən, Blazify-ı bu yaxınlarda tapmısınız...</string>
+    <string name="wrapped_msg_5_tease">Deyəsən, Rymusix-ı bu yaxınlarda tapmısınız...</string>
     <string name="wrapped_msg_5_reveal">Və melodiyalara **%d dəqiqə** həsr etdiniz.</string>
     <string name="wrapped_msg_6_tease">Musiqidən kənar da həyatınız var.</string>
     <string name="wrapped_msg_6_reveal">**%d dəqiqə** sağlam balansdır. Buna hörmət edirik.</string>

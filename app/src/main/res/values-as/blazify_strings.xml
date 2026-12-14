@@ -51,7 +51,7 @@
     <string name="whats_new_core_player_designs_title">বাছি ল\'বলৈ <annotation type="accent">সাতটা প্লেয়াৰ ডিজাইন</annotation></string>
     <string name="whats_new_core_player_designs_desc">ক্লাছিক, ৰিং, সম্পূৰ্ণ আৰ্ট, ৰেকৰ্ড, কেছেট, ৰেডিঅ\' আৰু ভিডিঅ\' আৰ্ট, গানৰ ৰঙেৰে ৰঙীন।</string>
     <string name="whats_new_import_title"><annotation type="accent">যিকোনো এপৰ</annotation> পৰা প্লেলিষ্ট আনক</string>
-    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer বা Gaana ৰ লিংক পেষ্ট কৰক। Blazify এ এপটো চিনি পায় আৰু প্ৰতিটো গান বিচাৰি উলিয়ায়।</string>
+    <string name="whats_new_import_desc">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer বা Gaana ৰ লিংক পেষ্ট কৰক। Rymusix এ এপটো চিনি পায় আৰু প্ৰতিটো গান বিচাৰি উলিয়ায়।</string>
     <string name="import_spotify_reading">প্লেলিষ্টটো পঢ়ি আছে…</string>
     <string name="import_spotify_done">%2$d টা গানৰ ভিতৰত %1$d টা পোৱা গ\'ল।</string>
     <string name="import_spotify_missing">পোৱা নগ\'ল: %1$s</string>

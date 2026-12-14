@@ -254,7 +254,7 @@
     <string name="listenbrainz_get_token_desc">Avaa ListenBrainzin asetussivusi</string>
     <string name="listenbrainz_forget">Unohda tämä token</string>
     <string name="listenbrainz_forget_desc">Lopettaa lähettämisen ja poistaa tokenin tästä puhelimesta</string>
-    <string name="sponsorblock_desc">Käyttää SponsorBlockin yhteisön merkintöjä puheosuuksien, lopputekstien ja sponsorikatkojen ohittamiseen musiikkivideoissa. Blazify kysyy vain koodin muutamalla merkillä, joten palvelin ei koskaan saa tietää, mitä kuuntelet.</string>
+    <string name="sponsorblock_desc">Käyttää SponsorBlockin yhteisön merkintöjä puheosuuksien, lopputekstien ja sponsorikatkojen ohittamiseen musiikkivideoissa. Rymusix kysyy vain koodin muutamalla merkillä, joten palvelin ei koskaan saa tietää, mitä kuuntelet.</string>
     <string name="sponsorblock_categories">Mitä ohitetaan</string>
     <string name="sponsorblock_non_music">Kaikki, mikä ei ole musiikkia</string>
     <string name="sponsorblock_sponsor">Sponsorikatkot</string>
@@ -293,22 +293,22 @@
     <string name="release_notes">Julkaisutiedot</string>
     <string name="changelog">Muutosloki</string>
     <string name="changelog_empty">Muutoslokeja ei ole saatavilla</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Näytä GitHubissa</string>
     <string name="genres">Genret</string>
     <string name="all_genres">Kaikki genret</string>
     <string name="fewer_genres">Vähemmän genrejä</string>
     <string name="developer_heading">Tietoa kehittäjästä</string>
-    <string name="developer_role">Tekee Blazifyä Kathmandusta käsin</string>
-    <string name="developer_role_short">Kehittäjä, Kathmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Tähti</string>
     <string name="update_check_idle">Tarkista napauttamalla</string>
     <string name="update_check_running">Tarkistetaan…</string>
     <string name="update_check_latest">Sinulla on uusin versio</string>
     <string name="update_check_available">%1$s on julkaistu. Hae se napauttamalla</string>
     <string name="update_check_failed">Tarkistus epäonnistui. Yritä uudelleen napauttamalla</string>
-    <string name="developer_bio">Teen Blazifyä yksin ja avoimesti. Kaikki alkoi siitä, että halusin musiikkisoittimen, joka näyttäisi siltä kuin mielestäni kuuluu, ja ihmiset pyysivät minulta kopiota yhä uudelleen. Jokaiseen versioon päätyy enimmäkseen se, minkä ihmiset kertovat olevan rikki tai puuttuvan.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Verkkosivusto</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Muita sovelluksiani</string>
@@ -453,7 +453,7 @@
     <string name="update_available_title">Päivitys saatavilla</string>
     <string name="update_channel_name">Sovelluspäivitykset</string>
     <string name="update_channel_desc">Ilmoitukset sovelluksen uusista versioista</string>
-    <string name="update_new_version">Blazify %s on saatavilla</string>
+    <string name="update_new_version">Rymusix %s on saatavilla</string>
     <string name="update_download">Lataa</string>
     <string name="update_downloading">Ladataan… %1$d %%</string>
     <string name="update_downloading_indeterminate">Ladataan…</string>
@@ -461,10 +461,10 @@
     <string name="update_later">Myöhemmin</string>
     <string name="update_saved_to_downloads">Tallennettu Lataukset-kansioon nimellä %s</string>
     <string name="update_failed">Lataus epäonnistui: %s</string>
-    <string name="update_allow_installs">Blazify tarvitsee luvan asentaa sovelluksia. Myönnä lupa ja paina sitten uudelleen Asenna.</string>
+    <string name="update_allow_installs">Rymusix tarvitsee luvan asentaa sovelluksia. Myönnä lupa ja paina sitten uudelleen Asenna.</string>
     <string name="update_allow_installs_button">Avaa asetukset</string>
     <string name="update_uninstall_first_title">Poista ensin tämä versio</string>
-    <string name="update_uninstall_first_body">Tämä versio on allekirjoitettu eri avaimella, joten Android ei asenna sitä nykyisen päälle. Ladattu tiedosto säilyy Lataukset-kansiossa myös poiston jälkeen.\n\n1. Varmuuskopioi ensin: Asetukset → Varmuuskopiointi ja palautus → Varmuuskopio.\n2. Poista Blazify.\n3. Avaa Lataukset ja napauta %s.</string>
+    <string name="update_uninstall_first_body">Tämä versio on allekirjoitettu eri avaimella, joten Android ei asenna sitä nykyisen päälle. Ladattu tiedosto säilyy Lataukset-kansiossa myös poiston jälkeen.\n\n1. Varmuuskopioi ensin: Asetukset → Varmuuskopiointi ja palautus → Varmuuskopio.\n2. Poista Rymusix.\n3. Avaa Lataukset ja napauta %s.</string>
     <string name="update_open_downloads">Avaa Lataukset</string>
     <string name="update_no_download">Tähän julkaisuun ei ole liitetty ladattavaa versiota.</string>
     <string name="update_up_to_date">Käytössäsi on uusin versio</string>
@@ -487,7 +487,7 @@
     <string name="enable_scrobbling">Ota scrobblaus käyttöön</string>
     <string name="lastfm_now_playing">Lähetä Nyt soi -tila</string>
     <string name="last_fm_send_likes">Synkronoi Loved- ja Unloved-merkinnät</string>
-    <string name="last_fm_send_likes_description">Merkitse kappaleet Last.fm:ssä rakastetuiksi tai poista merkintä, kun tykkäät niistä tai poistat tykkäyksen Blazifyssä</string>
+    <string name="last_fm_send_likes_description">Merkitse kappaleet Last.fm:ssä rakastetuiksi tai poista merkintä, kun tykkäät niistä tai poistat tykkäyksen Rymusixssä</string>
     <string name="logging_in">Kirjaudutaan sisään…</string>
     <string name="japanese_dict_title">Japanin lukusanakirja</string>
     <string name="japanese_dict_needed">Lataa se, niin japaninkieliset sanoitukset näytetään latinalaisin kirjaimin (%1$d Mt, kerran)</string>
@@ -500,7 +500,7 @@
     <string name="lastfm_own_key">Oma Last.fm-API-avaimesi</string>
     <string name="lastfm_own_key_set">Lisätty</string>
     <string name="lastfm_own_key_missing">Tarvitaan ennen kirjautumista</string>
-    <string name="lastfm_own_key_explain">Tämä Blazify-versio ei sisällä Last.fm-avainta. Luo ilmainen avain Last.fm:ssä noin kahdessa minuutissa ja liitä sitten API-avain ja jaettu salaisuus tähän.</string>
+    <string name="lastfm_own_key_explain">Tämä Rymusix-versio ei sisällä Last.fm-avainta. Luo ilmainen avain Last.fm:ssä noin kahdessa minuutissa ja liitä sitten API-avain ja jaettu salaisuus tähän.</string>
     <string name="lastfm_own_key_create">Luo avain Last.fm:ssä</string>
     <string name="lastfm_api_key">API-avain</string>
     <string name="lastfm_shared_secret">Jaettu salaisuus</string>
@@ -567,10 +567,10 @@
     <string name="wrapped_total_artists_subtitle">eri artistia!</string>
     <string name="wrapped_total_songs_title">Olet kuunnellut</string>
     <string name="wrapped_total_songs_subtitle">eri kappaletta!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">on aika katsoa, mitä olet kuunnellut tänä vuonna…</string>
     <string name="wrapped_intro_button">mennään!</string>
-    <string name="wrapped_logo_content_description">Blazify-logo</string>
+    <string name="wrapped_logo_content_description">Rymusix-logo</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">WRAPPEDISI ON VALMIS!</string>
     <string name="wrapped_ready_subtitle">On aika katsoa, mistä pidit tänä vuonna…</string>
@@ -612,7 +612,7 @@
     <string name="plays">toistoa</string>
     <string name="casting_to">Suoratoistetaan laitteeseen %s</string>
     <string name="progress_percent">Edistyminen %s %%</string>
-    <string name="listening_to_blazify">Kuuntelee Blazifyä</string>
+    <string name="listening_to_Rymusix">Kuuntelee Rymusixä</string>
     <string name="open">Avaa</string>
     <string name="failed_to_create_image">Kuvan luominen epäonnistui: %s</string>
     <string name="copied_title">Nimi kopioitu</string>
@@ -620,7 +620,7 @@
     <string name="error_playing">Toistovirhe</string>
     <string name="failed_to_parse_proxy">Välityspalvelimen URL-osoitteen jäsentäminen epäonnistui</string>
     <string name="error_playback_failed">Toisto epäonnistui</string>
-    <string name="error_age_restricted">Tällä kappaleella on ikäraja, eikä Blazify voi vielä toistaa ikärajoitettuja kappaleita.</string>
+    <string name="error_age_restricted">Tällä kappaleella on ikäraja, eikä Rymusix voi vielä toistaa ikärajoitettuja kappaleita.</string>
     <string name="error_job_cancelled">Video ei ole toistettavissa. Yritä uudelleen tai siirry seuraavaan kappaleeseen.</string>
     <string name="error_episode_save">Jakson tallentaminen epäonnistui</string>
     <string name="error_episode_remove">Jakson poistaminen epäonnistui</string>
@@ -629,13 +629,13 @@
     <string name="view_channel">Näytä kanava</string>
     <string name="album_art">Albumin kansikuva</string>
     <string name="no_song_playing">Mikään kappale ei soi</string>
-    <string name="tap_to_open">Avaa Blazify napauttamalla</string>
+    <string name="tap_to_open">Avaa Rymusix napauttamalla</string>
     <string name="previous">Edellinen</string>
     <string name="play_pause">Toista/keskeytä</string>
     <string name="next">Seuraava</string>
     <string name="like">Tykkää</string>
     <string name="not_playing">Mikään kappale ei soi</string>
-    <string name="tap_to_play">Avaa Blazify napauttamalla</string>
+    <string name="tap_to_play">Avaa Rymusix napauttamalla</string>
     <string name="widget_description">Musiikkisoitinwidget toiston ohjaimilla</string>
     <string name="turntable_widget_description">Pyöreä musiikkiwidget toisto- ja tykkäyspainikkeilla</string>
     <string name="widget_music_player">Musiikkisoitin</string>
@@ -667,7 +667,7 @@
     <string name="listen_together_disconnected">Yhteys katkaistu</string>
     <string name="listen_together_connecting">Yhdistetään…</string>
     <string name="listen_together_error">Yhteysvirhe</string>
-    <string name="listen_together_host_not_allowed">Tämä palvelin ei vielä salli Blazifyn isännöidä huoneita. Voit silti liittyä jonkun toisen luomaan huoneeseen.</string>
+    <string name="listen_together_host_not_allowed">Tämä palvelin ei vielä salli Rymusixn isännöidä huoneita. Voit silti liittyä jonkun toisen luomaan huoneeseen.</string>
     <string name="listen_together_create_room">Luo huone</string>
     <string name="listen_together_create_room_desc">Luo huone ja jaa koodi ystävillesi</string>
     <string name="listen_together_join_room">Liity huoneeseen</string>
@@ -777,7 +777,7 @@
     <string name="together_up_next">%d seuraavana</string>
     <string name="together_suggested_by">Ehdottanut %s</string>
     <string name="together_share_invite">Jaa</string>
-    <string name="together_invite_text">Kuuntele kanssani Blazifyssä. Huone %1$s: %2$s</string>
+    <string name="together_invite_text">Kuuntele kanssani Rymusixssä. Huone %1$s: %2$s</string>
     <string name="together_qr">QR-koodi</string>
     <string name="together_scan_to_join">Liity skannaamalla</string>
     <string name="together_scan_desc">Avaa kutsu osoittamalla puhelimen kameralla tätä koodia.</string>
@@ -827,7 +827,7 @@
     <string name="crash_description">Tapahtui odottamaton virhe. Jaa kaatumisraportti, jotta voimme korjata ongelman</string>
     <string name="crash_share_logs">Jaa lokit</string>
     <string name="crash_share_title">Jaa kaatumisraportti</string>
-    <string name="crash_report_subject">Blazifyn kaatumisraportti</string>
+    <string name="crash_report_subject">Rymusixn kaatumisraportti</string>
     <string name="crash_close">Sulje</string>
     <string name="crash_no_log">Kaatumislokia ei ole saatavilla</string>
     <string name="palette_dynamic">Dynaaminen</string>
@@ -878,7 +878,7 @@
     <string name="clear_recognition_history_confirm">Haluatko varmasti tyhjentää koko tunnistushistorian?</string>
     <string name="delete_from_history">Poista historiasta</string>
     <string name="re_listen">Kuuntele uudelleen</string>
-    <string name="play_on_app">Toista Blazifyssä</string>
+    <string name="play_on_app">Toista Rymusixssä</string>
     <string name="qs_tile_music_recognizer">Tunnista musiikki</string>
     <string name="recognition_notification_channel_name">Musiikintunnistus</string>
     <string name="recognition_notification_channel_desc">Näyttää ilmoituksen, kun kappaletta tunnistetaan pika-asetuksista</string>
@@ -886,7 +886,7 @@
     <string name="recognition_notification_processing">Tunnistetaan…</string>
     <string name="recognition_notification_no_match">Vastaavuutta ei löytynyt</string>
     <string name="recognition_notification_failed">Tunnistus epäonnistui</string>
-    <string name="listen_on_blazify">Kuuntele Blazifyssä</string>
+    <string name="listen_on_Rymusix">Kuuntele Rymusixssä</string>
     <string name="map_csv_columns">Määritä CSV-sarakkeet</string>
     <string name="first_row_is_header">Ensimmäinen rivi on otsikkorivi</string>
     <string name="artist_name_column">Artistin nimen sarake</string>
@@ -898,7 +898,7 @@
     <string name="recently_converted">Äskettäin muunnetut</string>
     <string name="column_label">Sarake %d</string>
     <string name="discord_connect_description">Kirjaudu Discordilla jakaaksesi, mitä kuuntelet</string>
-    <string name="discord_information_warning">Blazify käyttää Discordin julkisia OAuth2- ja Gateway-rajapintoja jakaakseen, mitä kuuntelet. Valtuutus tapahtuu paikallisessa selainistunnossa, joka sulkeutuu itsestään koodin vastaanottamisen jälkeen, eikä mitään lähetetä kolmansien osapuolten palvelimille. Tokenisi tallennetaan tähän laitteeseen salattuihin asetuksiin, eikä sitä jaeta koskaan. Blazify yhdistää suoraan osoitteeseen wss://gateway.discord.gg julkaistakseen toimintasi ja pyytää vain pienimmän tarvittavan käyttöoikeuden (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix käyttää Discordin julkisia OAuth2- ja Gateway-rajapintoja jakaakseen, mitä kuuntelet. Valtuutus tapahtuu paikallisessa selainistunnossa, joka sulkeutuu itsestään koodin vastaanottamisen jälkeen, eikä mitään lähetetä kolmansien osapuolten palvelimille. Tokenisi tallennetaan tähän laitteeseen salattuihin asetuksiin, eikä sitä jaeta koskaan. Rymusix yhdistää suoraan osoitteeseen wss://gateway.discord.gg julkaistakseen toimintasi ja pyytää vain pienimmän tarvittavan käyttöoikeuden (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Yhdistetään Discordiin…</string>
     <string name="discord_status_reconnecting">Yhdistetään uudelleen Discordiin…</string>
     <string name="discord_status_connected">Yhdistetty</string>
@@ -966,7 +966,7 @@
     <string name="jump_to_playing">Siirry soivaan</string>
     <string name="share_playlist">Jaa soittolista</string>
     <string name="share_playlist_ways">Linkki tai neliökoodi, johon voi osoittaa kameralla</string>
-    <string name="share_playlist_hint">Kuka tahansa, jolla on Blazify, voi avata tämän ja tallentaa soittolistan. Kappaleet kulkevat itse linkissä, eivät minkään verkkosivuston kautta.</string>
+    <string name="share_playlist_hint">Kuka tahansa, jolla on Rymusix, voi avata tämän ja tallentaa soittolistan. Kappaleet kulkevat itse linkissä, eivät minkään verkkosivuston kautta.</string>
     <string name="shared_playlist_title">Tallennetaanko tämä soittolista?</string>
     <string name="shared_playlist_kept">Tallennettiin %1$d/%2$d kappaletta</string>
     <string name="shared_playlist_failed">Soittolistaa ei voitu tallentaa</string>
@@ -1010,7 +1010,7 @@
     <string name="like_what_i_do">Pidätkö työstäni?</string>
     <string name="buy_mo_a_coffee">Tarjoa minulle kahvi!</string>
     <string name="community_and_info">Yhteisö ja tiedot</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Haluatko toistaa heidän lempikappaleensa?</string>
     <string name="yeah">Kyllä!</string>
     <string name="stands_with_palestine">Tämä projekti tukee Palestiinaa 🇵🇸</string>
@@ -1125,11 +1125,11 @@
     <string name="downloads">Lataukset</string>
     <string name="no_recently_played">Ei vielä viimeksi soitettuja kappaleita.</string>
     <string name="no_recommendations">Ei vielä suosituksia.</string>
-    <string name="about_developer_role">Kehittäjä</string>
-    <string name="about_me_body">Olen Rajendra Pandey, itsenäinen sovelluskehittäjä Nepalista, ja rakastan ideoiden muuttamista viimeistellyiksi, arkisiksi kokemuksiksi. Blazify on oma näkemykseni musiikin suoratoistosta: nopea, kaunis ja henkilökohtainen, rakennettu alusta alkaen Kotlinilla ja Jetpack Composella. Välitän pienistä yksityiskohdista, jotka tekevät sovelluksesta vaivattoman, ja hion sitä jatkuvasti paremmaksi. Kiitos, että olet täällä ja annat työni olla osa päivääsi.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Tarjoa minulle kahvi</string>
     <string name="coffee_dialog_subtitle">Tue Blazifyä skannaamalla koodi</string>
-    <string name="made_with_love">Tehty ❤️:llä, Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Vapaa ja avoin lähdekoodi GPL-3.0-lisenssillä</string>
     <string name="arrange">Järjestä</string>
     <string name="created_by_you">Itse luomasi</string>
@@ -1184,17 +1184,17 @@
     <string name="local_music_kb">%1$d kt</string>
     <string name="local_music_mb">%1$d Mt</string>
     <string name="edit_tags">Muokkaa tietoja</string>
-    <string name="edit_tags_desc">Vaihda Blazifyssä näkyvää nimeä, artistia tai albumia</string>
+    <string name="edit_tags_desc">Vaihda Rymusixssä näkyvää nimeä, artistia tai albumia</string>
     <string name="edit_tags_title">Nimi</string>
     <string name="edit_tags_artist">Artisti</string>
     <string name="edit_tags_album">Albumi</string>
     <string name="edit_tags_save">Tallenna</string>
     <string name="edit_tags_reset">Käytä tiedoston tageja</string>
-    <string name="edit_tags_note">Näkyy vain Blazifyssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
-    <string name="local_music_permission">Blazify tarvitsee luvan lukea äänitiedostoja</string>
+    <string name="edit_tags_note">Näkyy vain Rymusixssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
+    <string name="local_music_permission">Rymusix tarvitsee luvan lukea äänitiedostoja</string>
     <string name="blaze_greeting_default_name">Musiikin ystävä</string>
-    <string name="star_on_github">Anna Blazifylle tähti GitHubissa</string>
-    <string name="star_prompt_title">Viihdytkö Blazifyn kanssa?</string>
+    <string name="star_on_github">Anna Rymusixlle tähti GitHubissa</string>
+    <string name="star_prompt_title">Viihdytkö Rymusixn kanssa?</string>
     <string name="star_prompt_body">Sen tekee yksi ihminen ja se on ilmainen, ilman mainoksia ja ilman seurantaa. Tähti GitHubissa on pääasiallinen tapa, jolla muut löytävät sen.</string>
     <string name="star_prompt_yes">Anna tähti</string>
     <string name="star_prompt_later">Myöhemmin</string>
@@ -1251,7 +1251,7 @@
     <string name="hint_backup">Vie tai tuo kirjastosi</string>
     <string name="hint_about">Versio ja kehittäjä</string>
     <string name="hint_changelog">Mitä uutta tässä versiossa</string>
-    <string name="hint_links">Avaa Blazify-linkit oletuksena</string>
+    <string name="hint_links">Avaa Rymusix-linkit oletuksena</string>
     <string name="hint_updater">Tarkista päivitykset</string>
     <string name="player_theme">Soittimen teema</string>
     <string name="player_theme_desc">Valitse soittimen asettelu</string>
@@ -1311,7 +1311,7 @@
     <string name="offline_mix">Tallennettu tähän puhelimeen</string>
     <string name="offline_mix_empty">Ei yhteyttä, eikä tähän puhelimeen ole vielä tallennettu kappaleita. Lataa kappaleita kuunnellaksesi offline-tilassa.</string>
     <string name="accounts_and_channels">Tilit ja kanavat</string>
-    <string name="accounts_restart_note">Blazify käynnistyy uudelleen valitsemallasi tilillä, ja sen soittolistat ja kirjasto tuodaan. Latauksesi säilyvät.</string>
+    <string name="accounts_restart_note">Rymusix käynnistyy uudelleen valitsemallasi tilillä, ja sen soittolistat ja kirjasto tuodaan. Latauksesi säilyvät.</string>
     <string name="accounts_channels_heading">Tämän tilin kanavat</string>
     <string name="accounts_other_heading">Muut tilit</string>
     <string name="accounts_add_another">Lisää toinen tili</string>
@@ -1326,7 +1326,7 @@
     <string name="accounts_sign_in_hint">Kirjaudu Googlella saadaksesi soittolistasi ja kirjastosi</string>
     <string name="accounts_tap_to_manage">Tilisi, kanavat ja synkronointi</string>
     <string name="update_card_title">Päivitys saatavilla</string>
-    <string name="update_card_text">Blazify %1$s on valmis ladattavaksi</string>
+    <string name="update_card_text">Rymusix %1$s on valmis ladattavaksi</string>
     <string name="accounts_switching">Vaihdetaan…</string>
     <string name="accounts_expired">Tili on kirjautunut ulos. Lisää se uudelleen käyttääksesi sitä.</string>
     <string name="mini_player_buttons">Painikkeet</string>
@@ -1336,7 +1336,7 @@
     <string name="festival_greeting_diwali">Hyvää Diwalia</string>
     <string name="festival_wish_lights">Valoa, rakkautta ja musiikkia sinulle ja läheisillesi</string>
     <string name="festival_touches">Juhlakoristeet</string>
-    <string name="festival_touches_desc">Juhlava Blazify-logo maasi suurimpien juhlien aikaan. Juhli napauttamalla sitä.</string>
+    <string name="festival_touches_desc">Juhlava Rymusix-logo maasi suurimpien juhlien aikaan. Juhli napauttamalla sitä.</string>
     <string name="festival_greeting_christmas">Hyvää joulua</string>
     <string name="festival_greeting_new_year">Hyvää uutta vuotta</string>
     <string name="festival_greeting_music_day">Hyvää maailman musiikkipäivää</string>
@@ -1350,10 +1350,10 @@
     <string name="festival_turned_off">Juhlatila on pois päältä. Ota se takaisin käyttöön kohdassa Ulkoasu ja tuntuma › Etusivu.</string>
     <string name="artist_latest_release">Uusin julkaisu</string>
     <string name="artist_you_and">Sinä ja %1$s</string>
-    <string name="star_prompt_title_short">Nautitko Blazifystä?</string>
+    <string name="star_prompt_title_short">Nautitko Rymusixstä?</string>
     <string name="star_prompt_body_short">Tähti GitHubissa auttaa muita löytämään sen. Se on ilmainen ja mainokseton.</string>
     <string name="star_prompt_already">Tähti jo annettu</string>
-    <string name="update_prompt_title">Blazify %s on täällä</string>
+    <string name="update_prompt_title">Rymusix %s on täällä</string>
     <string name="update_prompt_body">Uudet ominaisuudet ja korjaukset ovat valmiina. Musiikkisi ja kirjastosi pysyvät ennallaan.</string>
     <string name="update_prompt_update">Päivitä</string>
     <string name="import_spotify_csv_tip">Saat koko listan viemällä sen CSV-tiedostoksi (Exportify tekee sen omalla Spotify-kirjautumisellasi) ja valitsemalla sitten Asetukset › Varmuuskopiointi ja palautus › Tuo CSV-soittolista.</string>
@@ -1387,7 +1387,7 @@
     <string name="hint_whats_new">Uudet ominaisuudet, jokaisessa lyhyt esittely</string>
     <string name="whats_new_title">Mitä uutta versiossa %1$s</string>
     <string name="whats_new_section_new">Uutta tässä versiossa</string>
-    <string name="whats_new_section_core">Mitä Blazify osaa</string>
+    <string name="whats_new_section_core">Mitä Rymusix osaa</string>
     <string name="whats_new_see_all">Näytä kaikki ominaisuudet</string>
     <string name="whats_new_see_fewer">Näytä vähemmän</string>
     <string name="whats_new_release_notes">Täydelliset julkaisutiedot</string>
@@ -1444,7 +1444,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> soittaa samassa tahdissa ystävien kanssa</string>
     <string name="whats_new_core_together_desc">Jaa huoneen koodi, niin kaikki kuulevat saman kappaleen samalla hetkellä.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Tunnista</annotation> ympärilläsi soiva kappale</string>
-    <string name="whats_new_core_recognition_desc">Napauta hakupalkin ääniaaltoa, niin Blazify kertoo kappaleen nimen.</string>
+    <string name="whats_new_core_recognition_desc">Napauta hakupalkin ääniaaltoa, niin Rymusix kertoo kappaleen nimen.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">Oma musiikkisi</annotation> soi suoratoiston rinnalla</string>
     <string name="whats_new_core_local_music_desc">Puhelimesi musiikkitiedostot jakavat saman kirjaston, jonon ja soittimen.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Ulkoasu ja tuntuma</annotation> muuttaa sovelluksen tyylin</string>
@@ -1454,7 +1454,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Suoratoista</annotation> televisioosi</string>
     <string name="whats_new_core_cast_desc">Lähetä musiikki soittimesta Chromecastiin tai Google TV:hen.</string>
     <string name="whats_new_import_title">Tuo soittolistat <annotation type="accent">mistä tahansa sovelluksesta</annotation></string>
-    <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana. Blazify tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
+    <string name="whats_new_import_desc">Liitä linkki jostakin näistä: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer tai Gaana. Rymusix tunnistaa sovelluksen ja löytää jokaisen kappaleen.</string>
     <string name="wrapped_msg_1_tease">Toivottavasti et pety...</string>
     <string name="wrapped_msg_1_reveal">Se on **%d minuuttia**. Vasta lämmittelyä?</string>
     <string name="wrapped_msg_2_tease">Vasta varovasti kokeillen, vai?</string>
@@ -1463,7 +1463,7 @@
     <string name="wrapped_msg_3_reveal">**%d minuuttia** on lyhyt, makea ja ytimekäs.</string>
     <string name="wrapped_msg_4_tease">Vaikeneminen on kultaa, sanotaan...</string>
     <string name="wrapped_msg_4_reveal">Mutta sinä valitsit **%d minuuttia** ääntä.</string>
-    <string name="wrapped_msg_5_tease">Taidat olla löytänyt Blazifyn vasta äskettäin...</string>
+    <string name="wrapped_msg_5_tease">Taidat olla löytänyt Rymusixn vasta äskettäin...</string>
     <string name="wrapped_msg_5_reveal">Ja omistit sävelille **%d minuuttia**.</string>
     <string name="wrapped_msg_6_tease">Sinulla on elämä musiikin ulkopuolellakin.</string>
     <string name="wrapped_msg_6_reveal">**%d minuuttia** on terve tasapaino. Kunnioitamme sitä.</string>

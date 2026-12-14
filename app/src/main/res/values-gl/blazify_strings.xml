@@ -149,7 +149,7 @@
     <string name="release_notes">Notas da versión</string>
     <string name="changelog">Rexistro de cambios</string>
     <string name="changelog_empty">Rexistro de cambios non dispoñible</string>
-    <string name="github_releases_url">https://github.com/BlazifyGroup/Blazify/releases</string>
+    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Ver no GitHub</string>
     <string name="current_version">Versión actual</string>
@@ -200,7 +200,7 @@
     <string name="enable_scrobbling">Activar rexistro de reproducións</string>
     <string name="lastfm_now_playing">Enviar a reprodución actual</string>
     <string name="last_fm_send_likes">Sincronizar o que me gusta e non me gusta</string>
-    <string name="last_fm_send_likes_description">Marcar cancións que me gustan ou non en Last.fm cando as marque en Blazify</string>
+    <string name="last_fm_send_likes_description">Marcar cancións que me gustan ou non en Last.fm cando as marque en Rymusix</string>
     <string name="logging_in">Iniciando sesión…</string>
     <string name="scrobbling_configuration">Configuración do rexistro de reproducións</string>
     <string name="scrobble_min_track_duration">Rexistrar reprodución de cancións máis longas que (segundos)</string>
@@ -259,10 +259,10 @@
     <string name="wrapped_total_artists_subtitle">artistas únicos!</string>
     <string name="wrapped_total_songs_title">Escoitaches a</string>
     <string name="wrapped_total_songs_subtitle">cancións únicas!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">é hora de ver que escoitaches durante este ano…</string>
     <string name="wrapped_intro_button">imos!</string>
-    <string name="wrapped_logo_content_description">Logotipo de Blazify</string>
+    <string name="wrapped_logo_content_description">Logotipo de Rymusix</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">O TEU RESUMO ESTÁ LISTO!</string>
     <string name="wrapped_ready_subtitle">Hora de ver o que che gustou todo este ano…</string>
@@ -312,7 +312,7 @@
     <string name="plays">reproducións</string>
     <string name="casting_to">Transmitindo a %s</string>
     <string name="progress_percent">Progreso %s%%</string>
-    <string name="listening_to_blazify">Escoitando Blazify</string>
+    <string name="listening_to_Rymusix">Escoitando Rymusix</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">Erro ao crear a imaxe: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -327,13 +327,13 @@
     <string name="view_channel">Ver canle</string>
     <string name="album_art">Portada do álbum</string>
     <string name="no_song_playing">Ningunha canción soando</string>
-    <string name="tap_to_open">Preme para abrir Blazify</string>
+    <string name="tap_to_open">Preme para abrir Rymusix</string>
     <string name="previous">Anterior</string>
     <string name="play_pause">Reproducir/Pausar</string>
     <string name="next">Seguinte</string>
     <string name="like">Gústame</string>
     <string name="not_playing">Ningunha canción soando</string>
-    <string name="tap_to_play">Preme para abrir Blazify</string>
+    <string name="tap_to_play">Preme para abrir Rymusix</string>
     <string name="widget_description">Widget do reprodutor de música con controis de reprodución</string>
     <string name="ai_provider_gemini_help">Visita https://aistudio.google.com/apikey</string>
     <string name="ai_provider_perplexity_help">Visita https://perplexity.ai/settings/api</string>
@@ -353,7 +353,7 @@
     <string name="crash_description">Aconteceu un erro inesperado. Por favor, comparte o informe do erro para axudar a solucionar o problema</string>
     <string name="crash_share_logs">Compartir rexistros</string>
     <string name="crash_share_title">Compartir informe do erro</string>
-    <string name="crash_report_subject">Informe de erros de Blazify</string>
+    <string name="crash_report_subject">Informe de erros de Rymusix</string>
     <string name="crash_close">Pechar</string>
     <string name="crash_no_log">Informe de erros non dispoñible</string>
     <string name="palette_dynamic">Dinámica</string>
@@ -397,7 +397,7 @@
     <string name="clear_recognition_history_confirm">Estás seguro de querer borrar todo o historial de recoñecemento?</string>
     <string name="delete_from_history">Eliminar do historial</string>
     <string name="re_listen">Escoitar de novo</string>
-    <string name="play_on_app">Reproducir en Blazify</string>
+    <string name="play_on_app">Reproducir en Rymusix</string>
     <string name="qs_tile_music_recognizer">Recoñecer música</string>
     <string name="recognition_notification_channel_name">Recoñecemento de música</string>
     <string name="recognition_notification_channel_desc">Amosar unha notificación mentres se identifica unha canción desde os axustes rápidos</string>
@@ -405,7 +405,7 @@
     <string name="recognition_notification_processing">Identificando…</string>
     <string name="recognition_notification_no_match">Non se atoparon coincidencias</string>
     <string name="recognition_notification_failed">Fallou o recoñecemento</string>
-    <string name="listen_on_blazify">Escoitar en Blazify</string>
+    <string name="listen_on_Rymusix">Escoitar en Rymusix</string>
     <string name="map_csv_columns">Asociar columnas do CSV</string>
     <string name="first_row_is_header">A primeira fila é o encabezado</string>
     <string name="artist_name_column">Columna do nome do artista</string>
@@ -417,7 +417,7 @@
     <string name="recently_converted">Convertidos recentemente</string>
     <string name="column_label">Columna %d</string>
     <string name="discord_connect_description">Iniciar sesión con Discord para compartir o que estás a escoitar</string>
-    <string name="discord_information_warning">Blazify utiliza as API públicas de Discord OAuth2 y Gateway para compartir o que estás escoitando. A autorización se realiza mediante unha sesión local do navegador que se pecha automaticamente despois de capturar o código (non se envía nada a servidores de terceiros). O teu token se almacena neste dispositivo en preferencias cifradas e nunca se comparte. Blazify se conecta directamente a wss://gateway.discord.gg para publicar a túa actividade e só solicita o alcance mínimo preciso (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Rymusix utiliza as API públicas de Discord OAuth2 y Gateway para compartir o que estás escoitando. A autorización se realiza mediante unha sesión local do navegador que se pecha automaticamente despois de capturar o código (non se envía nada a servidores de terceiros). O teu token se almacena neste dispositivo en preferencias cifradas e nunca se comparte. Rymusix se conecta directamente a wss://gateway.discord.gg para publicar a túa actividade e só solicita o alcance mínimo preciso (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Conectando con Discord…</string>
     <string name="discord_status_reconnecting">Conectándose de novo con Discord…</string>
     <string name="discord_status_connected">Conectado</string>
@@ -537,7 +537,7 @@
     <string name="like_what_i_do">Gústache o que fago?</string>
     <string name="buy_mo_a_coffee">Convídame a un café!</string>
     <string name="community_and_info">Comunidade e información</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Queres reproducir a súa canción favorita?</string>
     <string name="yeah">Si!</string>
     <string name="stands_with_palestine">Este proxecto apoia a Palestina 🇵🇸</string>
@@ -924,7 +924,7 @@
     <string name="listenbrainz_get_token_desc">Abre a túa páxina de axustes de ListenBrainz</string>
     <string name="listenbrainz_forget">Esquecer este token</string>
     <string name="listenbrainz_forget_desc">Deixa de enviar e elimina o token deste teléfono</string>
-    <string name="sponsorblock_desc">Usa as marcas da comunidade de SponsorBlock para saltar conversas, créditos e patrocinios nos vídeos musicais. Blazify pregunta só cuns poucos caracteres dun código, así que o servidor nunca sabe que estás a escoitar.</string>
+    <string name="sponsorblock_desc">Usa as marcas da comunidade de SponsorBlock para saltar conversas, créditos e patrocinios nos vídeos musicais. Rymusix pregunta só cuns poucos caracteres dun código, así que o servidor nunca sabe que estás a escoitar.</string>
     <string name="sponsorblock_categories">Que saltar</string>
     <string name="sponsorblock_non_music">Todo o que non sexa música</string>
     <string name="sponsorblock_sponsor">Patrocinios</string>
@@ -945,15 +945,15 @@
     <string name="all_genres">Todos os xéneros</string>
     <string name="fewer_genres">Menos xéneros</string>
     <string name="developer_heading">Coñece ao desenvolvedor</string>
-    <string name="developer_role">Desenvolve Blazify desde Katmandú</string>
-    <string name="developer_role_short">Desenvolvedor, Katmandú</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Estrela</string>
     <string name="update_check_idle">Toca para comprobar</string>
     <string name="update_check_running">Comprobando…</string>
     <string name="update_check_latest">Tes a versión máis recente</string>
     <string name="update_check_available">Xa saíu a %1$s. Toca para obtela</string>
     <string name="update_check_failed">Non se puido comprobar. Toca para tentalo de novo</string>
-    <string name="developer_bio">Desenvolvo Blazify eu só, en aberto. Comezou porque quería un reprodutor de música co aspecto que eu pensaba que debía ter, e a xente non paraba de pedirme unha copia. O que entra en cada versión é sobre todo o que a xente me di que está roto ou que falta.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Sitio web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Máis apps miñas</string>
@@ -1014,7 +1014,7 @@
     <string name="reconnect">Volver conectar</string>
     <string name="no_recognition_history">Non hai historial de recoñecemento</string>
     <string name="live">EN DIRECTO</string>
-    <string name="update_new_version">Blazify %s está dispoñible</string>
+    <string name="update_new_version">Rymusix %s está dispoñible</string>
     <string name="update_download">Descargar</string>
     <string name="update_downloading">Descargando… %1$d%%</string>
     <string name="update_downloading_indeterminate">Descargando…</string>
@@ -1022,10 +1022,10 @@
     <string name="update_later">Máis tarde</string>
     <string name="update_saved_to_downloads">Gardado en Descargas como %s</string>
     <string name="update_failed">Fallou a descarga: %s</string>
-    <string name="update_allow_installs">Blazify precisa permiso para instalar aplicacións. Concédeo e despois preme Instalar de novo.</string>
+    <string name="update_allow_installs">Rymusix precisa permiso para instalar aplicacións. Concédeo e despois preme Instalar de novo.</string>
     <string name="update_allow_installs_button">Abrir axustes</string>
     <string name="update_uninstall_first_title">Desinstala primeiro esta versión</string>
-    <string name="update_uninstall_first_body">Esta compilación está asinada cunha chave diferente, así que Android non a instalará sobre a actual. A descarga queda no cartafol Descargas e seguirá alí despois.\n\n1. Fai primeiro unha copia de seguridade: Axustes → Copia de seguridade e restauración → Copia de seguridade.\n2. Desinstala Blazify.\n3. Abre Descargas e toca %s.</string>
+    <string name="update_uninstall_first_body">Esta compilación está asinada cunha chave diferente, así que Android non a instalará sobre a actual. A descarga queda no cartafol Descargas e seguirá alí despois.\n\n1. Fai primeiro unha copia de seguridade: Axustes → Copia de seguridade e restauración → Copia de seguridade.\n2. Desinstala Rymusix.\n3. Abre Descargas e toca %s.</string>
     <string name="update_open_downloads">Abrir Descargas</string>
     <string name="update_no_download">Esta versión non ten ningunha compilación descargable.</string>
     <string name="update_up_to_date">Tes a última versión</string>
@@ -1040,7 +1040,7 @@
     <string name="lastfm_own_key">A túa chave de API de Last.fm</string>
     <string name="lastfm_own_key_set">Engadida</string>
     <string name="lastfm_own_key_missing">Necesaria antes de poder iniciar sesión</string>
-    <string name="lastfm_own_key_explain">Esta versión de Blazify vén sen chave de Last.fm. Crea unha gratis en Last.fm en uns dous minutos e despois pega aquí a chave de API e o segredo compartido.</string>
+    <string name="lastfm_own_key_explain">Esta versión de Rymusix vén sen chave de Last.fm. Crea unha gratis en Last.fm en uns dous minutos e despois pega aquí a chave de API e o segredo compartido.</string>
     <string name="lastfm_own_key_create">Crear unha chave en Last.fm</string>
     <string name="lastfm_api_key">Chave de API</string>
     <string name="lastfm_shared_secret">Segredo compartido</string>
@@ -1051,10 +1051,10 @@
     <string name="add_to_library_hint">Gardala na túa biblioteca</string>
     <string name="remove_from_library_hint">Quitala da túa biblioteca</string>
     <string name="listen_together_song_hint">Reproduce á vez cos amigos nunha sala</string>
-    <string name="error_age_restricted">Esta canción ten restrición de idade e Blazify aínda non pode reproducir cancións con restrición de idade.</string>
+    <string name="error_age_restricted">Esta canción ten restrición de idade e Rymusix aínda non pode reproducir cancións con restrición de idade.</string>
     <string name="error_job_cancelled">O vídeo non está dispoñible para reprodución. Téntao de novo ou salta á seguinte canción.</string>
     <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together_host_not_allowed">Este servidor aínda non permite que Blazify cree salas. Podes unirte igualmente a unha sala creada por outra persoa.</string>
+    <string name="listen_together_host_not_allowed">Este servidor aínda non permite que Rymusix cree salas. Podes unirte igualmente a unha sala creada por outra persoa.</string>
     <string name="copy_details">Copiar detalles</string>
     <string name="add_to_playlist_top">Engadir as cancións novas ao principio das listas</string>
     <string name="add_to_playlist_top_desc">Desactívao para engadilas ao final</string>
@@ -1087,7 +1087,7 @@
     <string name="together_up_next">%d a seguir</string>
     <string name="together_suggested_by">Suxerida por %s</string>
     <string name="together_share_invite">Compartir</string>
-    <string name="together_invite_text">Escoita comigo en Blazify. Sala %1$s: %2$s</string>
+    <string name="together_invite_text">Escoita comigo en Rymusix. Sala %1$s: %2$s</string>
     <string name="together_qr">Código QR</string>
     <string name="together_scan_to_join">Escanea para unirte</string>
     <string name="together_scan_desc">Apunta a cámara dun teléfono a este código para abrir a invitación.</string>
@@ -1121,7 +1121,7 @@
     <string name="jump_to_playing">Ir á canción actual</string>
     <string name="share_playlist">Compartir lista de reprodución</string>
     <string name="share_playlist_ways">Unha ligazón ou un cadrado para apuntar cunha cámara</string>
-    <string name="share_playlist_hint">Calquera persoa con Blazify pode abrir isto e gardar a lista. As cancións van na propia ligazón, non a través de ningún sitio web.</string>
+    <string name="share_playlist_hint">Calquera persoa con Rymusix pode abrir isto e gardar a lista. As cancións van na propia ligazón, non a través de ningún sitio web.</string>
     <string name="shared_playlist_title">Gardar esta lista de reprodución?</string>
     <string name="shared_playlist_kept">Gardáronse %1$d de %2$d cancións</string>
     <string name="shared_playlist_failed">Non se puido gardar esa lista de reprodución</string>
@@ -1150,11 +1150,11 @@
     <string name="downloads">Descargas</string>
     <string name="no_recently_played">Aínda non hai cancións reproducidas recentemente.</string>
     <string name="no_recommendations">Aínda non hai recomendacións.</string>
-    <string name="about_developer_role">Desenvolvedor</string>
-    <string name="about_me_body">Son Rajendra Pandey, un desenvolvedor independente de aplicacións de Nepal ao que lle encanta converter ideas en experiencias coidadas para o día a día. Blazify é a miña visión da música en streaming: rápida, bonita e persoal, creada desde cero con Kotlin e Jetpack Compose. Coido os pequenos detalles que fan que unha aplicación resulte doada e sempre estou a mellorala. Grazas por estar aquí e deixar que o meu traballo forme parte do teu día.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Invítame a un café</string>
     <string name="coffee_dialog_subtitle">Escanea o código para apoiar Blazify</string>
-    <string name="made_with_love">Feito con ❤️ por Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Libre e de código aberto baixo GPL-3.0</string>
     <string name="arrange">Ordenar</string>
     <string name="created_by_you">Creadas por ti</string>
@@ -1209,17 +1209,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Editar detalles</string>
-    <string name="edit_tags_desc">Cambia o título, o artista ou o álbum que se amosa en Blazify</string>
+    <string name="edit_tags_desc">Cambia o título, o artista ou o álbum que se amosa en Rymusix</string>
     <string name="edit_tags_title">Título</string>
     <string name="edit_tags_artist">Artista</string>
     <string name="edit_tags_album">Álbum</string>
     <string name="edit_tags_save">Gardar</string>
     <string name="edit_tags_reset">Usar as etiquetas do ficheiro</string>
-    <string name="edit_tags_note">Só se amosa en Blazify. O ficheiro non se modifica, así que outras aplicacións seguen vendo as súas etiquetas orixinais.</string>
-    <string name="local_music_permission">Blazify precisa permiso para ler ficheiros de audio</string>
+    <string name="edit_tags_note">Só se amosa en Rymusix. O ficheiro non se modifica, así que outras aplicacións seguen vendo as súas etiquetas orixinais.</string>
+    <string name="local_music_permission">Rymusix precisa permiso para ler ficheiros de audio</string>
     <string name="blaze_greeting_default_name">Amante da música</string>
-    <string name="star_on_github">Dálle unha estrela a Blazify en GitHub</string>
-    <string name="star_prompt_title">Que tal con Blazify?</string>
+    <string name="star_on_github">Dálle unha estrela a Rymusix en GitHub</string>
+    <string name="star_prompt_title">Que tal con Rymusix?</string>
     <string name="star_prompt_body">Faino unha soa persoa e é gratuíto, sen anuncios e sen rastrexo. Unha estrela en GitHub é a principal forma en que outras persoas o descobren.</string>
     <string name="star_prompt_yes">Darlle unha estrela</string>
     <string name="star_prompt_later">Máis tarde</string>
@@ -1276,7 +1276,7 @@
     <string name="hint_backup">Exporta ou importa a túa biblioteca</string>
     <string name="hint_about">Versión e desenvolvedor</string>
     <string name="hint_changelog">Novidades desta versión</string>
-    <string name="hint_links">Abrir as ligazóns de Blazify por defecto</string>
+    <string name="hint_links">Abrir as ligazóns de Rymusix por defecto</string>
     <string name="hint_updater">Comprobar se hai actualizacións</string>
     <string name="player_theme">Tema do reprodutor</string>
     <string name="player_theme_desc">Escolle un deseño do reprodutor</string>
@@ -1335,7 +1335,7 @@
     <string name="offline_mix">Gardado neste teléfono</string>
     <string name="offline_mix_empty">Sen conexión e aínda non hai cancións gardadas neste teléfono. Descarga cancións para escoitalas sen conexión.</string>
     <string name="accounts_and_channels">Contas e canles</string>
-    <string name="accounts_restart_note">Blazify reiníciase coa que escollas e cargan as súas listas de reprodución e a biblioteca. As túas descargas mantéñense.</string>
+    <string name="accounts_restart_note">Rymusix reiníciase coa que escollas e cargan as súas listas de reprodución e a biblioteca. As túas descargas mantéñense.</string>
     <string name="accounts_channels_heading">Canles desta conta</string>
     <string name="accounts_other_heading">Outras contas</string>
     <string name="accounts_add_another">Engadir outra conta</string>
@@ -1350,7 +1350,7 @@
     <string name="accounts_sign_in_hint">Inicia sesión con Google para ver as túas listas e a biblioteca</string>
     <string name="accounts_tap_to_manage">A túa conta, canles e sincronización</string>
     <string name="update_card_title">Actualización dispoñible</string>
-    <string name="update_card_text">Blazify %1$s está listo para descargar</string>
+    <string name="update_card_text">Rymusix %1$s está listo para descargar</string>
     <string name="accounts_switching">Cambiando…</string>
     <string name="accounts_expired">Esa conta pechou a sesión. Engádea de novo para usala.</string>
     <string name="mini_player_buttons">Botóns</string>
@@ -1360,7 +1360,7 @@
     <string name="festival_greeting_diwali">Feliz Diwali</string>
     <string name="festival_wish_lights">Luz, amor e música para ti e os teus</string>
     <string name="festival_touches">Toques festivos</string>
-    <string name="festival_touches_desc">Un logotipo festivo de Blazify nas grandes festas do teu país. Tócao para celebralo.</string>
+    <string name="festival_touches_desc">Un logotipo festivo de Rymusix nas grandes festas do teu país. Tócao para celebralo.</string>
     <string name="festival_greeting_christmas">Bo Nadal</string>
     <string name="festival_greeting_new_year">Feliz Aninovo</string>
     <string name="festival_greeting_music_day">Feliz Día Mundial da Música</string>
@@ -1374,10 +1374,10 @@
     <string name="festival_turned_off">O modo festivo está desactivado. Volve activalo en Aspecto e estilo › Inicio.</string>
     <string name="artist_latest_release">Último lanzamento</string>
     <string name="artist_you_and">Ti e %1$s</string>
-    <string name="star_prompt_title_short">Gústache Blazify?</string>
+    <string name="star_prompt_title_short">Gústache Rymusix?</string>
     <string name="star_prompt_body_short">Unha estrela en GitHub axuda a que outros o atopen. É gratuíto e sen anuncios.</string>
     <string name="star_prompt_already">Xa lle dei unha estrela</string>
-    <string name="update_prompt_title">Chegou Blazify %s</string>
+    <string name="update_prompt_title">Chegou Rymusix %s</string>
     <string name="update_prompt_body">Hai novas funcións e correccións listas. A túa música e a túa biblioteca quedan tal como están.</string>
     <string name="update_prompt_update">Actualizar</string>
     <string name="import_spotify_csv_tip">Para a lista completa, expórtaa como ficheiro CSV (Exportify faino coa túa propia sesión de Spotify) e despois usa Axustes › Copia de seguridade e restauración › Importar unha lista de reprodución CSV.</string>
@@ -1411,7 +1411,7 @@
     <string name="hint_whats_new">Novas funcións, cada unha cunha breve demostración</string>
     <string name="whats_new_title">Novidades da %1$s</string>
     <string name="whats_new_section_new">Novo nesta versión</string>
-    <string name="whats_new_section_core">O que pode facer Blazify</string>
+    <string name="whats_new_section_core">O que pode facer Rymusix</string>
     <string name="whats_new_see_all">Ver todas as funcións</string>
     <string name="whats_new_see_fewer">Amosar menos</string>
     <string name="whats_new_release_notes">Notas da versión completas</string>
@@ -1464,7 +1464,7 @@
     <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> reproduce sincronizado cos amigos</string>
     <string name="whats_new_core_together_desc">Comparte un código de sala e todos escoitan a mesma canción no mesmo momento.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Recoñece</annotation> a canción que soa ao teu redor</string>
-    <string name="whats_new_core_recognition_desc">Toca a onda de son na barra de busca e Blazify dirache o nome da canción.</string>
+    <string name="whats_new_core_recognition_desc">Toca a onda de son na barra de busca e Rymusix dirache o nome da canción.</string>
     <string name="whats_new_core_local_music_title"><annotation type="accent">A túa propia música</annotation> soa xunto ao streaming</string>
     <string name="whats_new_core_local_music_desc">Os ficheiros de música do teu teléfono comparten a mesma biblioteca, cola e reprodutor.</string>
     <string name="whats_new_core_look_and_feel_title"><annotation type="accent">Aspecto e estilo</annotation> renova a aplicación</string>
@@ -1474,7 +1474,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">Emite</annotation> na túa televisión</string>
     <string name="whats_new_core_cast_desc">Envía a música a un Chromecast ou Google TV desde o reprodutor.</string>
     <string name="whats_new_import_title">Trae listas desde <annotation type="accent">calquera app</annotation></string>
-    <string name="whats_new_import_desc">Pega unha ligazón de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. Blazify recoñece a app e atopa cada canción.</string>
+    <string name="whats_new_import_desc">Pega unha ligazón de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer ou Gaana. Rymusix recoñece a app e atopa cada canción.</string>
     <string name="wrapped_msg_1_tease">Espero de verdade que non te decepciones...</string>
     <string name="wrapped_msg_1_reveal">Son **%d minutos**. Estás quentando?</string>
     <string name="wrapped_msg_2_tease">Tanteando o terreo, non?</string>
@@ -1483,7 +1483,7 @@
     <string name="wrapped_msg_3_reveal">**%d minutos**: curto, doce e directo.</string>
     <string name="wrapped_msg_4_tease">Din que o silencio é ouro...</string>
     <string name="wrapped_msg_4_reveal">Pero ti preferiches **%d minutos** de ruído.</string>
-    <string name="wrapped_msg_5_tease">Parece que descubriches Blazify hai pouco...</string>
+    <string name="wrapped_msg_5_tease">Parece que descubriches Rymusix hai pouco...</string>
     <string name="wrapped_msg_5_reveal">E dedicácheslle **%d minutos** ás cancións.</string>
     <string name="wrapped_msg_6_tease">Tes vida fóra da música.</string>
     <string name="wrapped_msg_6_reveal">**%d minutos** é un equilibrio saudable. Respectámolo.</string>

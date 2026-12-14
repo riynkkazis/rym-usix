@@ -17,7 +17,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">Sewe spelerontwerpe</annotation> om van te kies</string>
     <string name="whats_new_core_player_designs_desc">Klassiek, Ring, Volle omslag, Plaat, Kasset, Radio en Video Art, gekleur deur die liedjie.</string>
     <string name="whats_new_import_title">Bring snitlyste uit <annotation type="accent">enige app</annotation></string>
-    <string name="whats_new_import_desc">Plak \'n skakel van Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana. Blazify herken die app en vind elke liedjie.</string>
+    <string name="whats_new_import_desc">Plak \'n skakel van Spotify, Apple Music, YouTube Music, JioSaavn, Deezer of Gaana. Rymusix herken die app en vind elke liedjie.</string>
     <string name="import_spotify_reading">Lees tans die snitlys…</string>
     <string name="import_spotify_done">%1$d van %2$d liedjies gevind.</string>
     <string name="import_spotify_missing">Nie gevind nie: %1$s</string>

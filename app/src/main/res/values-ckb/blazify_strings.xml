@@ -51,7 +51,7 @@
     <string name="whats_new_core_player_designs_title"><annotation type="accent">حەوت دیزاینی لێدەر</annotation> بۆ هەڵبژاردن</string>
     <string name="whats_new_core_player_designs_desc">کلاسیک، ئەڵقە، بەرگی تەواو، قەوان، کاسێت، ڕادیۆ و Video Art، بە ڕەنگەکانی گۆرانییەکە.</string>
     <string name="whats_new_import_title">لیستی گۆرانی لە <annotation type="accent">هەر ئەپێکەوە</annotation> بهێنە</string>
-    <string name="whats_new_import_desc">بەستەرێک لە Spotify، Apple Music، YouTube Music، JioSaavn، Deezer یان Gaana دابنێ. Blazify ئەپەکە دەناسێتەوە و هەموو گۆرانییەک دەدۆزێتەوە.</string>
+    <string name="whats_new_import_desc">بەستەرێک لە Spotify، Apple Music، YouTube Music، JioSaavn، Deezer یان Gaana دابنێ. Rymusix ئەپەکە دەناسێتەوە و هەموو گۆرانییەک دەدۆزێتەوە.</string>
     <string name="import_spotify_reading">خوێندنەوەی لیستەکە…</string>
     <string name="import_spotify_done">%1$d لە %2$d گۆرانی دۆزرایەوە.</string>
     <string name="import_spotify_missing">نەدۆزرایەوە: %1$s</string>

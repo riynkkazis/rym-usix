@@ -259,7 +259,7 @@
     <string name="listenbrainz_get_token_desc">Binubuksan ang settings page mo sa ListenBrainz</string>
     <string name="listenbrainz_forget">Kalimutan ang token na ito</string>
     <string name="listenbrainz_forget_desc">Ititigil ang pagpapadala at aalisin ang token sa teleponong ito</string>
-    <string name="sponsorblock_desc">Gumagamit ng mga marka ng komunidad ng SponsorBlock para laktawan ang usapan, credits at sponsor break sa mga music video. Nagtatanong ang Blazify gamit lang ang ilang character ng isang code, kaya hindi kailanman nalalaman ng server kung ano ang pinapatugtog mo.</string>
+    <string name="sponsorblock_desc">Gumagamit ng mga marka ng komunidad ng SponsorBlock para laktawan ang usapan, credits at sponsor break sa mga music video. Nagtatanong ang Rymusix gamit lang ang ilang character ng isang code, kaya hindi kailanman nalalaman ng server kung ano ang pinapatugtog mo.</string>
     <string name="sponsorblock_categories">Ano ang lalaktawan</string>
     <string name="sponsorblock_non_music">Anumang hindi musika</string>
     <string name="sponsorblock_sponsor">Mga sponsor break</string>
@@ -298,22 +298,22 @@
     <string name="release_notes">Mga release note</string>
     <string name="changelog">Changelog</string>
     <string name="changelog_empty">Walang available na changelog</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Tingnan sa GitHub</string>
     <string name="genres">Mga genre</string>
     <string name="all_genres">Lahat ng genre</string>
     <string name="fewer_genres">Mas kaunting genre</string>
     <string name="developer_heading">Kilalanin ang developer</string>
-    <string name="developer_role">Gumagawa ng Blazify, mula sa Kathmandu</string>
-    <string name="developer_role_short">Developer, Kathmandu</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Star</string>
     <string name="update_check_idle">I-tap para suriin</string>
     <string name="update_check_running">Sinusuri…</string>
     <string name="update_check_latest">Nasa pinakabagong bersyon ka</string>
     <string name="update_check_available">Labas na ang %1$s. I-tap para makuha</string>
     <string name="update_check_failed">Hindi masuri. I-tap para subukan ulit</string>
-    <string name="developer_bio">Mag-isa kong ginagawa ang Blazify, nang bukas sa publiko. Nagsimula ito dahil gusto ko ng music player na ganito ang hitsura sa tingin ko, at paulit-ulit akong hinihingan ng kopya ng mga tao. Ang laman ng bawat bersyon ay kadalasang mula sa sinasabi ng mga tao na sira o kulang.</string>
+    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Iba pang app na gawa ko</string>
@@ -458,7 +458,7 @@
     <string name="update_available_title">May available na update</string>
     <string name="update_channel_name">Mga update ng app</string>
     <string name="update_channel_desc">Mga notification tungkol sa mga bagong bersyon ng app</string>
-    <string name="update_new_version">Available na ang Blazify %s</string>
+    <string name="update_new_version">Available na ang Rymusix %s</string>
     <string name="update_download">I-download</string>
     <string name="update_downloading">Nagda-download… %1$d%%</string>
     <string name="update_downloading_indeterminate">Nagda-download…</string>
@@ -466,10 +466,10 @@
     <string name="update_later">Mamaya</string>
     <string name="update_saved_to_downloads">Na-save sa Downloads bilang %s</string>
     <string name="update_failed">Nabigo ang pag-download: %s</string>
-    <string name="update_allow_installs">Kailangan ng Blazify ng pahintulot na mag-install ng mga app. Ibigay ito, saka pindutin ulit ang I-install.</string>
+    <string name="update_allow_installs">Kailangan ng Rymusix ng pahintulot na mag-install ng mga app. Ibigay ito, saka pindutin ulit ang I-install.</string>
     <string name="update_allow_installs_button">Buksan ang mga setting</string>
     <string name="update_uninstall_first_title">I-uninstall muna ang bersyong ito</string>
-    <string name="update_uninstall_first_body">Iba ang key na pumirma sa build na ito, kaya hindi ito ii-install ng Android sa ibabaw ng kasalukuyan. Itatago ang download sa folder ng Downloads at nandoon pa rin pagkatapos.\n\n1. Mag-backup muna: Mga pagpipilian → I-backup at ibalik → Backup.\n2. I-uninstall ang Blazify.\n3. Buksan ang Downloads at i-tap ang %s.</string>
+    <string name="update_uninstall_first_body">Iba ang key na pumirma sa build na ito, kaya hindi ito ii-install ng Android sa ibabaw ng kasalukuyan. Itatago ang download sa folder ng Downloads at nandoon pa rin pagkatapos.\n\n1. Mag-backup muna: Mga pagpipilian → I-backup at ibalik → Backup.\n2. I-uninstall ang Rymusix.\n3. Buksan ang Downloads at i-tap ang %s.</string>
     <string name="update_open_downloads">Buksan ang Downloads</string>
     <string name="update_no_download">Walang naka-attach na build na mada-download sa release na ito.</string>
     <string name="update_up_to_date">Nasa pinakabagong bersyon ka</string>
@@ -492,7 +492,7 @@
     <string name="enable_scrobbling">Paganahin ang scrobbling</string>
     <string name="lastfm_now_playing">Ipadala ang status na Tumutugtog ngayon</string>
     <string name="last_fm_send_likes">I-sync ang Loved at Unloved</string>
-    <string name="last_fm_send_likes_description">I-love o i-unlove ang mga kanta sa Last.fm kapag ni-like o in-unlike mo ang mga ito sa Blazify</string>
+    <string name="last_fm_send_likes_description">I-love o i-unlove ang mga kanta sa Last.fm kapag ni-like o in-unlike mo ang mga ito sa Rymusix</string>
     <string name="logging_in">Nagla-log in…</string>
     <string name="japanese_dict_title">Diksiyonaryo ng pagbasa ng Japanese</string>
     <string name="japanese_dict_needed">I-download ito para maipakita ang liriko sa Japanese gamit ang mga letrang Ingles (%1$d MB, isang beses)</string>
@@ -505,7 +505,7 @@
     <string name="lastfm_own_key">Ang iyong Last.fm API key</string>
     <string name="lastfm_own_key_set">Naidagdag</string>
     <string name="lastfm_own_key_missing">Kailangan bago ka makapag-log in</string>
-    <string name="lastfm_own_key_explain">Walang kasamang Last.fm key ang bersyong ito ng Blazify. Gumawa ng libre sa Last.fm sa loob ng mga dalawang minuto, saka i-paste dito ang API key at shared secret.</string>
+    <string name="lastfm_own_key_explain">Walang kasamang Last.fm key ang bersyong ito ng Rymusix. Gumawa ng libre sa Last.fm sa loob ng mga dalawang minuto, saka i-paste dito ang API key at shared secret.</string>
     <string name="lastfm_own_key_create">Gumawa ng key sa Last.fm</string>
     <string name="lastfm_api_key">API key</string>
     <string name="lastfm_shared_secret">Shared secret</string>
@@ -572,10 +572,10 @@
     <string name="wrapped_total_artists_subtitle">iba\'t ibang artista!</string>
     <string name="wrapped_total_songs_title">Napakinggan mo ang</string>
     <string name="wrapped_total_songs_subtitle">iba\'t ibang kanta!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">Rymusix</string>
     <string name="wrapped_intro_subtitle">oras na para makita kung ano ang pinakinggan mo buong taon…</string>
     <string name="wrapped_intro_button">tara na!</string>
-    <string name="wrapped_logo_content_description">Logo ng Blazify</string>
+    <string name="wrapped_logo_content_description">Logo ng Rymusix</string>
     <string name="wrapped_year">2025</string>
     <string name="wrapped_ready_title">HANDA NA ANG IYONG WRAPPED!</string>
     <string name="wrapped_ready_subtitle">Oras na para makita kung ano ang minahal mo buong taon…</string>
@@ -617,7 +617,7 @@
     <string name="plays">beses tinugtog</string>
     <string name="casting_to">Nagka-cast sa %s</string>
     <string name="progress_percent">Progreso %s%%</string>
-    <string name="listening_to_blazify">Nakikinig sa Blazify</string>
+    <string name="listening_to_Rymusix">Nakikinig sa Rymusix</string>
     <string name="open">Buksan</string>
     <string name="failed_to_create_image">Nabigong gumawa ng larawan: %s</string>
     <string name="copied_title">Nakopya ang pamagat</string>
@@ -625,7 +625,7 @@
     <string name="error_playing">Error sa pagtugtog</string>
     <string name="failed_to_parse_proxy">Nabigong basahin ang proxy URL</string>
     <string name="error_playback_failed">Nabigo ang pagtugtog</string>
-    <string name="error_age_restricted">May age restriction ang kantang ito, at hindi pa kayang patugtugin ng Blazify ang mga kantang may age restriction.</string>
+    <string name="error_age_restricted">May age restriction ang kantang ito, at hindi pa kayang patugtugin ng Rymusix ang mga kantang may age restriction.</string>
     <string name="error_job_cancelled">Hindi available ang video para patugtugin. Subukan ulit o lumaktaw sa susunod na kanta.</string>
     <string name="error_episode_save">Nabigong i-save ang episode</string>
     <string name="error_episode_remove">Nabigong alisin ang episode</string>
@@ -634,13 +634,13 @@
     <string name="view_channel">Tingnan ang channel</string>
     <string name="album_art">Album art</string>
     <string name="no_song_playing">Walang tumutugtog na kanta</string>
-    <string name="tap_to_open">I-tap para buksan ang Blazify</string>
+    <string name="tap_to_open">I-tap para buksan ang Rymusix</string>
     <string name="previous">Nakaraan</string>
     <string name="play_pause">Patugtugin/I-pause</string>
     <string name="next">Susunod</string>
     <string name="like">I-like</string>
     <string name="not_playing">Walang tumutugtog na kanta</string>
-    <string name="tap_to_play">I-tap para buksan ang Blazify</string>
+    <string name="tap_to_play">I-tap para buksan ang Rymusix</string>
     <string name="widget_description">Widget ng music player na may mga kontrol sa pagtugtog</string>
     <string name="turntable_widget_description">Bilog na music widget na may kontrol sa pagtugtog at pag-like</string>
     <string name="widget_music_player">Music Player</string>
@@ -672,7 +672,7 @@
     <string name="listen_together_disconnected">Hindi nakakonekta</string>
     <string name="listen_together_connecting">Kumokonekta…</string>
     <string name="listen_together_error">Error sa koneksyon</string>
-    <string name="listen_together_host_not_allowed">Hindi pa pinapayagan ng server na ito ang Blazify na mag-host ng room. Puwede ka pa ring sumali sa room na ginawa ng iba.</string>
+    <string name="listen_together_host_not_allowed">Hindi pa pinapayagan ng server na ito ang Rymusix na mag-host ng room. Puwede ka pa ring sumali sa room na ginawa ng iba.</string>
     <string name="listen_together_create_room">Gumawa ng room</string>
     <string name="listen_together_create_room_desc">Gumawa ng room at ibahagi ang code sa mga kaibigan mo</string>
     <string name="listen_together_join_room">Sumali sa room</string>
@@ -782,7 +782,7 @@
     <string name="together_up_next">%d susunod</string>
     <string name="together_suggested_by">Mungkahi ni %s</string>
     <string name="together_share_invite">Ibahagi</string>
-    <string name="together_invite_text">Makinig kasama ko sa Blazify. Room %1$s: %2$s</string>
+    <string name="together_invite_text">Makinig kasama ko sa Rymusix. Room %1$s: %2$s</string>
     <string name="together_qr">QR code</string>
     <string name="together_scan_to_join">I-scan para sumali</string>
     <string name="together_scan_desc">Itutok ang camera ng telepono sa code na ito para buksan ang imbitasyon.</string>
@@ -832,7 +832,7 @@
     <string name="crash_description">May hindi inaasahang error na nangyari. Pakibahagi ang crash report para matulungan kaming ayusin ang problema</string>
     <string name="crash_share_logs">Ibahagi ang mga log</string>
     <string name="crash_share_title">Ibahagi ang crash report</string>
-    <string name="crash_report_subject">Crash report ng Blazify</string>
+    <string name="crash_report_subject">Crash report ng Rymusix</string>
     <string name="crash_close">Isara</string>
     <string name="crash_no_log">Walang available na crash log</string>
     <string name="palette_dynamic">Dinamiko</string>
@@ -883,7 +883,7 @@
     <string name="clear_recognition_history_confirm">Sigurado ka bang gusto mong alisin ang lahat ng kasaysayan ng pagkilala?</string>
     <string name="delete_from_history">Burahin sa kasaysayan</string>
     <string name="re_listen">Makinig ulit</string>
-    <string name="play_on_app">Patugtugin sa Blazify</string>
+    <string name="play_on_app">Patugtugin sa Rymusix</string>
     <string name="qs_tile_music_recognizer">Kilalanin ang musika</string>
     <string name="recognition_notification_channel_name">Pagkilala ng musika</string>
     <string name="recognition_notification_channel_desc">Nagpapakita ng notification habang kinikilala ang kanta mula sa quick settings</string>
@@ -891,7 +891,7 @@
     <string name="recognition_notification_processing">Kinikilala…</string>
     <string name="recognition_notification_no_match">Walang nahanap na tugma</string>
     <string name="recognition_notification_failed">Nabigo ang pagkilala</string>
-    <string name="listen_on_blazify">Makinig sa Blazify</string>
+    <string name="listen_on_Rymusix">Makinig sa Rymusix</string>
     <string name="map_csv_columns">Itugma ang mga column ng CSV</string>
     <string name="first_row_is_header">Header ang unang row</string>
     <string name="artist_name_column">Column ng pangalan ng artista</string>
@@ -903,7 +903,7 @@
     <string name="recently_converted">Kamakailang na-convert</string>
     <string name="column_label">Column %d</string>
     <string name="discord_connect_description">Mag-sign in gamit ang Discord para ibahagi kung ano ang pinakikinggan mo</string>
-    <string name="discord_information_warning">Ginagamit ng Blazify ang pampublikong OAuth2 at Gateway API ng Discord para ibahagi kung ano ang pinakikinggan mo. Nangyayari ang awtorisasyon sa isang lokal na browser session na kusang nagsasara pagkakuha ng code, at walang ipinapadala sa mga third-party na server. Naka-save ang token mo sa device na ito sa naka-encrypt na preferences at hindi kailanman ibinabahagi. Direktang kumokonekta ang Blazify sa wss://gateway.discord.gg para i-publish ang aktibidad mo, at ang pinakamaliit na kinakailangang scope lang ang hinihingi (sdk.social_layer_presence).</string>
+    <string name="discord_information_warning">Ginagamit ng Rymusix ang pampublikong OAuth2 at Gateway API ng Discord para ibahagi kung ano ang pinakikinggan mo. Nangyayari ang awtorisasyon sa isang lokal na browser session na kusang nagsasara pagkakuha ng code, at walang ipinapadala sa mga third-party na server. Naka-save ang token mo sa device na ito sa naka-encrypt na preferences at hindi kailanman ibinabahagi. Direktang kumokonekta ang Rymusix sa wss://gateway.discord.gg para i-publish ang aktibidad mo, at ang pinakamaliit na kinakailangang scope lang ang hinihingi (sdk.social_layer_presence).</string>
     <string name="discord_status_connecting">Kumokonekta sa Discord…</string>
     <string name="discord_status_reconnecting">Kumokonekta ulit sa Discord…</string>
     <string name="discord_status_connected">Nakakonekta</string>
@@ -971,7 +971,7 @@
     <string name="jump_to_playing">Pumunta sa tumutugtog</string>
     <string name="share_playlist">Ibahagi ang playlist</string>
     <string name="share_playlist_ways">Isang link o parisukat na tututukan ng camera</string>
-    <string name="share_playlist_hint">Mabubuksan ito ng sinumang may Blazify at maitatabi ang playlist. Nasa link mismo ang mga kanta, hindi dumadaan sa anumang website.</string>
+    <string name="share_playlist_hint">Mabubuksan ito ng sinumang may Rymusix at maitatabi ang playlist. Nasa link mismo ang mga kanta, hindi dumadaan sa anumang website.</string>
     <string name="shared_playlist_title">Itabi ang playlist na ito?</string>
     <string name="shared_playlist_kept">Naitabi ang %1$d ng %2$d kanta</string>
     <string name="shared_playlist_failed">Hindi maitabi ang playlist na iyon</string>
@@ -1015,7 +1015,7 @@
     <string name="like_what_i_do">Gusto mo ba ang ginagawa ko?</string>
     <string name="buy_mo_a_coffee">Ilibre mo ako ng kape!</string>
     <string name="community_and_info">Komunidad at Impormasyon</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="Rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Gusto mo bang patugtugin ang paborito nilang kanta?</string>
     <string name="yeah">Oo!</string>
     <string name="stands_with_palestine">Kasama ng Palestine ang proyektong ito 🇵🇸</string>
@@ -1130,11 +1130,11 @@
     <string name="downloads">Mga Download</string>
     <string name="no_recently_played">Wala pang kamakailang pinatugtog na kanta.</string>
     <string name="no_recommendations">Wala pang rekomendasyon.</string>
-    <string name="about_developer_role">Developer</string>
-    <string name="about_me_body">Ako si Rajendra Pandey, isang independiyenteng app developer mula sa Nepal na mahilig gawing maayos at pang-araw-araw na karanasan ang mga ideya. Ang Blazify ang bersyon ko ng music streaming: mabilis, maganda at personal, binuo mula sa simula gamit ang Kotlin at Jetpack Compose. Mahalaga sa akin ang maliliit na detalye na nagpapagaan sa paggamit ng app, at lagi ko itong pinagbubuti. Salamat sa pagpunta rito at sa pagpayag na maging bahagi ng araw mo ang gawa ko.</string>
+    <string name="about_developer_role">Develops and maintains Rymusix</string>
+    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Ilibre mo ako ng kape</string>
     <string name="coffee_dialog_subtitle">I-scan ang code para suportahan ang Blazify</string>
-    <string name="made_with_love">Ginawa nang may ❤️ ni Rajendra Pandey</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Libre at open source sa ilalim ng GPL-3.0</string>
     <string name="arrange">Ayusin</string>
     <string name="created_by_you">Ginawa mo</string>
@@ -1189,17 +1189,17 @@
     <string name="local_music_kb">%1$d KB</string>
     <string name="local_music_mb">%1$d MB</string>
     <string name="edit_tags">Baguhin ang mga detalye</string>
-    <string name="edit_tags_desc">Palitan ang pamagat, artista o album na ipinapakita sa Blazify</string>
+    <string name="edit_tags_desc">Palitan ang pamagat, artista o album na ipinapakita sa Rymusix</string>
     <string name="edit_tags_title">Pamagat</string>
     <string name="edit_tags_artist">Artista</string>
     <string name="edit_tags_album">Album</string>
     <string name="edit_tags_save">I-save</string>
     <string name="edit_tags_reset">Gamitin ang tags ng file</string>
-    <string name="edit_tags_note">Sa Blazify lang ipinapakita. Hindi ginagalaw ang file mismo, kaya nakikita pa rin ng ibang app ang orihinal nitong tags.</string>
-    <string name="local_music_permission">Kailangan ng Blazify ng pahintulot na basahin ang mga audio file</string>
+    <string name="edit_tags_note">Sa Rymusix lang ipinapakita. Hindi ginagalaw ang file mismo, kaya nakikita pa rin ng ibang app ang orihinal nitong tags.</string>
+    <string name="local_music_permission">Kailangan ng Rymusix ng pahintulot na basahin ang mga audio file</string>
     <string name="blaze_greeting_default_name">Mahilig sa Musika</string>
-    <string name="star_on_github">I-star ang Blazify sa GitHub</string>
-    <string name="star_prompt_title">Nagugustuhan mo ba ang Blazify?</string>
+    <string name="star_on_github">I-star ang Rymusix sa GitHub</string>
+    <string name="star_prompt_title">Nagugustuhan mo ba ang Rymusix?</string>
     <string name="star_prompt_body">Gawa ito ng iisang tao at libreng ibinibigay, walang ads at walang tracking. Ang star sa GitHub ang pangunahing paraan para matuklasan ito ng iba.</string>
     <string name="star_prompt_yes">I-star ito</string>
     <string name="star_prompt_later">Mamaya</string>
@@ -1256,7 +1256,7 @@
     <string name="hint_backup">I-export o i-import ang iyong aklatan</string>
     <string name="hint_about">Bersyon at developer</string>
     <string name="hint_changelog">Ano ang bago sa bersyong ito</string>
-    <string name="hint_links">Buksan ang mga link ng Blazify bilang default</string>
+    <string name="hint_links">Buksan ang mga link ng Rymusix bilang default</string>
     <string name="hint_updater">Tingnan kung may update</string>
     <string name="player_theme">Tema ng player</string>
     <string name="player_theme_desc">Pumili ng layout ng player</string>
@@ -1315,7 +1315,7 @@
     <string name="offline_mix">Naka-save sa teleponong ito</string>
     <string name="offline_mix_empty">Walang koneksyon, at wala pang kantang naka-save sa teleponong ito. Mag-download ng mga kanta para makinig offline.</string>
     <string name="accounts_and_channels">Mga account at channel</string>
-    <string name="accounts_restart_note">Magre-restart ang Blazify sa account na pipiliin mo, at papasok ang mga playlist at aklatan nito. Mananatili ang mga download mo.</string>
+    <string name="accounts_restart_note">Magre-restart ang Rymusix sa account na pipiliin mo, at papasok ang mga playlist at aklatan nito. Mananatili ang mga download mo.</string>
     <string name="accounts_channels_heading">Mga channel sa account na ito</string>
     <string name="accounts_other_heading">Ibang mga account</string>
     <string name="accounts_add_another">Magdagdag ng isa pang account</string>
@@ -1330,7 +1330,7 @@
     <string name="accounts_sign_in_hint">Mag-sign in gamit ang Google para sa iyong mga playlist at aklatan</string>
     <string name="accounts_tap_to_manage">Ang iyong account, mga channel at sync</string>
     <string name="update_card_title">May available na update</string>
-    <string name="update_card_text">Handa nang i-download ang Blazify %1$s</string>
+    <string name="update_card_text">Handa nang i-download ang Rymusix %1$s</string>
     <string name="accounts_switching">Lumilipat…</string>
     <string name="accounts_expired">Naka-sign out ang account na iyon. Idagdag ito ulit para magamit.</string>
     <string name="mini_player_buttons">Mga button</string>
@@ -1340,7 +1340,7 @@
     <string name="festival_greeting_diwali">Maligayang Diwali</string>
     <string name="festival_wish_lights">Liwanag, pagmamahal at musika para sa iyo at sa mga mahal mo</string>
     <string name="festival_touches">Palamuti sa mga pista</string>
-    <string name="festival_touches_desc">Isang pang-pistang logo ng Blazify sa malalaking pista sa bansa mo. I-tap ito para magdiwang.</string>
+    <string name="festival_touches_desc">Isang pang-pistang logo ng Rymusix sa malalaking pista sa bansa mo. I-tap ito para magdiwang.</string>
     <string name="festival_greeting_christmas">Maligayang Pasko</string>
     <string name="festival_greeting_new_year">Manigong Bagong Taon</string>
     <string name="festival_greeting_music_day">Maligayang World Music Day</string>
@@ -1354,10 +1354,10 @@
     <string name="festival_turned_off">Naka-off ang festive mode. I-on ulit ito sa Hitsura at Pakiramdam › Home.</string>
     <string name="artist_latest_release">Pinakabagong release</string>
     <string name="artist_you_and">Ikaw at si %1$s</string>
-    <string name="star_prompt_title_short">Nag-e-enjoy ka ba sa Blazify?</string>
+    <string name="star_prompt_title_short">Nag-e-enjoy ka ba sa Rymusix?</string>
     <string name="star_prompt_body_short">Nakakatulong ang star sa GitHub para matuklasan ito ng iba. Libre ito, walang ads.</string>
     <string name="star_prompt_already">Na-star ko na</string>
-    <string name="update_prompt_title">Narito na ang Blazify %s</string>
+    <string name="update_prompt_title">Narito na ang Rymusix %s</string>
     <string name="update_prompt_body">Handa na ang mga bagong feature at ayos. Mananatili ang iyong musika at aklatan gaya ng dati.</string>
     <string name="update_prompt_update">I-update</string>
     <string name="import_spotify_csv_tip">Para sa buong listahan, i-export ito bilang CSV file (kaya ito ng Exportify gamit ang sarili mong Spotify sign-in), saka gamitin ang Mga pagpipilian › I-backup at ibalik › Mag-import ng CSV playlist.</string>
@@ -1391,7 +1391,7 @@
     <string name="hint_whats_new">Mga bagong feature, bawat isa may maikling demo</string>
     <string name="whats_new_title">Ano ang bago sa %1$s</string>
     <string name="whats_new_section_new">Bago sa bersyong ito</string>
-    <string name="whats_new_section_core">Ang kayang gawin ng Blazify</string>
+    <string name="whats_new_section_core">Ang kayang gawin ng Rymusix</string>
     <string name="whats_new_see_all">Tingnan lahat ng feature</string>
     <string name="whats_new_see_fewer">Ipakita ang mas kaunti</string>
     <string name="whats_new_release_notes">Buong release notes</string>
@@ -1444,7 +1444,7 @@
     <string name="whats_new_core_together_title">Tumutugtog nang sabay kasama ang mga kaibigan ang <annotation type="accent">Blaze Together</annotation></string>
     <string name="whats_new_core_together_desc">Magbahagi ng code ng room at maririnig ng lahat ang parehong kanta sa parehong sandali.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Kilalanin</annotation> ang kantang tumutugtog sa paligid mo</string>
-    <string name="whats_new_core_recognition_desc">I-tap ang sound wave sa search bar at sasabihin ng Blazify ang pangalan ng kanta.</string>
+    <string name="whats_new_core_recognition_desc">I-tap ang sound wave sa search bar at sasabihin ng Rymusix ang pangalan ng kanta.</string>
     <string name="whats_new_core_local_music_title">Tumutugtog ang <annotation type="accent">sarili mong musika</annotation> kasabay ng streaming</string>
     <string name="whats_new_core_local_music_desc">Iisang aklatan, pila at player ang gamit ng mga music file sa telepono mo.</string>
     <string name="whats_new_core_look_and_feel_title">Binabago ng <annotation type="accent">Hitsura at Pakiramdam</annotation> ang istilo ng app</string>
@@ -1454,7 +1454,7 @@
     <string name="whats_new_core_cast_title"><annotation type="accent">I-cast</annotation> sa iyong TV</string>
     <string name="whats_new_core_cast_desc">Ipadala ang musika sa Chromecast o Google TV mula sa player.</string>
     <string name="whats_new_import_title">Ilipat ang mga playlist mula sa <annotation type="accent">kahit anong app</annotation></string>
-    <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Blazify ang app at hahanapin nito ang bawat kanta.</string>
+    <string name="whats_new_import_desc">I-paste ang link mula sa Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana. Kilala ng Rymusix ang app at hahanapin nito ang bawat kanta.</string>
     <string name="wrapped_msg_1_tease">Sana talaga hindi ka madismaya...</string>
     <string name="wrapped_msg_1_reveal">**%d minuto** iyan. Nag-iinit pa lang?</string>
     <string name="wrapped_msg_2_tease">Sinusubukan mo pa lang ang tubig, ano?</string>
@@ -1463,7 +1463,7 @@
     <string name="wrapped_msg_3_reveal">Ang **%d minuto** ay maikli, matamis, at diretso sa punto.</string>
     <string name="wrapped_msg_4_tease">Ginto raw ang katahimikan...</string>
     <string name="wrapped_msg_4_reveal">Pero mas pinili mo ang **%d minuto** ng ingay.</string>
-    <string name="wrapped_msg_5_tease">Mukhang kakatuklas mo lang sa Blazify...</string>
+    <string name="wrapped_msg_5_tease">Mukhang kakatuklas mo lang sa Rymusix...</string>
     <string name="wrapped_msg_5_reveal">At inilaan mo ang **%d minuto** sa mga tugtugin.</string>
     <string name="wrapped_msg_6_tease">May buhay ka sa labas ng musika.</string>
     <string name="wrapped_msg_6_reveal">Malusog na balanse ang **%d minuto**. Iginagalang namin iyan.</string>
