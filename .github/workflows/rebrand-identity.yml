@@ -1,0 +1,66 @@
+name: Rebrand Rymusix resources
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebrand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rebrand localized identity resources
+        shell: bash
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+          import re
+
+          files = sorted(Path("app/src/main/res").glob("values*/blazify_strings.xml"))
+          changed = []
+          for path in files:
+              original = path.read_text(encoding="utf-8")
+              lines = original.splitlines(keepends=True)
+              output = []
+              for line in lines:
+                  # Donation QR copy is deliberately deferred.
+                  if re.search(r'name="(?:coffee_dialog_subtitle|buy_me_a_coffee|coffee_qr[^"]*)"', line):
+                      output.append(line)
+                      continue
+                  line = line.replace("https://github.com/rajendra7169/blazify", "https://github.com/riynkkazis/rym-usix")
+                  line = line.replace("Rajendra Pandey", "riyank azis").replace("Rajendra", "riyank azis")
+                  line = line.replace("Kathmandu", "Independent developer")
+                  line = re.sub(r"(?i)Blazify", "Rymusix", line)
+                  # Replace stale first-person developer biographies with a truthful maintainer description.
+                  if re.search(r'<string name="(?:developer_role|about_developer_role)"', line):
+                      line = re.sub(r">.*?</string>", ">Develops and maintains Rymusix</string>", line)
+                  elif re.search(r'<string name="developer_role_short"', line):
+                      line = re.sub(r">.*?</string>", ">Independent developer</string>", line)
+                  elif re.search(r'<string name="developer_bio"', line):
+                      line = re.sub(r">.*?</string>", ">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>", line)
+                  elif re.search(r'<string name="about_me_body"', line):
+                      line = re.sub(r">.*?</string>", ">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>", line)
+                  elif re.search(r'<string name="made_with_love"', line):
+                      line = re.sub(r">.*?</string>", ">Made with ❤️ by riyank azis</string>", line)
+                  elif re.search(r'<string name="blazify_repo_url"', line):
+                      line = re.sub(r">.*?</string>", ">https://github.com/riynkkazis/rym-usix</string>", line)
+                  output.append(line)
+              updated = "".join(output)
+              if updated != original:
+                  path.write_text(updated, encoding="utf-8")
+                  changed.append(str(path))
+          print(f"Updated {len(changed)} localized resource files:")
+          print("\n".join(changed))
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "riynkkazis"
+          git config user.email "riynkkazis@gmail.com"
+          if git diff --quiet; then
+            echo "No identity changes detected."
+            exit 0
+          fi
+          git add app/src/main/res/values*/blazify_strings.xml
+          git commit -m "Rebrand localized resources as Rymusix"
+          git push
