@@ -1020,7 +1020,7 @@
     <string name="no_recently_played">最近再生した曲はまだありません。</string>
     <string name="no_recommendations">おすすめはまだありません。</string>
     <string name="about_developer_role">個人開発者</string>
-    <string name="about_me_body">Blazifyプロジェクトから派生したAndroid音楽プレーヤー、Rymusixを保守しています。元の貢献者への謝辞とオープンソースライセンスを尊重しながら開発を続けています。</string>
+    <string name="about_me_body">Rymusixプロジェクトから派生したAndroid音楽プレーヤー、Rymusixを保守しています。元の貢献者への謝辞とオープンソースライセンスを尊重しながら開発を続けています。</string>
     <string name="buy_me_a_coffee">コーヒーをおごる</string>
     <string name="coffee_dialog_subtitle">コードをスキャンして Rymusix を応援</string>
     <string name="made_with_love">❤️ riyank azis が開発</string>

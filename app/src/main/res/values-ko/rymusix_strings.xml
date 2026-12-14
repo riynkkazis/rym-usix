@@ -1020,7 +1020,7 @@
     <string name="no_recently_played">최근 재생한 곡이 아직 없습니다.</string>
     <string name="no_recommendations">아직 추천이 없습니다.</string>
     <string name="about_developer_role">독립 개발자</string>
-    <string name="about_me_body">Blazify 프로젝트에서 파생된 Android 음악 플레이어 Rymusix를 유지 관리합니다. 원래 기여자에 대한 크레딧과 오픈 소스 라이선스를 지키면서 개발을 이어갑니다.</string>
+    <string name="about_me_body">Rymusix 프로젝트에서 파생된 Android 음악 플레이어 Rymusix를 유지 관리합니다. 원래 기여자에 대한 크레딧과 오픈 소스 라이선스를 지키면서 개발을 이어갑니다.</string>
     <string name="buy_me_a_coffee">커피 한 잔 사 주기</string>
     <string name="coffee_dialog_subtitle">코드를 스캔해 Rymusix를 후원하세요</string>
     <string name="made_with_love">❤️로 만든 사람: riyank azis</string>

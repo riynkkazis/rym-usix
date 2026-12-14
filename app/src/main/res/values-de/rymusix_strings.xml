@@ -1027,7 +1027,7 @@
     <string name="no_recently_played">Noch keine zuletzt gehörten Songs.</string>
     <string name="no_recommendations">Noch keine Empfehlungen.</string>
     <string name="about_developer_role">Unabhängiger Entwickler</string>
-    <string name="about_me_body">Ich pflege Rymusix, einen Android-Musikplayer, der aus dem Blazify-Projekt hervorgegangen ist. Ich setze die Entwicklung fort und würdige dabei die ursprünglichen Mitwirkenden sowie die Open-Source-Lizenzen.</string>
+    <string name="about_me_body">Ich pflege Rymusix, einen Android-Musikplayer, der aus dem Rymusix-Projekt hervorgegangen ist. Ich setze die Entwicklung fort und würdige dabei die ursprünglichen Mitwirkenden sowie die Open-Source-Lizenzen.</string>
     <string name="buy_me_a_coffee">Spendier mir einen Kaffee</string>
     <string name="coffee_dialog_subtitle">Scanne den Code, um Rymusix zu unterstützen</string>
     <string name="made_with_love">Mit ❤️ von riyank azis erstellt</string>
