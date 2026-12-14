@@ -332,7 +332,7 @@
     <string name="release_notes">Release notes</string>
     <string name="changelog">Changelog</string>
     <string name="changelog_empty">No changelogs available</string>
-    <string name="github_releases_url">https://github.com/rajendra7169/blazify/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">View on GitHub</string>
 
@@ -341,24 +341,24 @@
 <string name="all_genres">All genres</string>
     <string name="fewer_genres">Fewer genres</string>
     <string name="developer_heading">Know about the developer</string>
-    <string name="developer_name" translatable="false">Rajendra Pandey</string>
-    <string name="developer_role">Builds Blazify, from Kathmandu</string>
-    <string name="developer_role_short">Developer, Kathmandu</string>
+    <string name="developer_name" translatable="false">riyank azis</string>
+    <string name="developer_role">Develops and maintains Rymusix</string>
+    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Star</string>
     <string name="update_check_idle">Tap to check</string>
     <string name="update_check_running">Checking\u2026</string>
     <string name="update_check_latest">You have the newest version</string>
     <string name="update_check_available">%1$s is out. Tap to get it</string>
     <string name="update_check_failed">Could not check. Tap to try again</string>
-    <string name="developer_bio">I build Blazify on my own, in the open. It began because I wanted a music player that looked the way I thought one should, and people kept asking me for a copy. What goes into each version is mostly what people tell me is broken or missing.</string>
+    <string name="developer_bio">I maintain Rymusix as an independent open-source project. I focus on improving the app and refining its everyday experience. Rymusix builds on upstream open-source work, and its original contributors remain credited in the project notices.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">More apps by me</string>
     <string name="developer_app_blazix">Videos with no ads, offline and in a popup</string>
     <string name="developer_app_blazbuds">Control your wireless earbuds</string>
     <string name="developer_app_fitevo">Fitness, food and workouts with AI</string>
-    <string name="developer_website_url" translatable="false">https://rajendrapandey.info.np</string>
-    <string name="developer_github_url" translatable="false">https://github.com/rajendra7169</string>
+    <string name="developer_website_url" translatable="false">https://github.com/riynkkazis</string>
+    <string name="developer_github_url" translatable="false">https://github.com/riynkkazis</string>
     <string name="blazify_repo_url" translatable="false">https://github.com/rajendra7169/blazify</string>
     <string name="current_version">Current version</string>
     <string name="version_format">Version: %s</string>
@@ -659,7 +659,7 @@
     <string name="wrapped_total_artists_subtitle">unique artists!</string>
     <string name="wrapped_total_songs_title">You\'ve listened to</string>
     <string name="wrapped_total_songs_subtitle">unique songs!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">it\'s time to see what you\'ve been listening to all this year…</string>
     <string name="wrapped_intro_button">let\'s go!</string>
     <string name="wrapped_logo_content_description">Blazify Logo</string>
@@ -1301,10 +1301,10 @@
     <string name="no_recommendations">No recommendations yet.</string>
     <!-- About page -->
     <string name="about_developer_role">Developer</string>
-    <string name="about_me_body">I\'m Rajendra Pandey, an independent app developer from Nepal who loves turning ideas into polished, everyday experiences. Blazify is my take on music streaming: fast, beautiful and personal, crafted from the ground up with Kotlin and Jetpack Compose. I care about the little details that make an app feel effortless, and I\'m always tinkering to make it better. Thanks for being here and letting my work be part of your day.</string>
+    <string name="about_me_body">I\'m Riyank Azis, an independent developer and maintainer of Rymusix. I focus on improving the app, refining its experience, and maintaining this open-source project. Rymusix builds on the work of its upstream contributors, who remain credited in the project notices. Thanks for being part of the journey.</string>
     <string name="buy_me_a_coffee">Buy me a coffee</string>
-    <string name="coffee_dialog_subtitle">Scan the code to support Blazify</string>
-    <string name="made_with_love">Made with ❤️ by Rajendra Pandey</string>
+    <string name="coffee_dialog_subtitle">Scan the code to support Rymusix</string>
+    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Free and open source under GPL-3.0</string>
     <string name="arrange">Arrange</string>
     <!-- Library redesign -->
@@ -1384,7 +1384,7 @@
     <string name="edit_tags_note">Shown in Blazify only. The file itself is left alone, so other apps still see its original tags.</string>
     <string name="local_music_permission">Blazify needs permission to read audio files</string>
     <string name="blaze_greeting_default_name">Music Lover</string>
-    <string name="star_on_github">Star Blazify on GitHub</string>
+    <string name="star_on_github">Star Rymusix on GitHub</string>
     <string name="star_prompt_title">Getting on with Blazify?</string>
     <string name="star_prompt_body">It is made by one person and given away, with no ads and nothing tracked. A star on GitHub is most of how anyone else finds it.</string>
     <string name="star_prompt_yes">Star it</string>
