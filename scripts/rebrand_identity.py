@@ -254,7 +254,7 @@ def update_gradle() -> bool:
         updated_lines.append(line)
     updated = "\n".join(updated_lines) + ("\n" if original.endswith("\n") else "")
     anchor = 'val baseApplicationId = "com.rymusix.music"'
-    note = "// Stable package identity retained so existing installs can update in place.\n" + anchor
+    note = "// Rymusix package identity migrated to com.rymusix.music.\n" + anchor
     if note not in updated:
         updated = updated.replace(anchor, note, 1)
     if updated != original:
@@ -310,8 +310,6 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
             continue
 
         updated = original.replace("com.blazify", "com.rymusix")
-        if path.name == "build.gradle.kts" and path.parent.name == "app":
-
         normalized = path.as_posix().lower()
         is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
@@ -348,7 +346,7 @@ def main():
     print(f"Legacy paths renamed: {renamed_paths}")
     print(f"Source/config files updated: {renamed_refs}")
     print(f"Resource XML files changed: {changed}")
-    print(f"RYMUSIX_* environment aliases added (legacy RYMUSIX_* still accepted): {gradle}")
+    print(f"RYMUSIX_* environment aliases added (legacy BLAZIFY_* variables still accepted): {gradle}")
     print(f"Brand image assets generated: {assets}")
     print(f"Drawable/icon XML files updated: {xml}")
     print("Deferred untouched: donation QR strings/assets and Discord configuration.")
