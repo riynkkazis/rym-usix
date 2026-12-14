@@ -243,7 +243,7 @@
     <string name="release_notes">릴리스 노트</string>
     <string name="changelog">변경 사항</string>
     <string name="changelog_empty">표시할 변경 사항이 없습니다</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub에서 보기</string>
     <string name="current_version">현재 버전</string>
@@ -295,7 +295,7 @@
     <string name="plays">회 재생</string>
     <string name="casting_to">%s(으)로 전송 중</string>
     <string name="progress_percent">진행률 %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix에서 감상 중</string>
+    <string name="listening_to_rymusix">Rymusix에서 감상 중</string>
     <string name="failed_to_create_image">이미지를 생성하지 못했습니다: %s</string>
     <string name="error_playing">재생 오류</string>
     <string name="failed_to_parse_proxy">프록시 URL을 분석하지 못했습니다</string>
@@ -305,7 +305,7 @@
     <string name="error_podcast_subscribe">팟캐스트를 구독하지 못했습니다</string>
     <string name="error_podcast_unsubscribe">팟캐스트 구독을 해제하지 못했습니다</string>
     <string name="view_channel">채널 보기</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="start_radio_desc">이 항목을 기반으로 라디오 시작</string>
     <string name="crossfade_beta_title">베타 기능!</string>
     <string name="crossfade_beta_message">크로스페이드는 베타 기능으로 버그가 있을 수 있습니다. 문제가 발생하면 제보해 주십시오.\n\n참고: 기술적 한계로 오디오 오프로드가 비활성화됩니다</string>
@@ -477,7 +477,7 @@
     <string name="recognition_notification_processing">분석 중…</string>
     <string name="recognition_notification_no_match">일치하는 곡을 찾을 수 없습니다</string>
     <string name="recognition_notification_failed">검색 실패</string>
-    <string name="listen_on_Rymusix">Rymusix로 재생</string>
+    <string name="listen_on_rymusix">Rymusix로 재생</string>
     <string name="speed_dial">빠른 실행</string>
     <string name="pin_to_speed_dial">빠른 실행에 고정</string>
     <string name="unpin_from_speed_dial">빠른 실행에서 고정 해제</string>
@@ -857,15 +857,15 @@
     <string name="auto_radio_queue">자동 라디오 대기열</string>
     <string name="auto_radio_queue_desc">검색이나 홈에서 노래를 재생하면 라디오 대기열을 자동으로 만듭니다</string>
     <string name="developer_heading">개발자 소개</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
+    <string name="developer_role">Rymusix 개발 및 유지 관리</string>
+    <string name="developer_role_short">독립 개발자</string>
     <string name="developer_star">스타</string>
     <string name="update_check_idle">탭하여 확인</string>
     <string name="update_check_running">확인 중…</string>
     <string name="update_check_latest">최신 버전을 사용 중입니다</string>
     <string name="update_check_available">%1$s 버전이 나왔습니다. 탭하여 받기</string>
     <string name="update_check_failed">확인하지 못했습니다. 탭하여 다시 시도</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
+    <string name="developer_bio">커뮤니티 기반 Android 음악 플레이어 Rymusix를 유지 관리하는 독립 개발자입니다. 원 프로젝트 기여자는 프로젝트 고지에 명시되어 있습니다.</string>
     <string name="developer_website">웹사이트</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">제가 만든 다른 앱</string>
@@ -1019,11 +1019,11 @@
     <string name="downloads">다운로드</string>
     <string name="no_recently_played">최근 재생한 곡이 아직 없습니다.</string>
     <string name="no_recommendations">아직 추천이 없습니다.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
+    <string name="about_developer_role">독립 개발자</string>
+    <string name="about_me_body">Blazify 프로젝트에서 파생된 Android 음악 플레이어 Rymusix를 유지 관리합니다. 원래 기여자에 대한 크레딧과 오픈 소스 라이선스를 지키면서 개발을 이어갑니다.</string>
     <string name="buy_me_a_coffee">커피 한 잔 사 주기</string>
     <string name="coffee_dialog_subtitle">코드를 스캔해 Blazify를 후원하세요</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
+    <string name="made_with_love">❤️로 만든 사람: riyank azis</string>
     <string name="arrange">정렬</string>
     <string name="created_by_you">내가 만든 목록</string>
     <string name="artists_you_liked">좋아요 표시한 아티스트</string>
@@ -1091,7 +1091,7 @@
     <string name="blaze_greeting_default_name">음악 애호가</string>
     <string name="star_on_github">GitHub에서 Rymusix에 스타 주기</string>
     <string name="star_prompt_title">Rymusix 잘 쓰고 계신가요?</string>
-    <string name="star_prompt_body">한 사람이 만들어 무료로 배포하며, 광고도 추적도 없습니다. GitHub 스타는 다른 사람들이 이 앱을 찾는 주요 방법입니다.</string>
+    <string name="star_prompt_body">Rymusix는 독립적으로 유지 관리되며 광고나 추적 없이 무료로 제공됩니다. GitHub 별표는 더 많은 사람이 앱을 발견하는 데 도움이 됩니다.</string>
     <string name="star_prompt_yes">스타 주기</string>
     <string name="star_prompt_later">나중에</string>
     <string name="star_prompt_never">괜찮아요</string>
@@ -1352,7 +1352,7 @@
     <string name="artist_latest_release">최신 발매</string>
     <string name="artist_you_and">나와 %1$s</string>
     <string name="star_prompt_title_short">Rymusix 마음에 드세요?</string>
-    <string name="star_prompt_body_short">GitHub에 별을 남기면 다른 사람들이 찾기 쉬워져요. 무료이고 광고가 없어요.</string>
+    <string name="star_prompt_body_short">GitHub 별표를 통해 더 많은 사람이 Rymusix를 발견할 수 있습니다.</string>
     <string name="import_spotify_csv_tip">전체 목록을 가져오려면 CSV 파일로 내보낸 뒤(Exportify에서 내 Spotify 로그인으로 할 수 있어요) 설정 › 백업 및 복원 › CSV 재생목록 가져오기를 사용하세요.</string>
     <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer 또는 Gaana의 재생목록 링크를 붙여넣으세요.</string>
     <string name="import_playlist_paste">링크 붙여넣기</string>

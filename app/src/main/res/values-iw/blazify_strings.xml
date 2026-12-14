@@ -183,7 +183,7 @@
     <string name="release_notes">הערות שחרור</string>
     <string name="changelog">יומן שינויים</string>
     <string name="changelog_empty">אין יומני שינויים זמינים</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">הצג ב-GitHub</string>
     <string name="current_version">גרסה נוכחית</string>
@@ -403,7 +403,7 @@
     <string name="plays">מחזות</string>
     <string name="casting_to">העברה ל-%s</string>
     <string name="progress_percent">התקדמות %s%%</string>
-    <string name="listening_to_Rymusix">מקשיבים ל-Rymusix</string>
+    <string name="listening_to_rymusix">מקשיבים ל-Rymusix</string>
     <string name="open">פתח</string>
     <string name="failed_to_create_image">יצירת התמונה נכשלה: %s</string>
     <string name="copied_title">כותרת הועתקה</string>
@@ -634,7 +634,7 @@
     <string name="recognition_notification_processing">מזהה...</string>
     <string name="recognition_notification_no_match">לא נמצאה התאמה</string>
     <string name="recognition_notification_failed">הזיהוי נכשל</string>
-    <string name="listen_on_Rymusix">האזן ב-Rymusix</string>
+    <string name="listen_on_rymusix">האזן ב-Rymusix</string>
     <string name="map_csv_columns">מפה עמודות CSV</string>
     <string name="first_row_is_header">השורה הראשונה היא כותרת עליונה</string>
     <string name="artist_name_column">עמודת שם האמן</string>
@@ -783,15 +783,12 @@
     <string name="all_genres">כל הז\'אנרים</string>
     <string name="fewer_genres">פחות ז\'אנרים</string>
     <string name="developer_heading">הכירו את המפתח</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">תן כוכב</string>
     <string name="update_check_idle">הקש כדי לבדוק</string>
     <string name="update_check_running">בודק…</string>
     <string name="update_check_latest">יש לך את הגרסה החדשה ביותר</string>
     <string name="update_check_available">גרסה %1$s יצאה. הקש כדי לקבל אותה</string>
     <string name="update_check_failed">לא ניתן לבדוק. הקש כדי לנסות שוב</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">אתר</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">עוד אפליקציות שלי</string>
@@ -1010,7 +1007,7 @@
     <string name="like_what_i_do">אוהב את מה שאני עושה?</string>
     <string name="buy_mo_a_coffee">קנה לי קפה!</string>
     <string name="community_and_info">קהילה ומידע</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">רוצה לנגן את השיר האהוב עליו?</string>
     <string name="yeah">כן!</string>
     <string name="filter_podcasts">פודקאסטים</string>
@@ -1132,11 +1129,8 @@
     <string name="downloads">הורדות</string>
     <string name="no_recently_played">עדיין אין שירים שהושמעו לאחרונה.</string>
     <string name="no_recommendations">עדיין אין המלצות.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">קנה לי קפה</string>
     <string name="coffee_dialog_subtitle">סרוק את הקוד כדי לתמוך ב-Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">חופשית ובקוד פתוח תחת GPL-3.0</string>
     <string name="arrange">סידור</string>
     <string name="created_by_you">נוצר על ידך</string>
@@ -1207,7 +1201,6 @@
     <string name="blaze_greeting_default_name">חובב מוזיקה</string>
     <string name="star_on_github">תן כוכב ל-Rymusix ב-GitHub</string>
     <string name="star_prompt_title">נהנה מ-Rymusix?</string>
-    <string name="star_prompt_body">היא נוצרה על ידי אדם אחד ומחולקת בחינם, בלי פרסומות ובלי מעקב. כוכב ב-GitHub הוא הדרך העיקרית שבה אחרים מוצאים אותה.</string>
     <string name="star_prompt_yes">תן כוכב</string>
     <string name="star_prompt_later">מאוחר יותר</string>
     <string name="star_prompt_never">לא תודה</string>
@@ -1377,7 +1370,6 @@
     <string name="artist_latest_release">ההוצאה האחרונה</string>
     <string name="artist_you_and">אתה ו-%1$s</string>
     <string name="star_prompt_title_short">נהנה מ-Rymusix?</string>
-    <string name="star_prompt_body_short">כוכב ב-GitHub עוזר לאחרים למצוא אותה. היא חינמית, בלי פרסומות.</string>
     <string name="star_prompt_already">כבר נתתי כוכב</string>
     <string name="update_prompt_title">Rymusix %s כאן</string>
     <string name="update_prompt_body">תכונות ותיקונים חדשים מוכנים. המוזיקה והספרייה שלך נשארות בדיוק כפי שהן.</string>

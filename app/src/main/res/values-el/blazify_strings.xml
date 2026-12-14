@@ -313,7 +313,7 @@
     <string name="wrapped_thank_you">Σας ευχαριστούμε για την ακρόαση</string>
     <string name="wrapped_close">Κλείσιμο wrapped</string>
     <string name="wrapped_playlist_title">To Wrapped σας %s</string>
-    <string name="listening_to_Rymusix">Ακούτε το Rymusix</string>
+    <string name="listening_to_rymusix">Ακούτε το Rymusix</string>
     <string name="failed_to_create_image">Αποτυχία δημιουργίας εικόνας: %s</string>
     <string name="copied_title">Ο Τίτλος Αντιγράφηκε</string>
     <string name="copied_artist">Ο Καλλιτέχνης Αντιγράφηκε</string>
@@ -478,15 +478,12 @@
     <string name="all_genres">Όλα τα είδη</string>
     <string name="fewer_genres">Λιγότερα είδη</string>
     <string name="developer_heading">Γνωρίστε τον δημιουργό</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Αστέρι</string>
     <string name="update_check_idle">Πατήστε για έλεγχο</string>
     <string name="update_check_running">Έλεγχος…</string>
     <string name="update_check_latest">Έχετε την πιο πρόσφατη έκδοση</string>
     <string name="update_check_available">Κυκλοφόρησε η %1$s. Πατήστε για να την αποκτήσετε</string>
     <string name="update_check_failed">Ο έλεγχος απέτυχε. Πατήστε για νέα προσπάθεια</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Ιστότοπος</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Περισσότερες εφαρμογές μου</string>
@@ -878,7 +875,7 @@
     <string name="recognition_notification_processing">Αναγνώριση…</string>
     <string name="recognition_notification_no_match">Δεν βρέθηκε αντιστοιχία</string>
     <string name="recognition_notification_failed">Η αναγνώριση απέτυχε</string>
-    <string name="listen_on_Rymusix">Ακρόαση στο Rymusix</string>
+    <string name="listen_on_rymusix">Ακρόαση στο Rymusix</string>
     <string name="map_csv_columns">Αντιστοίχιση στηλών CSV</string>
     <string name="first_row_is_header">Η πρώτη γραμμή είναι κεφαλίδα</string>
     <string name="artist_name_column">Στήλη ονόματος καλλιτέχνη</string>
@@ -1002,7 +999,7 @@
     <string name="like_what_i_do">Σας αρέσει αυτό που κάνω;</string>
     <string name="buy_mo_a_coffee">Κεράστε με έναν καφέ!</string>
     <string name="community_and_info">Κοινότητα &amp; Πληροφορίες</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Θέλετε να παίξετε το αγαπημένο του τραγούδι;</string>
     <string name="yeah">Ναι!</string>
     <string name="stands_with_palestine">Αυτό το έργο στέκεται στο πλευρό της Παλαιστίνης 🇵🇸</string>
@@ -1124,11 +1121,8 @@
     <string name="downloads">Λήψεις</string>
     <string name="no_recently_played">Δεν υπάρχουν ακόμη τραγούδια που παίχτηκαν πρόσφατα.</string>
     <string name="no_recommendations">Δεν υπάρχουν ακόμη προτάσεις.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Κεράστε με έναν καφέ</string>
     <string name="coffee_dialog_subtitle">Σαρώστε τον κωδικό για να στηρίξετε το Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Ελεύθερο λογισμικό ανοιχτού κώδικα υπό GPL-3.0</string>
     <string name="arrange">Τακτοποίηση</string>
     <string name="created_by_you">Δημιουργήθηκαν από εσάς</string>
@@ -1198,7 +1192,6 @@
     <string name="blaze_greeting_default_name">Λάτρη της μουσικής</string>
     <string name="star_on_github">Βάλτε αστέρι στο Rymusix στο GitHub</string>
     <string name="star_prompt_title">Σας αρέσει το Rymusix;</string>
-    <string name="star_prompt_body">Το φτιάχνει ένας άνθρωπος και το δίνει δωρεάν, χωρίς διαφημίσεις και χωρίς καμία παρακολούθηση. Ένα αστέρι στο GitHub είναι ο κύριος τρόπος για να το βρουν κι άλλοι.</string>
     <string name="star_prompt_yes">Βάλτε αστέρι</string>
     <string name="star_prompt_later">Αργότερα</string>
     <string name="star_prompt_never">Όχι, ευχαριστώ</string>
@@ -1365,7 +1358,6 @@
     <string name="artist_latest_release">Τελευταία κυκλοφορία</string>
     <string name="artist_you_and">Εσείς και ο/η %1$s</string>
     <string name="star_prompt_title_short">Σας αρέσει το Rymusix;</string>
-    <string name="star_prompt_body_short">Ένα αστέρι στο GitHub βοηθά κι άλλους να το βρουν. Είναι δωρεάν, χωρίς διαφημίσεις.</string>
     <string name="star_prompt_already">Έχω ήδη βάλει αστέρι</string>
     <string name="update_prompt_title">Το Rymusix %s είναι εδώ</string>
     <string name="update_prompt_body">Νέες λειτουργίες και διορθώσεις είναι έτοιμες. Η μουσική και η βιβλιοθήκη σας μένουν ακριβώς όπως είναι.</string>

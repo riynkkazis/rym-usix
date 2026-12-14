@@ -309,15 +309,12 @@
     <string name="all_genres">Alle sjangre</string>
     <string name="fewer_genres">Færre sjangre</string>
     <string name="developer_heading">Bli kjent med utvikleren</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Stjerne</string>
     <string name="update_check_idle">Trykk for å sjekke</string>
     <string name="update_check_running">Sjekker…</string>
     <string name="update_check_latest">Du har den nyeste versjonen</string>
     <string name="update_check_available">%1$s er ute. Trykk for å hente den</string>
     <string name="update_check_failed">Kunne ikke sjekke. Trykk for å prøve igjen</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Nettsted</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Flere apper fra meg</string>
@@ -621,7 +618,7 @@
     <string name="plays">avspillinger</string>
     <string name="casting_to">Caster til %s</string>
     <string name="progress_percent">Fremdrift %s%%</string>
-    <string name="listening_to_Rymusix">Lytter på Rymusix</string>
+    <string name="listening_to_rymusix">Lytter på Rymusix</string>
     <string name="open">Åpne</string>
     <string name="failed_to_create_image">Kunne ikke lage bilde: %s</string>
     <string name="copied_title">Tittel kopiert</string>
@@ -895,7 +892,7 @@
     <string name="recognition_notification_processing">Gjenkjenner…</string>
     <string name="recognition_notification_no_match">Fant ingen treff</string>
     <string name="recognition_notification_failed">Gjenkjenningen mislyktes</string>
-    <string name="listen_on_Rymusix">Lytt på Rymusix</string>
+    <string name="listen_on_rymusix">Lytt på Rymusix</string>
     <string name="map_csv_columns">Tilordne CSV-kolonner</string>
     <string name="first_row_is_header">Første rad er overskrift</string>
     <string name="artist_name_column">Kolonne for artistnavn</string>
@@ -1019,7 +1016,7 @@
     <string name="like_what_i_do">Liker du det jeg gjør?</string>
     <string name="buy_mo_a_coffee">Spander en kaffe på meg!</string>
     <string name="community_and_info">Fellesskap og info</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vil du spille favorittsangen deres?</string>
     <string name="yeah">Ja!</string>
     <string name="stands_with_palestine">Dette prosjektet står med Palestina 🇵🇸</string>
@@ -1134,11 +1131,8 @@
     <string name="downloads">Nedlastinger</string>
     <string name="no_recently_played">Ingen nylig spilte sanger ennå.</string>
     <string name="no_recommendations">Ingen anbefalinger ennå.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Spander en kaffe på meg</string>
     <string name="coffee_dialog_subtitle">Skann koden for å støtte Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Fri og åpen kildekode under GPL-3.0</string>
     <string name="arrange">Ordne</string>
     <string name="created_by_you">Laget av deg</string>
@@ -1204,7 +1198,6 @@
     <string name="blaze_greeting_default_name">Musikkelsker</string>
     <string name="star_on_github">Gi Rymusix en stjerne på GitHub</string>
     <string name="star_prompt_title">Trives du med Rymusix?</string>
-    <string name="star_prompt_body">Den er laget av én person og gis bort gratis, uten reklame og uten sporing. En stjerne på GitHub er stort sett slik andre finner den.</string>
     <string name="star_prompt_yes">Gi en stjerne</string>
     <string name="star_prompt_later">Senere</string>
     <string name="star_prompt_never">Nei takk</string>
@@ -1359,7 +1352,6 @@
     <string name="artist_latest_release">Siste utgivelse</string>
     <string name="artist_you_and">Du og %1$s</string>
     <string name="star_prompt_title_short">Liker du Rymusix?</string>
-    <string name="star_prompt_body_short">En stjerne på GitHub hjelper andre å finne den. Den er gratis, uten reklame.</string>
     <string name="star_prompt_already">Har allerede gitt stjerne</string>
     <string name="update_prompt_title">Rymusix %s er her</string>
     <string name="update_prompt_body">Nye funksjoner og rettelser er klare. Musikken og biblioteket ditt forblir akkurat som før.</string>

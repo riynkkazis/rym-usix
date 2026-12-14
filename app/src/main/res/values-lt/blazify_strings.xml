@@ -239,7 +239,7 @@
     <string name="error_title">Klaida</string>
     <string name="error_eq_apply_failed">Klaida, įkeliant ekvalaizerio profilį %1$s</string>
     <string name="progress_percent">Progresas %s%%</string>
-    <string name="listening_to_Rymusix">Klausomasi „Rymusix”</string>
+    <string name="listening_to_rymusix">Klausomasi „Rymusix”</string>
     <string name="open">Atidaryti</string>
     <string name="failed_to_create_image">Klaida, kuriant nuotrauką %s</string>
     <string name="copied_title">Nukopijuotas pavadinimas</string>
@@ -323,7 +323,7 @@
     <string name="release_notes">Leidimo pastabos</string>
     <string name="changelog">Pakeitimų sąrašas</string>
     <string name="changelog_empty">Nėra galimų pakeitimų sąrašų</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Peržiūrėti GitHub</string>
     <string name="current_version">Dabartinė versija</string>
@@ -528,15 +528,12 @@
     <string name="all_genres">Visi žanrai</string>
     <string name="fewer_genres">Mažiau žanrų</string>
     <string name="developer_heading">Apie kūrėją</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Žvaigždutė</string>
     <string name="update_check_idle">Palieskite, kad patikrintumėte</string>
     <string name="update_check_running">Tikrinama…</string>
     <string name="update_check_latest">Turite naujausią versiją</string>
     <string name="update_check_available">Išleista %1$s. Palieskite, kad gautumėte</string>
     <string name="update_check_failed">Nepavyko patikrinti. Palieskite, kad bandytumėte dar kartą</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Svetainė</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Daugiau mano programėlių</string>
@@ -916,7 +913,7 @@
     <string name="recognition_notification_processing">Atpažįstama…</string>
     <string name="recognition_notification_no_match">Atitikmenų nerasta</string>
     <string name="recognition_notification_failed">Atpažinti nepavyko</string>
-    <string name="listen_on_Rymusix">Klausytis per Rymusix</string>
+    <string name="listen_on_rymusix">Klausytis per Rymusix</string>
     <string name="map_csv_columns">Susieti CSV stulpelius</string>
     <string name="first_row_is_header">Pirmoji eilutė yra antraštė</string>
     <string name="artist_name_column">Atlikėjo vardo stulpelis</string>
@@ -1040,7 +1037,7 @@
     <string name="like_what_i_do">Patinka, ką darau?</string>
     <string name="buy_mo_a_coffee">Nupirkite man kavos!</string>
     <string name="community_and_info">Bendruomenė ir informacija</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Norite paleisti jų mėgstamiausią dainą?</string>
     <string name="yeah">Taip!</string>
     <string name="stands_with_palestine">Šis projektas palaiko Palestiną 🇵🇸</string>
@@ -1154,11 +1151,8 @@
     <string name="downloads">Atsisiuntimai</string>
     <string name="no_recently_played">Neseniai grotų dainų dar nėra.</string>
     <string name="no_recommendations">Rekomendacijų dar nėra.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Nupirkite man kavos</string>
     <string name="coffee_dialog_subtitle">Nuskenuokite kodą, kad paremtumėte Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Nemokama ir atvirojo kodo pagal GPL-3.0</string>
     <string name="arrange">Išdėstyti</string>
     <string name="created_by_you">Sukurta jūsų</string>
@@ -1224,7 +1218,6 @@
     <string name="blaze_greeting_default_name">Muzikos mylėtojau</string>
     <string name="star_on_github">Pažymėkite Rymusix žvaigždute GitHub</string>
     <string name="star_prompt_title">Kaip sekasi su Rymusix?</string>
-    <string name="star_prompt_body">Ją kuria vienas žmogus ir dalija nemokamai, be reklamų ir be jokio sekimo. Žvaigždutė GitHub – pagrindinis būdas, kaip kiti ją atranda.</string>
     <string name="star_prompt_yes">Pažymėti žvaigždute</string>
     <string name="star_prompt_later">Vėliau</string>
     <string name="star_prompt_never">Ne, ačiū</string>
@@ -1379,7 +1372,6 @@
     <string name="artist_latest_release">Naujausias leidinys</string>
     <string name="artist_you_and">Jūs ir %1$s</string>
     <string name="star_prompt_title_short">Patinka Rymusix?</string>
-    <string name="star_prompt_body_short">Žvaigždutė GitHub padeda kitiems ją rasti. Ji nemokama ir be reklamų.</string>
     <string name="star_prompt_already">Jau pažymėjau</string>
     <string name="update_prompt_title">Pasirodė Rymusix %s</string>
     <string name="update_prompt_body">Naujos funkcijos ir pataisymai paruošti. Jūsų muzika ir biblioteka liks tokios pat.</string>

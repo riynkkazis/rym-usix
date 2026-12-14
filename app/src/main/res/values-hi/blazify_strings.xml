@@ -263,15 +263,12 @@
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub पर देखें</string>
     <string name="developer_heading">डेवलपर के बारे में जानें</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">स्टार</string>
     <string name="update_check_idle">जाँचने के लिए टैप करें</string>
     <string name="update_check_running">जाँच हो रही है…</string>
     <string name="update_check_latest">आपके पास सबसे नया वर्शन है</string>
     <string name="update_check_available">%1$s आ गया है। पाने के लिए टैप करें</string>
     <string name="update_check_failed">जाँच नहीं हो सकी। फिर से कोशिश करने के लिए टैप करें</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">वेबसाइट</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">मेरे और ऐप</string>
@@ -559,7 +556,7 @@
     <string name="plays">बार सुना गया</string>
     <string name="casting_to">%s पर कास्ट हो रहा है</string>
     <string name="progress_percent">प्रगति %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix पर सुन रहे हैं</string>
+    <string name="listening_to_rymusix">Rymusix पर सुन रहे हैं</string>
     <string name="open">खोलें</string>
     <string name="failed_to_create_image">इमेज नहीं बन सकी: %s</string>
     <string name="copied_title">टाइटल कॉपी हो गया</string>
@@ -796,7 +793,7 @@
     <string name="recognition_notification_processing">पहचान रहे हैं…</string>
     <string name="recognition_notification_no_match">कोई मेल नहीं मिला</string>
     <string name="recognition_notification_failed">पहचान नहीं हो सकी</string>
-    <string name="listen_on_Rymusix">Rymusix पर सुनें</string>
+    <string name="listen_on_rymusix">Rymusix पर सुनें</string>
     <string name="map_csv_columns">CSV कॉलम मिलाएँ</string>
     <string name="first_row_is_header">पहली पंक्ति शीर्षक है</string>
     <string name="artist_name_column">कलाकार के नाम का कॉलम</string>
@@ -903,7 +900,7 @@
     <string name="like_what_i_do">मेरा काम पसंद आया?</string>
     <string name="buy_mo_a_coffee">मुझे एक कॉफ़ी पिलाएँ!</string>
     <string name="community_and_info">समुदाय और जानकारी</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">उनका पसंदीदा गाना चलाना चाहेंगे?</string>
     <string name="yeah">हाँ!</string>
     <string name="stands_with_palestine">यह प्रोजेक्ट फ़िलिस्तीन के साथ खड़ा है 🇵🇸</string>
@@ -1026,11 +1023,8 @@
     <string name="downloads">डाउनलोड</string>
     <string name="no_recently_played">अभी तक हाल में कोई गाना नहीं सुना गया।</string>
     <string name="no_recommendations">अभी कोई सुझाव नहीं है।</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">मुझे एक कॉफ़ी पिलाएँ</string>
     <string name="coffee_dialog_subtitle">Blazify को सपोर्ट करने के लिए कोड स्कैन करें</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="arrange">क्रम बदलें</string>
     <string name="created_by_you">आपके बनाए हुए</string>
     <string name="artists_you_liked">आपके पसंद किए कलाकार</string>
@@ -1099,7 +1093,6 @@
     <string name="blaze_greeting_default_name">संगीत प्रेमी</string>
     <string name="star_on_github">GitHub पर Rymusix को स्टार दें</string>
     <string name="star_prompt_title">Rymusix पसंद आ रहा है?</string>
-    <string name="star_prompt_body">इसे एक ही व्यक्ति बनाता है और मुफ़्त में देता है, बिना विज्ञापन और बिना किसी ट्रैकिंग के। GitHub पर एक स्टार ही वह मुख्य तरीका है जिससे दूसरे लोग इसे ढूँढ पाते हैं।</string>
     <string name="star_prompt_yes">स्टार दें</string>
     <string name="star_prompt_later">बाद में</string>
     <string name="star_prompt_never">नहीं, धन्यवाद</string>
@@ -1364,7 +1357,6 @@
     <string name="artist_latest_release">नई रिलीज़</string>
     <string name="artist_you_and">आप और %1$s</string>
     <string name="star_prompt_title_short">Rymusix पसंद आ रहा है?</string>
-    <string name="star_prompt_body_short">GitHub पर एक स्टार दूसरों को इसे ढूँढने में मदद करता है। यह मुफ़्त है, बिना विज्ञापन।</string>
     <string name="import_spotify_csv_tip">पूरी सूची के लिए उसे CSV फ़ाइल में एक्सपोर्ट करें (Exportify यह आपके अपने Spotify लॉगिन से करता है), फिर सेटिंग्स › बैकअप और रिस्टोर › CSV प्लेलिस्ट इम्पोर्ट करें इस्तेमाल करें।</string>
     <string name="import_playlist_any">Spotify, Apple Music, YouTube Music, JioSaavn, Deezer या Gaana से किसी प्लेलिस्ट का लिंक पेस्ट करें।</string>
     <string name="import_playlist_paste">लिंक पेस्ट करें</string>

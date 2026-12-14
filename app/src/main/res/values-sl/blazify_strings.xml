@@ -265,7 +265,7 @@
     <string name="wrapped_total_artists_subtitle">različnih izvajalcev</string>
     <string name="casting_to">Predvajanje na %s</string>
     <string name="progress_percent">Napredek: %s%%</string>
-    <string name="listening_to_Rymusix">Poslušaš Rymusix</string>
+    <string name="listening_to_rymusix">Poslušaš Rymusix</string>
     <string name="player_design_radio">Radio</string>
     <string name="whats_new_radio_player_title"><annotation type="accent">Star radio</annotation> predvaja vaše skladbe</string>
     <string name="whats_new_radio_player_desc">Nov videz predvajalnika: naslovnica v okencu, kazalec skale, ki sledi skladbi, en gumb za predvajanje in premor ter drugi za glasnost.</string>

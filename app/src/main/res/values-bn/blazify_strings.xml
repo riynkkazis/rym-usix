@@ -156,7 +156,7 @@
     <string name="enable_similar_content">একই ধরনের কন্টেন্ট চালু করুন</string>
     <string name="sensitivity_percentage">%1$d%%</string>
     <string name="disable">বন্ধ করুন</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">গিটহাবে দেখুন</string>
     <string name="current_version">বর্তমান সংস্করণ</string>
@@ -327,7 +327,7 @@
     <string name="your_daily_discover">আপনার দৈনন্দিন ডিসকভার</string>
     <string name="casting_to">%s-এ কাস্ট করা হচ্ছে</string>
     <string name="progress_percent">অগ্রগতি %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix শুনছেন</string>
+    <string name="listening_to_rymusix">Rymusix শুনছেন</string>
     <string name="open">খুলুন</string>
     <string name="failed_to_create_image">ছবি তৈরি ব্যর্থ হয়েছে: %s</string>
     <string name="copied_title">শিরোনাম কপি করা হয়েছে</string>
@@ -513,7 +513,7 @@
     <string name="like_what_i_do">আমার কাজ কি আপনার ভালো লাগে?</string>
     <string name="buy_mo_a_coffee">আমাকে এক কাপ কফি কিনে দাও!</string>
     <string name="community_and_info">কমিউনিটি ও তথ্য</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">তাদের প্রিয় গানটি বাজাতে চান?</string>
     <string name="yeah">হ্যাঁ!</string>
     <string name="stands_with_palestine">এই প্রকল্পটি ফিলিস্তিনের পাশে আছে 🇵🇸</string>
@@ -797,7 +797,7 @@
     <string name="recognition_notification_processing">শনাক্ত করা হচ্ছে…</string>
     <string name="recognition_notification_no_match">কোনো মিল খুঁজে পাওয়া যায়নি</string>
     <string name="recognition_notification_failed">শনাক্তকরণ ব্যর্থ হয়েছে</string>
-    <string name="listen_on_Rymusix">Rymusix-এ শুনুন</string>
+    <string name="listen_on_rymusix">Rymusix-এ শুনুন</string>
     <string name="map_csv_columns">CSV কলামগুলি ম্যাপ করুন</string>
     <string name="first_row_is_header">প্রথম সারিটি হেডার</string>
     <string name="artist_name_column">শিল্পীর নামের কলাম</string>
@@ -933,15 +933,12 @@
     <string name="all_genres">সব জনরা</string>
     <string name="fewer_genres">কম জনরা</string>
     <string name="developer_heading">ডেভেলপার সম্পর্কে জানুন</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">স্টার</string>
     <string name="update_check_idle">চেক করতে ট্যাপ করুন</string>
     <string name="update_check_running">চেক করা হচ্ছে…</string>
     <string name="update_check_latest">আপনার কাছে সবচেয়ে নতুন ভার্সন আছে</string>
     <string name="update_check_available">%1$s এসে গেছে। পেতে ট্যাপ করুন</string>
     <string name="update_check_failed">চেক করা যায়নি। আবার চেষ্টা করতে ট্যাপ করুন</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">ওয়েবসাইট</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">আমার আরও অ্যাপ</string>
@@ -1124,11 +1121,8 @@
     <string name="downloads">ডাউনলোড</string>
     <string name="no_recently_played">এখনো সম্প্রতি শোনা কোনো গান নেই।</string>
     <string name="no_recommendations">এখনো কোনো সাজেশন নেই।</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">আমাকে একটা কফি খাওয়ান</string>
     <string name="coffee_dialog_subtitle">Blazify-কে সাপোর্ট করতে কোডটি স্ক্যান করুন</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">GPL-3.0 লাইসেন্সে ফ্রি ও ওপেন সোর্স</string>
     <string name="arrange">সাজান</string>
     <string name="created_by_you">আপনার তৈরি</string>
@@ -1198,7 +1192,6 @@
     <string name="blaze_greeting_default_name">সংগীতপ্রেমী</string>
     <string name="star_on_github">GitHub-এ Rymusix-কে স্টার দিন</string>
     <string name="star_prompt_title">Rymusix কেমন লাগছে?</string>
-    <string name="star_prompt_body">এটি একজন মানুষের তৈরি এবং বিনামূল্যে দেওয়া, কোনো বিজ্ঞাপন নেই, কিছুই ট্র্যাক করা হয় না। GitHub-এ একটি স্টারই মূলত অন্যদের এটি খুঁজে পাওয়ার উপায়।</string>
     <string name="star_prompt_yes">স্টার দিন</string>
     <string name="star_prompt_later">পরে</string>
     <string name="star_prompt_never">না, ধন্যবাদ</string>
@@ -1365,7 +1358,6 @@
     <string name="artist_latest_release">সর্বশেষ রিলিজ</string>
     <string name="artist_you_and">আপনি এবং %1$s</string>
     <string name="star_prompt_title_short">Rymusix ভালো লাগছে?</string>
-    <string name="star_prompt_body_short">GitHub-এ একটি স্টার অন্যদের এটি খুঁজে পেতে সাহায্য করে। এটি ফ্রি, কোনো বিজ্ঞাপন নেই।</string>
     <string name="star_prompt_already">আগেই স্টার দিয়েছি</string>
     <string name="update_prompt_title">Rymusix %s এসে গেছে</string>
     <string name="update_prompt_body">নতুন ফিচার ও সমাধান তৈরি। আপনার গান ও লাইব্রেরি যেমন আছে তেমনই থাকবে।</string>

@@ -474,15 +474,12 @@
     <string name="all_genres">Všetky žánre</string>
     <string name="fewer_genres">Menej žánrov</string>
     <string name="developer_heading">O vývojárovi</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Hviezdička</string>
     <string name="update_check_idle">Klepnutím skontrolujete</string>
     <string name="update_check_running">Kontroluje sa…</string>
     <string name="update_check_latest">Máte najnovšiu verziu</string>
     <string name="update_check_available">Vyšla verzia %1$s. Klepnutím ju získate</string>
     <string name="update_check_failed">Nepodarilo sa skontrolovať. Klepnutím to skúste znova</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Webová stránka</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Ďalšie moje aplikácie</string>
@@ -642,7 +639,7 @@
     <string name="plays">prehratí</string>
     <string name="casting_to">Prenáša sa do %s</string>
     <string name="progress_percent">Priebeh %s%%</string>
-    <string name="listening_to_Rymusix">Počúva Rymusix</string>
+    <string name="listening_to_rymusix">Počúva Rymusix</string>
     <string name="open">Otvoriť</string>
     <string name="failed_to_create_image">Obrázok sa nepodarilo vytvoriť: %s</string>
     <string name="copied_title">Názov skopírovaný</string>
@@ -916,7 +913,7 @@
     <string name="recognition_notification_processing">Rozpoznáva sa…</string>
     <string name="recognition_notification_no_match">Nenašla sa zhoda</string>
     <string name="recognition_notification_failed">Rozpoznanie zlyhalo</string>
-    <string name="listen_on_Rymusix">Počúvať v Rymusix</string>
+    <string name="listen_on_rymusix">Počúvať v Rymusix</string>
     <string name="map_csv_columns">Priradiť stĺpce CSV</string>
     <string name="first_row_is_header">Prvý riadok je hlavička</string>
     <string name="artist_name_column">Stĺpec s interpretom</string>
@@ -1040,7 +1037,7 @@
     <string name="like_what_i_do">Páči sa vám, čo robím?</string>
     <string name="buy_mo_a_coffee">Kúpte mi kávu!</string>
     <string name="community_and_info">Komunita a informácie</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Chcete prehrať ich obľúbenú skladbu?</string>
     <string name="yeah">Áno!</string>
     <string name="stands_with_palestine">Tento projekt stojí na strane Palestíny 🇵🇸</string>
@@ -1154,11 +1151,8 @@
     <string name="downloads">Stiahnuté</string>
     <string name="no_recently_played">Zatiaľ žiadne nedávno prehrávané skladby.</string>
     <string name="no_recommendations">Zatiaľ žiadne odporúčania.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Kúpte mi kávu</string>
     <string name="coffee_dialog_subtitle">Naskenujte kód a podporte Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Slobodný softvér s otvoreným kódom pod licenciou GPL-3.0</string>
     <string name="arrange">Usporiadať</string>
     <string name="created_by_you">Vytvorené vami</string>
@@ -1224,7 +1218,6 @@
     <string name="blaze_greeting_default_name">Milovník hudby</string>
     <string name="star_on_github">Dajte Rymusix hviezdičku na GitHube</string>
     <string name="star_prompt_title">Darí sa vám s Rymusix?</string>
-    <string name="star_prompt_body">Vytvára ho jeden človek a rozdáva ho zadarmo, bez reklám a bez sledovania. Hviezdička na GitHube je hlavný spôsob, ako ho nájdu ďalší ľudia.</string>
     <string name="star_prompt_yes">Dať hviezdičku</string>
     <string name="star_prompt_later">Neskôr</string>
     <string name="star_prompt_never">Nie, ďakujem</string>
@@ -1379,7 +1372,6 @@
     <string name="artist_latest_release">Najnovšie vydanie</string>
     <string name="artist_you_and">Vy a %1$s</string>
     <string name="star_prompt_title_short">Páči sa vám Rymusix?</string>
-    <string name="star_prompt_body_short">Hviezdička na GitHube pomôže ostatným nájsť ho. Je zadarmo a bez reklám.</string>
     <string name="star_prompt_already">Hviezdičku už som dal(a)</string>
     <string name="update_prompt_title">Rymusix %s je tu</string>
     <string name="update_prompt_body">Nové funkcie a opravy sú pripravené. Vaša hudba a knižnica zostanú presne také, aké sú.</string>

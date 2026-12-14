@@ -300,15 +300,12 @@
     <string name="all_genres">Сви жанрови</string>
     <string name="fewer_genres">Мање жанрова</string>
     <string name="developer_heading">Упознај програмера</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Звездица</string>
     <string name="update_check_idle">Додирни за проверу</string>
     <string name="update_check_running">Проверавам…</string>
     <string name="update_check_latest">Имаш најновију верзију</string>
     <string name="update_check_available">Изашла је верзија %1$s. Додирни да је преузмеш</string>
     <string name="update_check_failed">Провера није успела. Додирни да покушаш поново</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Веб-сајт</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Још мојих апликација</string>
@@ -612,7 +609,7 @@
     <string name="plays">пуштања</string>
     <string name="casting_to">Пребацује се на %s</string>
     <string name="progress_percent">Напредак %s%%</string>
-    <string name="listening_to_Rymusix">Слуша Rymusix</string>
+    <string name="listening_to_rymusix">Слуша Rymusix</string>
     <string name="open">Отвори</string>
     <string name="failed_to_create_image">Прављење слике није успело: %s</string>
     <string name="copied_title">Наслов је копиран</string>
@@ -886,7 +883,7 @@
     <string name="recognition_notification_processing">Препознајем…</string>
     <string name="recognition_notification_no_match">Нема поклапања</string>
     <string name="recognition_notification_failed">Препознавање није успело</string>
-    <string name="listen_on_Rymusix">Слушај на Rymusix-у</string>
+    <string name="listen_on_rymusix">Слушај на Rymusix-у</string>
     <string name="map_csv_columns">Повежи CSV колоне</string>
     <string name="first_row_is_header">Први ред је заглавље</string>
     <string name="artist_name_column">Колона са именом извођача</string>
@@ -1010,7 +1007,7 @@
     <string name="like_what_i_do">Свиђа ти се шта радим?</string>
     <string name="buy_mo_a_coffee">Части ме кафом!</string>
     <string name="community_and_info">Заједница и информације</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Желиш да пустиш њихову омиљену песму?</string>
     <string name="yeah">Да!</string>
     <string name="stands_with_palestine">Овај пројекат подржава Палестину 🇵🇸</string>
@@ -1125,11 +1122,8 @@
     <string name="downloads">Преузимања</string>
     <string name="no_recently_played">Још нема недавно пуштаних песама.</string>
     <string name="no_recommendations">Још нема препорука.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Части ме кафом</string>
     <string name="coffee_dialog_subtitle">Скенирај код да подржиш Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Бесплатан и отвореног кода под GPL-3.0</string>
     <string name="arrange">Распореди</string>
     <string name="created_by_you">Твоје креације</string>
@@ -1195,7 +1189,6 @@
     <string name="blaze_greeting_default_name">Љубитељу музике</string>
     <string name="star_on_github">Дај Rymusix-у звездицу на GitHub-у</string>
     <string name="star_prompt_title">Како ти иде са Rymusix-ом?</string>
-    <string name="star_prompt_body">Прави га једна особа и даје бесплатно, без реклама и без праћења. Звездица на GitHub-у је главни начин на који га други проналазе.</string>
     <string name="star_prompt_yes">Дај звездицу</string>
     <string name="star_prompt_later">Касније</string>
     <string name="star_prompt_never">Не, хвала</string>
@@ -1351,7 +1344,6 @@
     <string name="artist_latest_release">Најновије издање</string>
     <string name="artist_you_and">Ти и %1$s</string>
     <string name="star_prompt_title_short">Уживаш у Rymusix-у?</string>
-    <string name="star_prompt_body_short">Звездица на GitHub-у помаже другима да га пронађу. Бесплатан је и без реклама.</string>
     <string name="star_prompt_already">Већ сам дао звездицу</string>
     <string name="update_prompt_title">Rymusix %s је стигао</string>
     <string name="update_prompt_body">Нове функције и исправке су спремне. Твоја музика и библиотека остају онакве какве јесу.</string>

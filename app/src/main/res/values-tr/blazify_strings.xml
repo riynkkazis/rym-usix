@@ -261,7 +261,7 @@
     <string name="wrapped_playlist_saved">Oynatma listesi kaydedildi</string>
     <string name="casting_to">%s cihazına yansıtılıyor</string>
     <string name="progress_percent">İlerleme %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix dinleniyor</string>
+    <string name="listening_to_rymusix">Rymusix dinleniyor</string>
     <string name="open">Aç</string>
     <string name="failed_to_create_image">Görsel oluşturulamadı: %s</string>
     <string name="copied_title">Başlık kopyalandı</string>
@@ -554,7 +554,7 @@
     <string name="lyrics_provider_priority_desc">Sağlayıcıları sürükleyerek sıralayın. Üst konum daha yüksek öncelik demektir</string>
     <string name="changelog">Değişiklik günlüğü</string>
     <string name="changelog_empty">Değişiklik günlüğü mevcut değil</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">GitHub\'da görüntüle</string>
     <string name="current_version">Mevcut sürüm</string>
@@ -607,7 +607,7 @@
     <string name="like_what_i_do">Yaptıklarımdan hoşlanıyor musunuz?</string>
     <string name="buy_mo_a_coffee">Bana bir kahve ısmarla!</string>
     <string name="community_and_info">Topluluk ve Bilgi</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Onların en sevdiği şarkıyı çalmak ister misin?</string>
     <string name="yeah">Evet!</string>
     <string name="stands_with_palestine">Bu proje Filistin\'in yanındadır 🇵🇸</string>
@@ -728,7 +728,7 @@
     <string name="android_auto_reorder_hint">Bir bölümü etkinleştirmek veya devre dışı bırakmak için o bölüme dokunun.\nSıralamayı değiştirmek için sürükleme tutamacına uzun süre basın. Varsayılan olarak ilk bölüm gösterilecektir</string>
     <string name="android_auto_visible_sections">Görünür bölümler</string>
     <string name="android_auto">Android Auto</string>
-    <string name="listen_on_Rymusix">Rymusix\'te dinle</string>
+    <string name="listen_on_rymusix">Rymusix\'te dinle</string>
     <string name="recognition_notification_failed">Tanıma başarısız oldu</string>
     <string name="recognition_notification_no_match">Eşleşme bulunamadı</string>
     <string name="recognition_notification_processing">Tanımlanıyor…</string>
@@ -941,15 +941,12 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">Geliştiriciyi tanıyın</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Yıldız</string>
     <string name="update_check_idle">Denetlemek için dokunun</string>
     <string name="update_check_running">Denetleniyor…</string>
     <string name="update_check_latest">En yeni sürümü kullanıyorsunuz</string>
     <string name="update_check_available">%1$s çıktı. Almak için dokunun</string>
     <string name="update_check_failed">Denetlenemedi. Tekrar denemek için dokunun</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Web sitesi</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Diğer uygulamalarım</string>
@@ -1026,11 +1023,8 @@
     <string name="downloads">İndirilenler</string>
     <string name="no_recently_played">Henüz son çalınan şarkı yok.</string>
     <string name="no_recommendations">Henüz öneri yok.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Bana bir kahve ısmarla</string>
     <string name="coffee_dialog_subtitle">Blazify\'ı desteklemek için kodu tarayın</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="arrange">Düzenle</string>
     <string name="created_by_you">Sizin oluşturduklarınız</string>
     <string name="artists_you_liked">Beğendiğiniz sanatçılar</string>
@@ -1099,7 +1093,6 @@
     <string name="blaze_greeting_default_name">Müzik Sever</string>
     <string name="star_on_github">GitHub\'da Rymusix\'a yıldız ver</string>
     <string name="star_prompt_title">Rymusix\'dan memnun musunuz?</string>
-    <string name="star_prompt_body">Tek bir kişi tarafından yapılıp ücretsiz dağıtılıyor; reklam yok, hiçbir şey takip edilmiyor. GitHub\'daki bir yıldız, başkalarının onu bulmasının başlıca yolu.</string>
     <string name="star_prompt_yes">Yıldız ver</string>
     <string name="star_prompt_later">Daha sonra</string>
     <string name="star_prompt_never">Hayır, teşekkürler</string>
@@ -1364,7 +1357,6 @@
     <string name="artist_latest_release">En yeni çıkış</string>
     <string name="artist_you_and">Sen ve %1$s</string>
     <string name="star_prompt_title_short">Rymusix hoşuna gidiyor mu?</string>
-    <string name="star_prompt_body_short">GitHub’da bir yıldız, başkalarının onu bulmasına yardım eder. Ücretsiz ve reklamsız.</string>
     <string name="import_spotify_csv_tip">Listenin tamamı için onu CSV dosyası olarak dışa aktar (Exportify bunu kendi Spotify girişinle yapar), sonra Ayarlar › Yedekle ve geri yükle › CSV çalma listesi içe aktar\'ı kullan.</string>
     <string name="import_playlist_any">Şu uygulamalardan birinden bir çalma listesi bağlantısı yapıştırın: Spotify, Apple Music, YouTube Music, JioSaavn, Deezer veya Gaana.</string>
     <string name="import_playlist_paste">Bağlantıyı yapıştır</string>

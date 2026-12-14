@@ -261,7 +261,7 @@
     <string name="wrapped_playlist_saved">播放列表已保存</string>
     <string name="casting_to">转换为 %s</string>
     <string name="progress_percent">进度 %s%%</string>
-    <string name="listening_to_Rymusix">收听 Rymusix</string>
+    <string name="listening_to_rymusix">收听 Rymusix</string>
     <string name="open">打开</string>
     <string name="failed_to_create_image">无法创建图片：%s</string>
     <string name="copied_title">标题已复制</string>
@@ -550,7 +550,7 @@
     <string name="lyrics_provider_priority_desc">拖动即可按偏好重新排序提供商。位置越高，优先级越高</string>
     <string name="changelog">更新日志</string>
     <string name="changelog_empty">暂无更新日志</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">在 GitHub 上查看</string>
     <string name="current_version">当前版本</string>
@@ -604,7 +604,7 @@
     <string name="like_what_i_do">喜欢我的作品？</string>
     <string name="buy_mo_a_coffee">请我喝杯咖啡！</string>
     <string name="community_and_info">社区与信息</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">想播放他们最喜欢的歌曲吗？</string>
     <string name="yeah">是的！</string>
     <string name="stands_with_palestine">本项目声援巴勒斯坦 🇵🇸</string>
@@ -750,7 +750,7 @@
     <string name="recognition_notification_processing">正在识别…</string>
     <string name="recognition_notification_no_match">未找到匹配</string>
     <string name="recognition_notification_failed">识别失败</string>
-    <string name="listen_on_Rymusix">在 Rymusix 上听</string>
+    <string name="listen_on_rymusix">在 Rymusix 上听</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">可见板块</string>
     <string name="android_auto_reorder_hint">点击某个板块即可启用或禁用。\n长按拖动手柄可重新排序。默认情况下将显示第一个板块</string>
@@ -934,15 +934,15 @@
     <string name="custom_color_hex">十六进制</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">了解开发者</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
+    <string name="developer_role">开发并维护 Rymusix</string>
+    <string name="developer_role_short">独立开发者</string>
     <string name="developer_star">点星</string>
     <string name="update_check_idle">点按以检查</string>
     <string name="update_check_running">正在检查…</string>
     <string name="update_check_latest">已是最新版本</string>
     <string name="update_check_available">%1$s 已发布，点按获取</string>
     <string name="update_check_failed">无法检查，点按重试</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
+    <string name="developer_bio">负责维护 Rymusix 的独立开发者。这是一款社区衍生的 Android 音乐播放器，原项目贡献者已在项目声明中注明。</string>
     <string name="developer_website">网站</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">我的更多应用</string>
@@ -1019,11 +1019,11 @@
     <string name="downloads">下载</string>
     <string name="no_recently_played">还没有最近播放的歌曲。</string>
     <string name="no_recommendations">暂无推荐。</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
+    <string name="about_developer_role">独立开发者</string>
+    <string name="about_me_body">我负责维护 Rymusix。这是一款衍生自 Blazify 项目的 Android 音乐播放器。我会在继续开发的同时保留对原始贡献者和开源许可证的致谢。</string>
     <string name="buy_me_a_coffee">请我喝杯咖啡</string>
     <string name="coffee_dialog_subtitle">扫码支持 Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
+    <string name="made_with_love">由 riyank azis 用 ❤️ 制作</string>
     <string name="arrange">排列</string>
     <string name="created_by_you">你创建的</string>
     <string name="artists_you_liked">你喜欢的艺人</string>
@@ -1091,7 +1091,7 @@
     <string name="blaze_greeting_default_name">音乐爱好者</string>
     <string name="star_on_github">在 GitHub 上为 Rymusix 点星</string>
     <string name="star_prompt_title">Rymusix 用得还顺手吗？</string>
-    <string name="star_prompt_body">它由一个人开发并免费提供，没有广告，也不追踪任何东西。GitHub 上的一颗星几乎是别人发现它的主要方式。</string>
+    <string name="star_prompt_body">Rymusix 由独立开发者维护，免费提供且没有广告或跟踪。给 GitHub 项目点亮星标，可以帮助更多人发现它。</string>
     <string name="star_prompt_yes">去点星</string>
     <string name="star_prompt_later">稍后</string>
     <string name="star_prompt_never">不用了</string>
@@ -1352,7 +1352,7 @@
     <string name="artist_latest_release">最新发行</string>
     <string name="artist_you_and">你和%1$s</string>
     <string name="star_prompt_title_short">喜欢 Rymusix 吗？</string>
-    <string name="star_prompt_body_short">在 GitHub 上点个星，能帮更多人发现它。免费，无广告。</string>
+    <string name="star_prompt_body_short">GitHub 星标可以帮助更多人发现 Rymusix.</string>
     <string name="import_spotify_csv_tip">要导入完整列表，请先导出为 CSV 文件（Exportify 可用你自己的 Spotify 登录完成），然后使用 设置 › 备份与恢复 › 导入 CSV 播放列表。</string>
     <string name="import_playlist_any">粘贴来自 Spotify、Apple Music、YouTube Music、JioSaavn、Deezer 或 Gaana 的播放列表链接。</string>
     <string name="import_playlist_paste">粘贴链接</string>

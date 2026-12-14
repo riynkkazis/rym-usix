@@ -269,7 +269,7 @@
     <string name="slide">Deslizar</string>
     <string name="karaoke">Karaoke</string>
     <string name="apple_music_style">Estilo Apple Music</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_logo_content_description">Logo de Rymusix</string>
     <string name="wrapped_year">2025</string>
     <string name="show_artist_description">Mostrar descripción del artista</string>
@@ -571,7 +571,7 @@
     <string name="lyrics_provider_priority_desc">Arrastra para reordenar los proveedores por preferencia. Una posición más alta indica una mayor prioridad</string>
     <string name="changelog">Registro de cambios</string>
     <string name="changelog_empty">No hay registros de cambios disponibles</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Ver en GitHub</string>
     <string name="current_version">Versión actual</string>
@@ -612,7 +612,7 @@
     <string name="like_what_i_do">¿Te gusta lo que hago?</string>
     <string name="buy_mo_a_coffee">¡Invítame un café!</string>
     <string name="community_and_info">Comunidad e información</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="blazify">RYMUSIX</string>
     <string name="wanna_play_favorite_song">¿Quieres reproducir su canción favorita?</string>
     <string name="yeah">¡Sí!</string>
     <string name="stands_with_palestine">Este proyecto apoya a Palestina 🇵🇸</string>
@@ -956,7 +956,7 @@
     <string name="update_check_latest">Tienes la versión más reciente</string>
     <string name="update_check_available">Ya está disponible la %1$s. Toca para obtenerla</string>
     <string name="update_check_failed">No se pudo comprobar. Toca para reintentar</string>
-    <string name="developer_bio">Desarrollador independiente que mantiene Rymusix, un reproductor de música para Android impulsado por la comunidad. Los colaboradores originales siguen reconocidos en los avisos del proyecto.</string>
+    <string name="developer_bio">Desarrollador independiente que mantiene Rymusix, un reproductor de música para Android derivado de la comunidad. Los colaboradores originales aparecen acreditados en los avisos del proyecto.</string>
     <string name="developer_website">Sitio web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Otras apps mías</string>
@@ -1034,7 +1034,7 @@
     <string name="no_recently_played">Aún no has escuchado ninguna canción.</string>
     <string name="no_recommendations">Aún no hay recomendaciones.</string>
     <string name="about_developer_role">Desarrollador independiente</string>
-    <string name="about_me_body">Mantengo Rymusix, un reproductor de música para Android derivado del proyecto Blazify. Continúo su desarrollo respetando las contribuciones originales y las licencias de código abierto.</string>
+    <string name="about_me_body">Mantengo Rymusix, un reproductor de música para Android derivado del proyecto Blazify. Continúo su desarrollo y conservo el reconocimiento a los colaboradores originales y las licencias de código abierto.</string>
     <string name="buy_me_a_coffee">Invítame a un café</string>
     <string name="coffee_dialog_subtitle">Escanea el código para apoyar a Blazify</string>
     <string name="made_with_love">Hecho con ❤️ por riyank azis</string>
@@ -1107,7 +1107,7 @@
     <string name="blaze_greeting_default_name">Amante de la música</string>
     <string name="star_on_github">Dale una estrella a Rymusix en GitHub</string>
     <string name="star_prompt_title">¿Te va bien con Rymusix?</string>
-    <string name="star_prompt_body">Lo hace una sola persona y se regala, sin anuncios y sin rastrear nada. Una estrella en GitHub es casi la única forma en que otros lo encuentran.</string>
+    <string name="star_prompt_body">Rymusix se mantiene de forma independiente y se ofrece gratis, sin anuncios ni seguimiento. Una estrella en GitHub ayuda a que más personas lo descubran.</string>
     <string name="star_prompt_yes">Darle una estrella</string>
     <string name="star_prompt_later">Más tarde</string>
     <string name="star_prompt_never">No, gracias</string>
@@ -1375,7 +1375,7 @@
     <string name="artist_latest_release">Último lanzamiento</string>
     <string name="artist_you_and">Tú y %1$s</string>
     <string name="star_prompt_title_short">¿Te gusta Rymusix?</string>
-    <string name="star_prompt_body_short">Una estrella en GitHub ayuda a que otros lo encuentren. Es gratis y sin anuncios.</string>
+    <string name="star_prompt_body_short">Una estrella en GitHub ayuda a más personas a descubrir Rymusix.</string>
     <string name="import_spotify_csv_tip">Para la lista completa, expórtala como archivo CSV (Exportify lo hace con tu propio inicio de sesión de Spotify) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
     <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana.</string>
     <string name="import_playlist_paste">Pegar el enlace</string>

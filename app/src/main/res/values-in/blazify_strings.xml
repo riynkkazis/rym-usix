@@ -225,7 +225,7 @@
     <string name="wrapped_total_artists_subtitle">artis unik!</string>
     <string name="wrapped_total_songs_title">Anda telah mendengarkan</string>
     <string name="wrapped_total_songs_subtitle">lagu unik!</string>
-    <string name="wrapped_intro_title">BLAZIFY</string>
+    <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="wrapped_intro_subtitle">saatnya melihat apa yang telah Anda dengarkan sepanjang tahun ini…</string>
     <string name="wrapped_intro_button">ayo mulai!</string>
     <string name="wrapped_logo_content_description">Logo Rymusix</string>
@@ -550,7 +550,7 @@
     <string name="lyrics_provider_priority_desc">Seret untuk mengurutkan ulang penyedia berdasarkan preferensi. Posisi lebih tinggi berarti prioritas lebih tinggi</string>
     <string name="changelog">Catatan Perubahan</string>
     <string name="changelog_empty">Tidak ada catatan perubahan</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Lihat di GitHub</string>
     <string name="current_version">Versi saat ini</string>
@@ -637,7 +637,7 @@
     <string name="like_what_i_do">Suka dengan yang saya lakukan?</string>
     <string name="buy_mo_a_coffee">Belikan saya kopi!</string>
     <string name="community_and_info">Komunitas &amp; Info</string>
-    <string name="blazify">BLAZIFY</string>
+    <string name="blazify">RYMUSIX</string>
     <string name="wanna_play_favorite_song">Ingin memutar lagu favorit mereka?</string>
     <string name="yeah">Tentu!</string>
     <string name="stands_with_palestine">Proyek ini berpihak pada Palestina 🇵🇸</string>
@@ -942,7 +942,7 @@
     <string name="update_check_latest">Anda memakai versi terbaru</string>
     <string name="update_check_available">%1$s sudah tersedia. Ketuk untuk mendapatkannya</string>
     <string name="update_check_failed">Gagal memeriksa. Ketuk untuk mencoba lagi</string>
-    <string name="developer_bio">Pengembang independen yang memelihara Rymusix, pemutar musik Android berbasis komunitas. Kontributor proyek sumber asli tetap mendapat atribusi dalam pemberitahuan proyek.</string>
+    <string name="developer_bio">Pengembang independen yang memelihara Rymusix, pemutar musik Android berbasis komunitas. Kontributor proyek asli tetap dicantumkan dalam pemberitahuan proyek.</string>
     <string name="developer_website">Situs web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Aplikasi saya lainnya</string>
@@ -1020,7 +1020,7 @@
     <string name="no_recently_played">Belum ada lagu yang baru diputar.</string>
     <string name="no_recommendations">Belum ada rekomendasi.</string>
     <string name="about_developer_role">Pengembang independen</string>
-    <string name="about_me_body">Saya memelihara Rymusix, pemutar musik Android yang dikembangkan dari proyek Blazify. Pengembangan dilanjutkan dengan tetap menghormati kontribusi pengembang asli dan lisensi sumber terbuka.</string>
+    <string name="about_me_body">Saya memelihara Rymusix, pemutar musik Android turunan dari proyek Blazify. Saya melanjutkan pengembangannya sambil tetap memberikan kredit kepada kontributor asli dan mempertahankan lisensi sumber terbuka.</string>
     <string name="buy_me_a_coffee">Traktir saya kopi</string>
     <string name="coffee_dialog_subtitle">Pindai kode untuk mendukung Blazify</string>
     <string name="made_with_love">Dibuat dengan ❤️ oleh riyank azis</string>
@@ -1091,7 +1091,7 @@
     <string name="blaze_greeting_default_name">Pencinta Musik</string>
     <string name="star_on_github">Beri bintang Rymusix di GitHub</string>
     <string name="star_prompt_title">Suka memakai Rymusix?</string>
-    <string name="star_prompt_body">Aplikasi ini dibuat oleh satu orang dan dibagikan gratis, tanpa iklan dan tanpa pelacakan. Bintang di GitHub adalah cara utama orang lain menemukannya.</string>
+    <string name="star_prompt_body">Rymusix dikelola secara independen dan dibagikan gratis tanpa iklan atau pelacakan. Bintang GitHub membantu lebih banyak pendengar menemukannya.</string>
     <string name="star_prompt_yes">Beri bintang</string>
     <string name="star_prompt_later">Nanti</string>
     <string name="star_prompt_never">Tidak, terima kasih</string>
@@ -1352,7 +1352,7 @@
     <string name="artist_latest_release">Rilisan terbaru</string>
     <string name="artist_you_and">Kamu dan %1$s</string>
     <string name="star_prompt_title_short">Suka Rymusix?</string>
-    <string name="star_prompt_body_short">Bintang di GitHub membantu orang lain menemukannya. Gratis, tanpa iklan.</string>
+    <string name="star_prompt_body_short">Bintang GitHub membantu lebih banyak orang menemukan Rymusix.</string>
     <string name="import_spotify_csv_tip">Untuk seluruh daftar, ekspor sebagai file CSV (Exportify melakukannya dengan login Spotify milikmu), lalu buka Setelan › Cadangkan dan pulihkan › Impor playlist CSV.</string>
     <string name="import_playlist_any">Tempel link playlist dari Spotify, Apple Music, YouTube Music, JioSaavn, Deezer, atau Gaana.</string>
     <string name="import_playlist_paste">Tempel link</string>

@@ -308,15 +308,12 @@
     <string name="all_genres">Semua genre</string>
     <string name="fewer_genres">Kurangkan genre</string>
     <string name="developer_heading">Kenali pembangun</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Bintang</string>
     <string name="update_check_idle">Ketik untuk menyemak</string>
     <string name="update_check_running">Menyemak…</string>
     <string name="update_check_latest">Anda mempunyai versi terbaharu</string>
     <string name="update_check_available">%1$s sudah keluar. Ketik untuk mendapatkannya</string>
     <string name="update_check_failed">Tidak dapat menyemak. Ketik untuk cuba lagi</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Laman web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Lagi aplikasi saya</string>
@@ -620,7 +617,7 @@
     <string name="plays">mainan</string>
     <string name="casting_to">Menghantar ke %s</string>
     <string name="progress_percent">Kemajuan %s%%</string>
-    <string name="listening_to_Rymusix">Mendengar Rymusix</string>
+    <string name="listening_to_rymusix">Mendengar Rymusix</string>
     <string name="open">Buka</string>
     <string name="failed_to_create_image">Gagal mencipta imej: %s</string>
     <string name="copied_title">Tajuk disalin</string>
@@ -894,7 +891,7 @@
     <string name="recognition_notification_processing">Mengenal pasti…</string>
     <string name="recognition_notification_no_match">Tiada padanan ditemui</string>
     <string name="recognition_notification_failed">Pengecaman gagal</string>
-    <string name="listen_on_Rymusix">Dengar di Rymusix</string>
+    <string name="listen_on_rymusix">Dengar di Rymusix</string>
     <string name="map_csv_columns">Petakan lajur CSV</string>
     <string name="first_row_is_header">Baris pertama ialah pengepala</string>
     <string name="artist_name_column">Lajur nama artis</string>
@@ -1018,7 +1015,7 @@
     <string name="like_what_i_do">Suka apa yang saya buat?</string>
     <string name="buy_mo_a_coffee">Belanja saya kopi!</string>
     <string name="community_and_info">Komuniti &amp; Maklumat</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Mahu mainkan lagu kegemaran mereka?</string>
     <string name="yeah">Ya!</string>
     <string name="stands_with_palestine">Projek ini bersama Palestin 🇵🇸</string>
@@ -1133,11 +1130,8 @@
     <string name="downloads">Muat turun</string>
     <string name="no_recently_played">Belum ada lagu yang baru dimainkan.</string>
     <string name="no_recommendations">Belum ada cadangan.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Belanja saya kopi</string>
     <string name="coffee_dialog_subtitle">Imbas kod untuk menyokong Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Percuma dan sumber terbuka di bawah GPL-3.0</string>
     <string name="arrange">Susun</string>
     <string name="created_by_you">Dicipta oleh anda</string>
@@ -1203,7 +1197,6 @@
     <string name="blaze_greeting_default_name">Peminat Muzik</string>
     <string name="star_on_github">Beri bintang kepada Rymusix di GitHub</string>
     <string name="star_prompt_title">Seronok menggunakan Rymusix?</string>
-    <string name="star_prompt_body">Ia dibuat oleh seorang sahaja dan diberikan secara percuma, tanpa iklan dan tanpa penjejakan. Bintang di GitHub ialah cara utama orang lain menemuinya.</string>
     <string name="star_prompt_yes">Beri bintang</string>
     <string name="star_prompt_later">Kemudian</string>
     <string name="star_prompt_never">Tidak, terima kasih</string>
@@ -1358,7 +1351,6 @@
     <string name="artist_latest_release">Keluaran terkini</string>
     <string name="artist_you_and">Anda dan %1$s</string>
     <string name="star_prompt_title_short">Seronok dengan Rymusix?</string>
-    <string name="star_prompt_body_short">Bintang di GitHub membantu orang lain menemuinya. Ia percuma, tanpa iklan.</string>
     <string name="star_prompt_already">Sudah diberi bintang</string>
     <string name="update_prompt_title">Rymusix %s sudah tiba</string>
     <string name="update_prompt_body">Ciri baharu dan pembetulan sudah sedia. Muzik dan pustaka anda kekal seperti sedia ada.</string>

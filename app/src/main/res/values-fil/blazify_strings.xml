@@ -305,15 +305,12 @@
     <string name="all_genres">Lahat ng genre</string>
     <string name="fewer_genres">Mas kaunting genre</string>
     <string name="developer_heading">Kilalanin ang developer</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Star</string>
     <string name="update_check_idle">I-tap para suriin</string>
     <string name="update_check_running">Sinusuri…</string>
     <string name="update_check_latest">Nasa pinakabagong bersyon ka</string>
     <string name="update_check_available">Labas na ang %1$s. I-tap para makuha</string>
     <string name="update_check_failed">Hindi masuri. I-tap para subukan ulit</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Iba pang app na gawa ko</string>
@@ -617,7 +614,7 @@
     <string name="plays">beses tinugtog</string>
     <string name="casting_to">Nagka-cast sa %s</string>
     <string name="progress_percent">Progreso %s%%</string>
-    <string name="listening_to_Rymusix">Nakikinig sa Rymusix</string>
+    <string name="listening_to_rymusix">Nakikinig sa Rymusix</string>
     <string name="open">Buksan</string>
     <string name="failed_to_create_image">Nabigong gumawa ng larawan: %s</string>
     <string name="copied_title">Nakopya ang pamagat</string>
@@ -891,7 +888,7 @@
     <string name="recognition_notification_processing">Kinikilala…</string>
     <string name="recognition_notification_no_match">Walang nahanap na tugma</string>
     <string name="recognition_notification_failed">Nabigo ang pagkilala</string>
-    <string name="listen_on_Rymusix">Makinig sa Rymusix</string>
+    <string name="listen_on_rymusix">Makinig sa Rymusix</string>
     <string name="map_csv_columns">Itugma ang mga column ng CSV</string>
     <string name="first_row_is_header">Header ang unang row</string>
     <string name="artist_name_column">Column ng pangalan ng artista</string>
@@ -1015,7 +1012,7 @@
     <string name="like_what_i_do">Gusto mo ba ang ginagawa ko?</string>
     <string name="buy_mo_a_coffee">Ilibre mo ako ng kape!</string>
     <string name="community_and_info">Komunidad at Impormasyon</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Gusto mo bang patugtugin ang paborito nilang kanta?</string>
     <string name="yeah">Oo!</string>
     <string name="stands_with_palestine">Kasama ng Palestine ang proyektong ito 🇵🇸</string>
@@ -1130,11 +1127,8 @@
     <string name="downloads">Mga Download</string>
     <string name="no_recently_played">Wala pang kamakailang pinatugtog na kanta.</string>
     <string name="no_recommendations">Wala pang rekomendasyon.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Ilibre mo ako ng kape</string>
     <string name="coffee_dialog_subtitle">I-scan ang code para suportahan ang Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Libre at open source sa ilalim ng GPL-3.0</string>
     <string name="arrange">Ayusin</string>
     <string name="created_by_you">Ginawa mo</string>
@@ -1200,7 +1194,6 @@
     <string name="blaze_greeting_default_name">Mahilig sa Musika</string>
     <string name="star_on_github">I-star ang Rymusix sa GitHub</string>
     <string name="star_prompt_title">Nagugustuhan mo ba ang Rymusix?</string>
-    <string name="star_prompt_body">Gawa ito ng iisang tao at libreng ibinibigay, walang ads at walang tracking. Ang star sa GitHub ang pangunahing paraan para matuklasan ito ng iba.</string>
     <string name="star_prompt_yes">I-star ito</string>
     <string name="star_prompt_later">Mamaya</string>
     <string name="star_prompt_never">Huwag na, salamat</string>
@@ -1355,7 +1348,6 @@
     <string name="artist_latest_release">Pinakabagong release</string>
     <string name="artist_you_and">Ikaw at si %1$s</string>
     <string name="star_prompt_title_short">Nag-e-enjoy ka ba sa Rymusix?</string>
-    <string name="star_prompt_body_short">Nakakatulong ang star sa GitHub para matuklasan ito ng iba. Libre ito, walang ads.</string>
     <string name="star_prompt_already">Na-star ko na</string>
     <string name="update_prompt_title">Narito na ang Rymusix %s</string>
     <string name="update_prompt_body">Handa na ang mga bagong feature at ayos. Mananatili ang iyong musika at aklatan gaya ng dati.</string>

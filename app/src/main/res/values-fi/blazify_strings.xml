@@ -300,15 +300,12 @@
     <string name="all_genres">Kaikki genret</string>
     <string name="fewer_genres">Vähemmän genrejä</string>
     <string name="developer_heading">Tietoa kehittäjästä</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Tähti</string>
     <string name="update_check_idle">Tarkista napauttamalla</string>
     <string name="update_check_running">Tarkistetaan…</string>
     <string name="update_check_latest">Sinulla on uusin versio</string>
     <string name="update_check_available">%1$s on julkaistu. Hae se napauttamalla</string>
     <string name="update_check_failed">Tarkistus epäonnistui. Yritä uudelleen napauttamalla</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Verkkosivusto</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Muita sovelluksiani</string>
@@ -612,7 +609,7 @@
     <string name="plays">toistoa</string>
     <string name="casting_to">Suoratoistetaan laitteeseen %s</string>
     <string name="progress_percent">Edistyminen %s %%</string>
-    <string name="listening_to_Rymusix">Kuuntelee Rymusixä</string>
+    <string name="listening_to_rymusix">Kuuntelee Rymusixä</string>
     <string name="open">Avaa</string>
     <string name="failed_to_create_image">Kuvan luominen epäonnistui: %s</string>
     <string name="copied_title">Nimi kopioitu</string>
@@ -886,7 +883,7 @@
     <string name="recognition_notification_processing">Tunnistetaan…</string>
     <string name="recognition_notification_no_match">Vastaavuutta ei löytynyt</string>
     <string name="recognition_notification_failed">Tunnistus epäonnistui</string>
-    <string name="listen_on_Rymusix">Kuuntele Rymusixssä</string>
+    <string name="listen_on_rymusix">Kuuntele Rymusixssä</string>
     <string name="map_csv_columns">Määritä CSV-sarakkeet</string>
     <string name="first_row_is_header">Ensimmäinen rivi on otsikkorivi</string>
     <string name="artist_name_column">Artistin nimen sarake</string>
@@ -1010,7 +1007,7 @@
     <string name="like_what_i_do">Pidätkö työstäni?</string>
     <string name="buy_mo_a_coffee">Tarjoa minulle kahvi!</string>
     <string name="community_and_info">Yhteisö ja tiedot</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Haluatko toistaa heidän lempikappaleensa?</string>
     <string name="yeah">Kyllä!</string>
     <string name="stands_with_palestine">Tämä projekti tukee Palestiinaa 🇵🇸</string>
@@ -1125,11 +1122,8 @@
     <string name="downloads">Lataukset</string>
     <string name="no_recently_played">Ei vielä viimeksi soitettuja kappaleita.</string>
     <string name="no_recommendations">Ei vielä suosituksia.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Tarjoa minulle kahvi</string>
     <string name="coffee_dialog_subtitle">Tue Blazifyä skannaamalla koodi</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Vapaa ja avoin lähdekoodi GPL-3.0-lisenssillä</string>
     <string name="arrange">Järjestä</string>
     <string name="created_by_you">Itse luomasi</string>
@@ -1195,7 +1189,6 @@
     <string name="blaze_greeting_default_name">Musiikin ystävä</string>
     <string name="star_on_github">Anna Rymusixlle tähti GitHubissa</string>
     <string name="star_prompt_title">Viihdytkö Rymusixn kanssa?</string>
-    <string name="star_prompt_body">Sen tekee yksi ihminen ja se on ilmainen, ilman mainoksia ja ilman seurantaa. Tähti GitHubissa on pääasiallinen tapa, jolla muut löytävät sen.</string>
     <string name="star_prompt_yes">Anna tähti</string>
     <string name="star_prompt_later">Myöhemmin</string>
     <string name="star_prompt_never">Ei kiitos</string>
@@ -1351,7 +1344,6 @@
     <string name="artist_latest_release">Uusin julkaisu</string>
     <string name="artist_you_and">Sinä ja %1$s</string>
     <string name="star_prompt_title_short">Nautitko Rymusixstä?</string>
-    <string name="star_prompt_body_short">Tähti GitHubissa auttaa muita löytämään sen. Se on ilmainen ja mainokseton.</string>
     <string name="star_prompt_already">Tähti jo annettu</string>
     <string name="update_prompt_title">Rymusix %s on täällä</string>
     <string name="update_prompt_body">Uudet ominaisuudet ja korjaukset ovat valmiina. Musiikkisi ja kirjastosi pysyvät ennallaan.</string>

@@ -263,7 +263,7 @@
     <string name="wrapped_playlist_saved">Playlist salvata</string>
     <string name="casting_to">Trasmissione a %s in corso</string>
     <string name="progress_percent">Progresso %s%%</string>
-    <string name="listening_to_Rymusix">Ascoltando Rymusix</string>
+    <string name="listening_to_rymusix">Ascoltando Rymusix</string>
     <string name="open">Apri</string>
     <string name="failed_to_create_image">Impossibile creare l\'immagine: %s</string>
     <string name="copied_title">Titolo copiato</string>
@@ -569,7 +569,7 @@
     <string name="lyrics_provider_priority_desc">Trascina per riordinare i fornitori in base alle preferenze. Una posizione più alta significa una priorità più alta</string>
     <string name="changelog">Novità</string>
     <string name="changelog_empty">Nessuna novità disponibile</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Mostra su GitHub</string>
     <string name="current_version">Versione attuale</string>
@@ -609,7 +609,7 @@
     <string name="like_what_i_do">Ti piace quello che faccio?</string>
     <string name="buy_mo_a_coffee">Offrimi un caffè!</string>
     <string name="community_and_info">Comunità e Informazioni</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vuoi riprodurre il loro brano preferito?</string>
     <string name="yeah">Sì!</string>
     <string name="stands_with_palestine">Questo progetto sostiene la Palestina 🇵🇸</string>
@@ -747,7 +747,7 @@
     <string name="copy_all_lyrics">Copia tutti i testi</string>
     <string name="change">Modifica</string>
     <string name="ai_system_prompt">Prompt di sistema</string>
-    <string name="listen_on_Rymusix">Ascolta su Rymusix</string>
+    <string name="listen_on_rymusix">Ascolta su Rymusix</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">Sezioni visibili</string>
     <string name="android_auto_youtube_playlists">Mostra le playlist suggerite da YouTube</string>
@@ -956,15 +956,12 @@
     <string name="all_genres">Tutti i generi</string>
     <string name="fewer_genres">Meno generi</string>
     <string name="developer_heading">Lo sviluppatore</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Stella</string>
     <string name="update_check_idle">Tocca per controllare</string>
     <string name="update_check_running">Controllo…</string>
     <string name="update_check_latest">Hai la versione più recente</string>
     <string name="update_check_available">%1$s è disponibile. Tocca per scaricarla</string>
     <string name="update_check_failed">Impossibile controllare. Tocca per riprovare</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Sito web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Altre mie app</string>
@@ -1134,11 +1131,8 @@
     <string name="downloads">Download</string>
     <string name="no_recently_played">Ancora nessun brano ascoltato di recente.</string>
     <string name="no_recommendations">Ancora nessun consiglio.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Offrimi un caffè</string>
     <string name="coffee_dialog_subtitle">Scansiona il codice per sostenere Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Libero e open source con licenza GPL-3.0</string>
     <string name="arrange">Disponi</string>
     <string name="created_by_you">Create da te</string>
@@ -1208,7 +1202,6 @@
     <string name="blaze_greeting_default_name">Amante della musica</string>
     <string name="star_on_github">Metti una stella a Rymusix su GitHub</string>
     <string name="star_prompt_title">Ti trovi bene con Rymusix?</string>
-    <string name="star_prompt_body">È fatto da una sola persona e regalato, senza pubblicità e senza tracciamento. Una stella su GitHub è il modo principale in cui gli altri lo trovano.</string>
     <string name="star_prompt_yes">Metti una stella</string>
     <string name="star_prompt_later">Più tardi</string>
     <string name="star_prompt_never">No, grazie</string>
@@ -1372,7 +1365,6 @@
     <string name="artist_latest_release">Ultima uscita</string>
     <string name="artist_you_and">Tu e %1$s</string>
     <string name="star_prompt_title_short">Ti piace Rymusix?</string>
-    <string name="star_prompt_body_short">Una stella su GitHub aiuta gli altri a trovarlo. È gratis e senza pubblicità.</string>
     <string name="star_prompt_already">Già fatto</string>
     <string name="update_prompt_title">È arrivato Rymusix %s</string>
     <string name="update_prompt_body">Nuove funzioni e correzioni sono pronte. La tua musica e la libreria restano come sono.</string>

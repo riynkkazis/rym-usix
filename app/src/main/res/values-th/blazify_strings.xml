@@ -309,7 +309,7 @@
     <string name="error_eq_apply_failed">ไม่สามารถใช้โปรไฟล์อีควอไลเซอร์: %1$s</string>
     <string name="casting_to">กำลังแคสต์ไปยัง %s</string>
     <string name="progress_percent">ความคืบหน้า %s%%</string>
-    <string name="listening_to_Rymusix">กำลังฟังผ่าน Rymusix</string>
+    <string name="listening_to_rymusix">กำลังฟังผ่าน Rymusix</string>
     <string name="open">เปิด</string>
     <string name="failed_to_create_image">ไม่สามารถสร้างรูปภาพ: %s</string>
     <string name="copied_title">คัดลอกชื่อเพลงแล้ว</string>
@@ -550,7 +550,7 @@
     <string name="lyrics_provider_priority_desc">ลากเพื่อจัดเรียงลำดับผู้ให้บริการตามความต้องการ ตำแหน่งที่อยู่สูงกว่าจะมีลำดับความสำคัญมากกว่า</string>
     <string name="changelog">บันทึกการเปลี่ยนแปลง</string>
     <string name="changelog_empty">ยังไม่มีบันทึกการเปลี่ยนแปลง</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">ดูบน GitHub</string>
     <string name="current_version">เวอร์ชันปัจจุบัน</string>
@@ -604,7 +604,7 @@
     <string name="like_what_i_do">ชอบผลงานของฉันไหม?</string>
     <string name="buy_mo_a_coffee">เลี้ยงกาแฟฉันสักแก้ว!</string>
     <string name="community_and_info">ชุมชนและข้อมูล</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">อยากเล่นเพลงโปรดของพวกเขาไหม?</string>
     <string name="yeah">ใช่เลย!</string>
     <string name="stands_with_palestine">โปรเจกต์นี้ขอยืนหยัดเคียงข้างปาเลสไตน์ 🇵🇸</string>
@@ -827,7 +827,7 @@
     <string name="recognition_notification_processing">กำลังระบุเพลง…</string>
     <string name="recognition_notification_no_match">ไม่พบผลลัพธ์ที่ตรงกัน</string>
     <string name="recognition_notification_failed">ระบุเพลงไม่สำเร็จ</string>
-    <string name="listen_on_Rymusix">ฟังบน Rymusix</string>
+    <string name="listen_on_rymusix">ฟังบน Rymusix</string>
     <string name="pin">ปักหมุด</string>
     <string name="unpin">เลิกปักหมุด</string>
     <string name="and">และ</string>
@@ -978,15 +978,12 @@
     <string name="all_genres">แนวเพลงทั้งหมด</string>
     <string name="fewer_genres">แสดงแนวเพลงน้อยลง</string>
     <string name="developer_heading">รู้จักผู้พัฒนา</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">ติดดาว</string>
     <string name="update_check_idle">แตะเพื่อตรวจสอบ</string>
     <string name="update_check_running">กำลังตรวจสอบ…</string>
     <string name="update_check_latest">คุณใช้เวอร์ชันล่าสุดแล้ว</string>
     <string name="update_check_available">%1$s ออกแล้ว แตะเพื่อรับ</string>
     <string name="update_check_failed">ตรวจสอบไม่ได้ แตะเพื่อลองอีกครั้ง</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">เว็บไซต์</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">แอปอื่น ๆ ของผม</string>
@@ -1116,11 +1113,8 @@
     <string name="downloads">ดาวน์โหลด</string>
     <string name="no_recently_played">ยังไม่มีเพลงที่เล่นล่าสุด</string>
     <string name="no_recommendations">ยังไม่มีเพลงแนะนำ</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">เลี้ยงกาแฟผมสักแก้ว</string>
     <string name="coffee_dialog_subtitle">สแกนโค้ดเพื่อสนับสนุน Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">ฟรีและเป็นโอเพนซอร์สภายใต้ GPL-3.0</string>
     <string name="arrange">จัดเรียง</string>
     <string name="created_by_you">สร้างโดยคุณ</string>
@@ -1189,7 +1183,6 @@
     <string name="blaze_greeting_default_name">คนรักเสียงเพลง</string>
     <string name="star_on_github">ติดดาว Rymusix บน GitHub</string>
     <string name="star_prompt_title">ใช้ Rymusix เป็นอย่างไรบ้าง?</string>
-    <string name="star_prompt_body">แอปนี้สร้างโดยคนคนเดียวและแจกให้ใช้ฟรี ไม่มีโฆษณาและไม่มีการติดตามใด ๆ ดาวบน GitHub คือช่องทางหลักที่ทำให้คนอื่นค้นพบแอปนี้</string>
     <string name="star_prompt_yes">ติดดาวเลย</string>
     <string name="star_prompt_later">ภายหลัง</string>
     <string name="star_prompt_never">ไม่เป็นไร ขอบคุณ</string>
@@ -1353,7 +1346,6 @@
     <string name="artist_latest_release">ผลงานล่าสุด</string>
     <string name="artist_you_and">คุณและ %1$s</string>
     <string name="star_prompt_title_short">ชอบ Rymusix ไหม?</string>
-    <string name="star_prompt_body_short">ดาวบน GitHub ช่วยให้คนอื่นค้นพบแอปนี้ แอปนี้ใช้ฟรีและไม่มีโฆษณา</string>
     <string name="star_prompt_already">ติดดาวแล้ว</string>
     <string name="update_prompt_title">Rymusix %s มาแล้ว</string>
     <string name="update_prompt_body">ฟีเจอร์ใหม่และการแก้ไขพร้อมแล้ว เพลงและคลังเพลงของคุณจะยังอยู่เหมือนเดิม</string>

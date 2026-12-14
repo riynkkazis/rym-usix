@@ -265,7 +265,7 @@
     <string name="wrapped_playlist_saved">Playlist salvat</string>
     <string name="casting_to">Se difuzează către %s</string>
     <string name="progress_percent">Progres: %s%%</string>
-    <string name="listening_to_Rymusix">Ascultă pe Rymusix</string>
+    <string name="listening_to_rymusix">Ascultă pe Rymusix</string>
     <string name="open">Deschide</string>
     <string name="failed_to_create_image">Nu s-a putut crea imaginea: %s</string>
     <string name="copied_title">Titlul a fost copiat</string>
@@ -558,7 +558,7 @@
     <string name="lyrics_provider_priority_desc">Trage pentru a reordona furnizorii după preferințe. O poziție mai înaltă înseamnă prioritate mai mare</string>
     <string name="changelog">Jurnal de modificări</string>
     <string name="changelog_empty">Niciun jurnal de modificări disponibil</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Vezi pe GitHub</string>
     <string name="current_version">Versiunea curentă</string>
@@ -621,7 +621,7 @@
     <string name="like_what_i_do">Îți place ceea ce fac?</string>
     <string name="buy_mo_a_coffee">Cumpără-mi o cafea!</string>
     <string name="community_and_info">Comunitate și informații</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vrei să redai melodia lui/ei preferată?</string>
     <string name="yeah">Da!</string>
     <string name="stands_with_palestine">Acest proiect ține cu Palestina 🇵🇸</string>
@@ -769,7 +769,7 @@
     <string name="recognition_notification_processing">Se identifică…</string>
     <string name="recognition_notification_no_match">Nicio potrivire găsită</string>
     <string name="recognition_notification_failed">Recunoaștere eșuată</string>
-    <string name="listen_on_Rymusix">Ascultă pe Rymusix</string>
+    <string name="listen_on_rymusix">Ascultă pe Rymusix</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">Secțiuni vizibile</string>
     <string name="android_auto_reorder_hint">Atinge o secțiune pentru a o activa sau dezactiva.\nȚine apăsat glisorul pentru a reordona. Prima secțiune va fi afișată în mod prestabilit</string>
@@ -994,15 +994,12 @@
     <string name="all_genres">Toate genurile</string>
     <string name="fewer_genres">Mai puține genuri</string>
     <string name="developer_heading">Despre dezvoltator</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Stea</string>
     <string name="update_check_idle">Atinge pentru a verifica</string>
     <string name="update_check_running">Se verifică…</string>
     <string name="update_check_latest">Ai cea mai nouă versiune</string>
     <string name="update_check_available">A apărut %1$s. Atinge pentru a o obține</string>
     <string name="update_check_failed">Nu s-a putut verifica. Atinge pentru a reîncerca</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Site web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Alte aplicații de-ale mele</string>
@@ -1132,11 +1129,8 @@
     <string name="downloads">Descărcări</string>
     <string name="no_recently_played">Încă nu există melodii redate recent.</string>
     <string name="no_recommendations">Încă nu există recomandări.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Cumpără-mi o cafea</string>
     <string name="coffee_dialog_subtitle">Scanează codul pentru a susține Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Gratuit și open source sub licența GPL-3.0</string>
     <string name="arrange">Aranjează</string>
     <string name="created_by_you">Create de tine</string>
@@ -1207,7 +1201,6 @@
     <string name="blaze_greeting_default_name">Iubitor de muzică</string>
     <string name="star_on_github">Dă o stea pentru Rymusix pe GitHub</string>
     <string name="star_prompt_title">Îți place Rymusix?</string>
-    <string name="star_prompt_body">Este făcut de o singură persoană și oferit gratuit, fără reclame și fără urmărire. O stea pe GitHub este principalul mod prin care alții îl descoperă.</string>
     <string name="star_prompt_yes">Dă o stea</string>
     <string name="star_prompt_later">Mai târziu</string>
     <string name="star_prompt_never">Nu, mulțumesc</string>
@@ -1377,7 +1370,6 @@
     <string name="artist_latest_release">Cea mai recentă lansare</string>
     <string name="artist_you_and">Tu și %1$s</string>
     <string name="star_prompt_title_short">Îți place Rymusix?</string>
-    <string name="star_prompt_body_short">O stea pe GitHub îi ajută pe alții să-l găsească. Este gratuit, fără reclame.</string>
     <string name="star_prompt_already">Am dat deja o stea</string>
     <string name="update_prompt_title">A sosit Rymusix %s</string>
     <string name="update_prompt_body">Funcții noi și remedieri sunt gata. Muzica și biblioteca ta rămân exact cum sunt.</string>

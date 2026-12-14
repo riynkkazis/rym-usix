@@ -275,7 +275,7 @@
     <string name="import_error_title">Erro de importação</string>
     <string name="casting_to">Transmitir para %s</string>
     <string name="progress_percent">Progresso %s%%</string>
-    <string name="listening_to_Rymusix">Ouvir no Rymusix</string>
+    <string name="listening_to_rymusix">Ouvir no Rymusix</string>
     <string name="open">Aberto</string>
     <string name="failed_to_create_image">Falha ao criar imagem: %s</string>
     <string name="copied_title">Título copiado</string>
@@ -444,7 +444,7 @@
     <string name="enable_paxsenix">Abilitar o serviço Paxsenix</string>
     <string name="enable_paxsenix_desc">Letras síncronas de alta qualidade fornecidas pela API da Paxsenix</string>
     <string name="lyrics_provider_priority_desc">Arraste para re-ordenar os provedores por preferência. Quanto maior for a posição, maior será a prioridade.</string>
-    <string name="github_releases_url">(Note for the development team: Creation of a Portuguese subrepository for releases may be nessasary. FOR NOW we will be using the official pages)\n(Para quem é português e não consegue fazer a tradução pedimos imensa desculpa, mas o problema irá ser resolvido, e estaremos com uma solução o mais rápido possível!)\nhttps://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="alarm_battery_optimization_desc">Desabilite optimizações de bateria para um melhor comportamento do alarme em segundo plano</string>
     <string name="resume_on_bluetooth_connect">Resumir musica quando um dispositivo bluetooth for conectado.</string>
     <string name="crossfade_gapless">Desabilitar para álbuns sem espaço de intervalo entre musicas</string>
@@ -557,15 +557,12 @@
     <string name="all_genres">Todos os géneros</string>
     <string name="fewer_genres">Menos géneros</string>
     <string name="developer_heading">Conheça o programador</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Estrela</string>
     <string name="update_check_idle">Toque para verificar</string>
     <string name="update_check_running">A verificar…</string>
     <string name="update_check_latest">Tem a versão mais recente</string>
     <string name="update_check_available">Já saiu a %1$s. Toque para obter</string>
     <string name="update_check_failed">Não foi possível verificar. Toque para tentar de novo</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Site</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Mais apps minhas</string>
@@ -883,7 +880,7 @@
     <string name="recognition_notification_processing">A identificar…</string>
     <string name="recognition_notification_no_match">Nenhuma correspondência</string>
     <string name="recognition_notification_failed">O reconhecimento falhou</string>
-    <string name="listen_on_Rymusix">Ouvir no Rymusix</string>
+    <string name="listen_on_rymusix">Ouvir no Rymusix</string>
     <string name="map_csv_columns">Mapear colunas do CSV</string>
     <string name="first_row_is_header">A primeira linha é o cabeçalho</string>
     <string name="artist_name_column">Coluna do nome do artista</string>
@@ -1007,7 +1004,7 @@
     <string name="like_what_i_do">Gosta do que faço?</string>
     <string name="buy_mo_a_coffee">Pague-me um café!</string>
     <string name="community_and_info">Comunidade e informações</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Quer ouvir a música favorita dele?</string>
     <string name="yeah">Sim!</string>
     <string name="stands_with_palestine">Este projeto está com a Palestina 🇵🇸</string>
@@ -1129,11 +1126,8 @@
     <string name="downloads">Transferências</string>
     <string name="no_recently_played">Ainda não há músicas reproduzidas recentemente.</string>
     <string name="no_recommendations">Ainda não há recomendações.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Pague-me um café</string>
     <string name="coffee_dialog_subtitle">Leia o código para apoiar o Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Livre e de código aberto sob a GPL-3.0</string>
     <string name="arrange">Organizar</string>
     <string name="created_by_you">Criadas por si</string>
@@ -1203,7 +1197,6 @@
     <string name="blaze_greeting_default_name">Amante de música</string>
     <string name="star_on_github">Dar uma estrela ao Rymusix no GitHub</string>
     <string name="star_prompt_title">Está a gostar do Rymusix?</string>
-    <string name="star_prompt_body">É feito por uma só pessoa e oferecido, sem anúncios e sem rastreio. Uma estrela no GitHub é a principal forma de outras pessoas o encontrarem.</string>
     <string name="star_prompt_yes">Dar uma estrela</string>
     <string name="star_prompt_later">Mais tarde</string>
     <string name="star_prompt_never">Não, obrigado</string>
@@ -1370,7 +1363,6 @@
     <string name="artist_latest_release">Lançamento mais recente</string>
     <string name="artist_you_and">Você e %1$s</string>
     <string name="star_prompt_title_short">Está a gostar do Rymusix?</string>
-    <string name="star_prompt_body_short">Uma estrela no GitHub ajuda outros a encontrá-lo. É grátis e sem anúncios.</string>
     <string name="star_prompt_already">Já dei uma estrela</string>
     <string name="update_prompt_title">Chegou o Rymusix %s</string>
     <string name="update_prompt_body">Há novas funcionalidades e correções prontas. A sua música e biblioteca ficam tal como estão.</string>

@@ -252,7 +252,7 @@
     <string name="export_option_save">Запазване в «Документи»</string>
     <string name="changelog">Списък с промените</string>
     <string name="changelog_empty">Списъкът с промените е недостъпен</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Покажи на GitHub</string>
     <string name="current_version">Текуща версия</string>
@@ -403,7 +403,7 @@
     <string name="plays">слушания</string>
     <string name="casting_to">Предаване към %s</string>
     <string name="progress_percent">Прогрес %s%%</string>
-    <string name="listening_to_Rymusix">Слушане на Rymusix</string>
+    <string name="listening_to_rymusix">Слушане на Rymusix</string>
     <string name="open">Отвори</string>
     <string name="failed_to_create_image">Неуспешно създаване на снимка: %s</string>
     <string name="copied_title">Заглавието е копирано</string>
@@ -598,15 +598,12 @@
     <string name="all_genres">Всички жанрове</string>
     <string name="fewer_genres">По-малко жанрове</string>
     <string name="developer_heading">За разработчика</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Звезда</string>
     <string name="update_check_idle">Докоснете за проверка</string>
     <string name="update_check_running">Проверка…</string>
     <string name="update_check_latest">Имате най-новата версия</string>
     <string name="update_check_available">Излезе %1$s. Докоснете, за да я изтеглите</string>
     <string name="update_check_failed">Проверката не успя. Докоснете, за да опитате отново</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Уебсайт</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Още мои приложения</string>
@@ -908,7 +905,7 @@
     <string name="recognition_notification_processing">Разпознаване…</string>
     <string name="recognition_notification_no_match">Няма съвпадение</string>
     <string name="recognition_notification_failed">Разпознаването не успя</string>
-    <string name="listen_on_Rymusix">Слушай в Rymusix</string>
+    <string name="listen_on_rymusix">Слушай в Rymusix</string>
     <string name="map_csv_columns">Съпоставяне на CSV колоните</string>
     <string name="first_row_is_header">Първият ред е заглавен</string>
     <string name="artist_name_column">Колона с името на изпълнителя</string>
@@ -1032,7 +1029,7 @@
     <string name="like_what_i_do">Харесва ли ви това, което правя?</string>
     <string name="buy_mo_a_coffee">Почерпете ме с кафе!</string>
     <string name="community_and_info">Общност и информация</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Да пуснем ли любимата му песен?</string>
     <string name="yeah">Да!</string>
     <string name="stands_with_palestine">Този проект подкрепя Палестина 🇵🇸</string>
@@ -1146,11 +1143,8 @@
     <string name="downloads">Изтегляния</string>
     <string name="no_recently_played">Все още няма наскоро слушани песни.</string>
     <string name="no_recommendations">Все още няма препоръки.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Почерпете ме с кафе</string>
     <string name="coffee_dialog_subtitle">Сканирайте кода, за да подкрепите Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Свободен софтуер с отворен код под GPL-3.0</string>
     <string name="arrange">Подреди</string>
     <string name="created_by_you">Създадени от вас</string>
@@ -1216,7 +1210,6 @@
     <string name="blaze_greeting_default_name">Меломан</string>
     <string name="star_on_github">Дайте звезда на Rymusix в GitHub</string>
     <string name="star_prompt_title">Харесвате ли Rymusix?</string>
-    <string name="star_prompt_body">Създава се от един човек и се предлага безплатно, без реклами и без проследяване. Звездата в GitHub е основният начин другите да го открият.</string>
     <string name="star_prompt_yes">Дай звезда</string>
     <string name="star_prompt_later">По-късно</string>
     <string name="star_prompt_never">Не, благодаря</string>
@@ -1371,7 +1364,6 @@
     <string name="artist_latest_release">Последно издание</string>
     <string name="artist_you_and">Вие и %1$s</string>
     <string name="star_prompt_title_short">Харесвате ли Rymusix?</string>
-    <string name="star_prompt_body_short">Звезда в GitHub помага на другите да го открият. Безплатно е и без реклами.</string>
     <string name="star_prompt_already">Вече дадох звезда</string>
     <string name="update_prompt_title">Rymusix %s е тук</string>
     <string name="update_prompt_body">Новите функции и поправки са готови. Музиката и библиотеката ви остават точно каквито са.</string>

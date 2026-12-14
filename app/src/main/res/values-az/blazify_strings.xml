@@ -309,15 +309,12 @@
     <string name="all_genres">Bütün janrlar</string>
     <string name="fewer_genres">Daha az janr</string>
     <string name="developer_heading">Tərtibatçı ilə tanış olun</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Ulduz ver</string>
     <string name="update_check_idle">Yoxlamaq üçün toxunun</string>
     <string name="update_check_running">Yoxlanılır…</string>
     <string name="update_check_latest">Ən yeni versiya sizdədir</string>
     <string name="update_check_available">%1$s çıxıb. Almaq üçün toxunun</string>
     <string name="update_check_failed">Yoxlamaq alınmadı. Yenidən cəhd üçün toxunun</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Veb sayt</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Mənim digər tətbiqlərim</string>
@@ -621,7 +618,7 @@
     <string name="plays">dinlənmə</string>
     <string name="casting_to">%s cihazına ötürülür</string>
     <string name="progress_percent">İrəliləmə %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix-da dinləyir</string>
+    <string name="listening_to_rymusix">Rymusix-da dinləyir</string>
     <string name="open">Aç</string>
     <string name="failed_to_create_image">Şəkil yaratmaq alınmadı: %s</string>
     <string name="copied_title">Ad kopyalandı</string>
@@ -895,7 +892,7 @@
     <string name="recognition_notification_processing">Tanınır…</string>
     <string name="recognition_notification_no_match">Uyğunluq tapılmadı</string>
     <string name="recognition_notification_failed">Tanıma alınmadı</string>
-    <string name="listen_on_Rymusix">Rymusix-da dinlə</string>
+    <string name="listen_on_rymusix">Rymusix-da dinlə</string>
     <string name="map_csv_columns">CSV sütunlarını uyğunlaşdır</string>
     <string name="first_row_is_header">Birinci sətir başlıqdır</string>
     <string name="artist_name_column">Sənətçi adı sütunu</string>
@@ -1019,7 +1016,7 @@
     <string name="like_what_i_do">Gördüyüm işi bəyənirsiniz?</string>
     <string name="buy_mo_a_coffee">Mənə bir qəhvə alın!</string>
     <string name="community_and_info">İcma və məlumat</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Onların sevimli mahnısını oxutmaq istəyirsiniz?</string>
     <string name="yeah">Bəli!</string>
     <string name="stands_with_palestine">Bu layihə Fələstinin yanındadır 🇵🇸</string>
@@ -1134,11 +1131,8 @@
     <string name="downloads">Yükləmələr</string>
     <string name="no_recently_played">Hələ son dinlənilən mahnı yoxdur.</string>
     <string name="no_recommendations">Hələ tövsiyə yoxdur.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Mənə bir qəhvə alın</string>
     <string name="coffee_dialog_subtitle">Blazify-ı dəstəkləmək üçün kodu skan edin</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">GPL-3.0 lisenziyası ilə pulsuz və açıq mənbəli</string>
     <string name="arrange">Sırala</string>
     <string name="created_by_you">Sizin yaratdıqlarınız</string>
@@ -1204,7 +1198,6 @@
     <string name="blaze_greeting_default_name">Musiqisevər</string>
     <string name="star_on_github">GitHub-da Rymusix-a ulduz verin</string>
     <string name="star_prompt_title">Rymusix-ı bəyənirsiniz?</string>
-    <string name="star_prompt_body">Onu bir nəfər hazırlayır və pulsuz paylayır, reklamsız və heç nə izlənmədən. GitHub-dakı ulduz başqalarının onu tapmasının əsas yoludur.</string>
     <string name="star_prompt_yes">Ulduz ver</string>
     <string name="star_prompt_later">Sonra</string>
     <string name="star_prompt_never">Xeyr, sağ olun</string>
@@ -1359,7 +1352,6 @@
     <string name="artist_latest_release">Son buraxılış</string>
     <string name="artist_you_and">Siz və %1$s</string>
     <string name="star_prompt_title_short">Rymusix xoşunuza gəlir?</string>
-    <string name="star_prompt_body_short">GitHub-dakı ulduz başqalarının onu tapmasına kömək edir. Pulsuzdur və reklamsızdır.</string>
     <string name="star_prompt_already">Artıq ulduz verilib</string>
     <string name="update_prompt_title">Rymusix %s gəldi</string>
     <string name="update_prompt_body">Yeni funksiyalar və düzəlişlər hazırdır. Musiqiniz və kitabxananız olduğu kimi qalır.</string>

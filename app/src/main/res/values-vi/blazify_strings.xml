@@ -354,7 +354,7 @@
     <string name="enable">Cho phép</string>
     <string name="credits_instagram">Instagram</string>
     <string name="save_episode_for_later">Lưu để nghe sau</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="credits_license_name">Giấy phép Công cộng GNU phiên bản 3.0 (GPLv3)</string>
     <string name="daily_discover_based_on">Dựa trên %1$s</string>
     <string name="logout_keep">Giữ lại</string>
@@ -388,7 +388,7 @@
     <string name="lyrics_provider_priority_desc">Kéo để xắp xếp lại nhà cung cấp theo ý muốn. Vị trí càng cao -&gt; Ưu tiên càng cao</string>
     <string name="changelog">Lịch sử cập nhật</string>
     <string name="changelog_empty">Không có lịch sử cập nhật có sẵn</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Xem trong GitHub</string>
     <string name="current_version">Phiên bản hiện tại</string>
@@ -582,7 +582,7 @@
     <string name="found_in_settings_content">Tìm ở Cài đặt &gt; Nội dung</string>
     <string name="your_daily_discover">Hôm nay nghe gì</string>
     <string name="casting_to">Đang phát tới %s</string>
-    <string name="listening_to_Rymusix">Đang nghe Rymusix</string>
+    <string name="listening_to_rymusix">Đang nghe Rymusix</string>
     <string name="open">Mở</string>
     <string name="failed_to_create_image">Không thể tạo ảnh: %s</string>
     <string name="copied_title">Đã sao chép tiêu đề</string>
@@ -715,7 +715,7 @@
     <string name="recognition_notification_processing">Đang xác định…</string>
     <string name="recognition_notification_no_match">Không tìm thấy kết quả phù hợp</string>
     <string name="recognition_notification_failed">Không nhận dạng được</string>
-    <string name="listen_on_Rymusix">Nghe trên Rymusix</string>
+    <string name="listen_on_rymusix">Nghe trên Rymusix</string>
     <string name="map_csv_columns">Ánh xạ các cột CSV</string>
     <string name="first_row_is_header">Dòng đầu tiên là tiêu đề</string>
     <string name="artist_name_column">Cột Tên nghệ sĩ</string>
@@ -934,15 +934,15 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">Tìm hiểu về nhà phát triển</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
+    <string name="developer_role">Phát triển và duy trì Rymusix</string>
+    <string name="developer_role_short">Nhà phát triển độc lập</string>
     <string name="developer_star">Gắn sao</string>
     <string name="update_check_idle">Chạm để kiểm tra</string>
     <string name="update_check_running">Đang kiểm tra…</string>
     <string name="update_check_latest">Bạn đang dùng phiên bản mới nhất</string>
     <string name="update_check_available">Đã có %1$s. Chạm để tải về</string>
     <string name="update_check_failed">Không kiểm tra được. Chạm để thử lại</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
+    <string name="developer_bio">Nhà phát triển độc lập duy trì Rymusix, trình phát nhạc Android có nguồn gốc từ cộng đồng. Những người đóng góp cho dự án gốc được ghi nhận trong thông báo của dự án.</string>
     <string name="developer_website">Trang web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Ứng dụng khác của tôi</string>
@@ -1019,11 +1019,11 @@
     <string name="downloads">Tải xuống</string>
     <string name="no_recently_played">Chưa có bài hát nào phát gần đây.</string>
     <string name="no_recommendations">Chưa có đề xuất nào.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
+    <string name="about_developer_role">Nhà phát triển độc lập</string>
+    <string name="about_me_body">Tôi duy trì Rymusix, trình phát nhạc Android được phát triển từ dự án Blazify. Tôi tiếp tục phát triển ứng dụng đồng thời giữ nguyên ghi nhận dành cho những người đóng góp ban đầu và giấy phép nguồn mở.</string>
     <string name="buy_me_a_coffee">Mời tôi một ly cà phê</string>
     <string name="coffee_dialog_subtitle">Quét mã để ủng hộ Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
+    <string name="made_with_love">Được làm bằng ❤️ bởi riyank azis</string>
     <string name="arrange">Sắp xếp</string>
     <string name="created_by_you">Do bạn tạo</string>
     <string name="artists_you_liked">Nghệ sĩ bạn thích</string>
@@ -1091,7 +1091,7 @@
     <string name="blaze_greeting_default_name">Người yêu nhạc</string>
     <string name="star_on_github">Gắn sao cho Rymusix trên GitHub</string>
     <string name="star_prompt_title">Bạn dùng Rymusix thấy ổn chứ?</string>
-    <string name="star_prompt_body">Ứng dụng do một người làm và phát hành miễn phí, không quảng cáo và không theo dõi gì cả. Một ngôi sao trên GitHub là cách chính để người khác tìm thấy nó.</string>
+    <string name="star_prompt_body">Rymusix được duy trì độc lập và cung cấp miễn phí, không quảng cáo hoặc theo dõi. Một lượt gắn sao trên GitHub giúp nhiều người biết đến ứng dụng hơn.</string>
     <string name="star_prompt_yes">Gắn sao</string>
     <string name="star_prompt_later">Để sau</string>
     <string name="star_prompt_never">Không, cảm ơn</string>
@@ -1352,7 +1352,7 @@
     <string name="artist_latest_release">Phát hành mới nhất</string>
     <string name="artist_you_and">Bạn và %1$s</string>
     <string name="star_prompt_title_short">Bạn thích Rymusix chứ?</string>
-    <string name="star_prompt_body_short">Một ngôi sao trên GitHub giúp người khác tìm thấy nó. Miễn phí, không quảng cáo.</string>
+    <string name="star_prompt_body_short">Một lượt gắn sao trên GitHub giúp nhiều người khám phá Rymusix.</string>
     <string name="import_spotify_csv_tip">Để có cả danh sách, hãy xuất nó thành tệp CSV (Exportify làm việc này bằng đăng nhập Spotify của bạn), rồi dùng Cài đặt › Sao lưu và khôi phục › Nhập danh sách phát CSV.</string>
     <string name="import_playlist_any">Dán liên kết danh sách phát từ Spotify, Apple Music, YouTube Music, JioSaavn, Deezer hoặc Gaana.</string>
     <string name="import_playlist_paste">Dán liên kết</string>

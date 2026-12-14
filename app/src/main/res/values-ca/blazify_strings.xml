@@ -260,7 +260,7 @@
     <string name="wrapped_playlist_saved">Llista de reproducció desada</string>
     <string name="casting_to">Transmetent a %s</string>
     <string name="progress_percent">Progrés %s%%</string>
-    <string name="listening_to_Rymusix">Escoltant Rymusix</string>
+    <string name="listening_to_rymusix">Escoltant Rymusix</string>
     <string name="open">Obrir</string>
     <string name="failed_to_create_image">No s\'ha pogut generar la imatge: %s</string>
     <string name="copied_title">Títol copiat</string>
@@ -571,7 +571,7 @@
     <string name="lyrics_provider_priority_desc">Arrastra per ordenar els proveïdors per preferència. Posició elevada -&gt; proritat elevada.</string>
     <string name="changelog">Registre de canvis</string>
     <string name="changelog_empty">Registre de canvis no disponible</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Mostra a GitHub</string>
     <string name="current_version">Versió actual</string>
@@ -645,7 +645,7 @@
     <string name="like_what_i_do">T\'agrada el que faig?</string>
     <string name="buy_mo_a_coffee">Compra\'m un cafè</string>
     <string name="community_and_info">Comunitat &amp; informació</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Vols escoltar la teua cançó preferida?</string>
     <string name="yeah">Sí</string>
     <string name="stands_with_palestine">Aquest projecte dona suport a Palestina 🇵🇸</string>
@@ -834,15 +834,12 @@
     <string name="all_genres">Tots els gèneres</string>
     <string name="fewer_genres">Menys gèneres</string>
     <string name="developer_heading">Coneix el desenvolupador</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Estrella</string>
     <string name="update_check_idle">Toca per comprovar</string>
     <string name="update_check_running">S\'està comprovant…</string>
     <string name="update_check_latest">Tens la versió més recent</string>
     <string name="update_check_available">Ja ha sortit la %1$s. Toca per obtenir-la</string>
     <string name="update_check_failed">No s\'ha pogut comprovar. Toca per tornar-ho a provar</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Lloc web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Més aplicacions meves</string>
@@ -1024,7 +1021,7 @@
     <string name="recognition_notification_processing">S\'està identificant…</string>
     <string name="recognition_notification_no_match">No s\'ha trobat cap coincidència</string>
     <string name="recognition_notification_failed">El reconeixement ha fallat</string>
-    <string name="listen_on_Rymusix">Escolta a Rymusix</string>
+    <string name="listen_on_rymusix">Escolta a Rymusix</string>
     <string name="discord_status_connecting">S\'està connectant a Discord…</string>
     <string name="discord_status_reconnecting">S\'està tornant a connectar a Discord…</string>
     <string name="discord_status_connected">Connectat</string>
@@ -1160,11 +1157,8 @@
     <string name="downloads">Baixades</string>
     <string name="no_recently_played">Encara no has escoltat cap cançó recentment.</string>
     <string name="no_recommendations">Encara no hi ha recomanacions.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Convida\'m a un cafè</string>
     <string name="coffee_dialog_subtitle">Escaneja el codi per donar suport a Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">Lliure i de codi obert sota GPL-3.0</string>
     <string name="arrange">Ordena</string>
     <string name="created_by_you">Creades per tu</string>
@@ -1230,7 +1224,6 @@
     <string name="blaze_greeting_default_name">Melòman</string>
     <string name="star_on_github">Posa una estrella a Rymusix a GitHub</string>
     <string name="star_prompt_title">T\'agrada Rymusix?</string>
-    <string name="star_prompt_body">El fa una sola persona i és gratuït, sense anuncis ni seguiment. Una estrella a GitHub és la principal manera com altres persones el troben.</string>
     <string name="star_prompt_yes">Posa-hi una estrella</string>
     <string name="star_prompt_later">Més tard</string>
     <string name="star_prompt_never">No, gràcies</string>
@@ -1385,7 +1378,6 @@
     <string name="artist_latest_release">Darrer llançament</string>
     <string name="artist_you_and">Tu i %1$s</string>
     <string name="star_prompt_title_short">T\'agrada Rymusix?</string>
-    <string name="star_prompt_body_short">Una estrella a GitHub ajuda altres persones a trobar-lo. És gratuït i sense anuncis.</string>
     <string name="star_prompt_already">Ja hi he posat una estrella</string>
     <string name="update_prompt_title">Ja és aquí Rymusix %s</string>
     <string name="update_prompt_body">Hi ha noves funcions i correccions a punt. La teva música i la col·lecció es queden tal com estan.</string>

@@ -269,7 +269,7 @@
     <string name="wrapped_playlist_saved">تم حفظ قائمة التشغيل</string>
     <string name="casting_to">التحويل إلى %s</string>
     <string name="progress_percent">التقدم %s%%</string>
-    <string name="listening_to_Rymusix">الاستماع إلى Rymusix</string>
+    <string name="listening_to_rymusix">الاستماع إلى Rymusix</string>
     <string name="open">فتح</string>
     <string name="failed_to_create_image">فشل إنشاء الصورة: %s</string>
     <string name="failed_to_parse_proxy">فشل تحليل عنوان URL للوكيل.</string>
@@ -583,7 +583,7 @@
     <string name="lyrics_provider_priority_desc">اسحب لإعادة ترتيب المزودين حسب التفضيل. الموضع الأعلى يعني أولوية أعلى.</string>
     <string name="changelog">سجل التغييرات</string>
     <string name="changelog_empty">لا توجد سجلات تغييرات متاحة</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">‌•</string>
     <string name="view_on_github">عرض على GitHub</string>
     <string name="current_version">الإصدار الحالي</string>
@@ -624,7 +624,7 @@
     <string name="like_what_i_do">هل يعجبك ما أفعله؟</string>
     <string name="buy_mo_a_coffee">اشترِ لي قهوة</string>
     <string name="community_and_info">المجتمع والمعلومات</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">هل تريد تشغيل أغنيتهم المفضلة؟</string>
     <string name="yeah">نعم</string>
     <string name="stands_with_palestine">هذا المشروع يقف مع فلسطين 🇵🇸</string>
@@ -848,15 +848,12 @@
     <string name="custom_color_hex">سداسي عشري</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">تعرّف على المطوّر</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">نجمة</string>
     <string name="update_check_idle">انقر للتحقق</string>
     <string name="update_check_running">جارٍ التحقق…</string>
     <string name="update_check_latest">لديك أحدث إصدار</string>
     <string name="update_check_available">صدر %1$s. انقر للحصول عليه</string>
     <string name="update_check_failed">تعذّر التحقق. انقر لإعادة المحاولة</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">الموقع الإلكتروني</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">تطبيقات أخرى من صنعي</string>
@@ -933,7 +930,7 @@
     <string name="recognition_notification_processing">جارٍ التعرّف…</string>
     <string name="recognition_notification_no_match">لم يُعثر على تطابق</string>
     <string name="recognition_notification_failed">فشل التعرّف</string>
-    <string name="listen_on_Rymusix">استمع على Rymusix</string>
+    <string name="listen_on_rymusix">استمع على Rymusix</string>
     <string name="discord_status_connecting">جارٍ الاتصال بـ Discord…</string>
     <string name="discord_status_reconnecting">جارٍ إعادة الاتصال بـ Discord…</string>
     <string name="discord_status_connected">متصل</string>
@@ -1052,11 +1049,8 @@
     <string name="downloads">التنزيلات</string>
     <string name="no_recently_played">لا توجد أغانٍ شُغّلت مؤخرًا بعد.</string>
     <string name="no_recommendations">لا توجد توصيات بعد.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">اشترِ لي قهوة</string>
     <string name="coffee_dialog_subtitle">امسح الرمز لدعم Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="arrange">ترتيب</string>
     <string name="created_by_you">من إنشائك</string>
     <string name="artists_you_liked">فنانون أعجبوك</string>
@@ -1129,7 +1123,6 @@
     <string name="blaze_greeting_default_name">محب الموسيقى</string>
     <string name="star_on_github">امنح Rymusix نجمة على GitHub</string>
     <string name="star_prompt_title">هل أعجبك Rymusix؟</string>
-    <string name="star_prompt_body">يصنعه شخص واحد ويقدّمه مجانًا، بلا إعلانات وبلا تتبّع. النجمة على GitHub هي الطريقة الأساسية التي يجده بها الآخرون.</string>
     <string name="star_prompt_yes">منح نجمة</string>
     <string name="star_prompt_later">لاحقًا</string>
     <string name="star_prompt_never">لا، شكرًا</string>
@@ -1410,7 +1403,6 @@
     <string name="artist_latest_release">أحدث إصدار</string>
     <string name="artist_you_and">أنت و%1$s</string>
     <string name="star_prompt_title_short">هل يعجبك Rymusix؟</string>
-    <string name="star_prompt_body_short">نجمة على GitHub تساعد الآخرين في العثور عليه. مجاني وبلا إعلانات.</string>
     <string name="import_spotify_csv_tip">للحصول على القائمة كاملة، صدّرها كملف CSV (يقوم Exportify بذلك عبر تسجيل دخولك إلى Spotify)، ثم استخدم الإعدادات › النسخ الاحتياطي والاستعادة › استيراد قائمة CSV.</string>
     <string name="import_playlist_any">الصق رابط قائمة تشغيل من Spotify أو Apple Music أو YouTube Music أو JioSaavn أو Deezer أو Gaana.</string>
     <string name="import_playlist_paste">الصق الرابط</string>

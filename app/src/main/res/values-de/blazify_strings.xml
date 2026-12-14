@@ -259,7 +259,7 @@
     <string name="wrapped_playlist_saved">Playlist gespeichert</string>
     <string name="casting_to">Übertragung auf %s</string>
     <string name="progress_percent">Fortschritt %s%%</string>
-    <string name="listening_to_Rymusix">Rymusix hören</string>
+    <string name="listening_to_rymusix">Rymusix hören</string>
     <string name="open">Öffnen</string>
     <string name="failed_to_create_image">Bild konnte nicht erstellt werden: %s</string>
     <string name="copied_title">Titel kopiert</string>
@@ -560,7 +560,7 @@
     <string name="lyrics_provider_priority_desc">Ziehen, um die Anbieter neu anzuordnen. Höhere Position bedeutet höhere Priorität</string>
     <string name="changelog">Änderungsprotokoll</string>
     <string name="changelog_empty">Kein Änderungsprotokoll verfügbar</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Auf GitHub anzeigen</string>
     <string name="current_version">Version in Nutzung</string>
@@ -614,7 +614,7 @@
     <string name="app_version_info">%1$s • %2$s</string>
     <string name="like_what_i_do">Gefällt dir meine Arbeit?</string>
     <string name="community_and_info">Community &amp; Info</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">Möchten Sie ihr Lieblingslied spielen?</string>
     <string name="yeah">Ja!</string>
     <string name="stands_with_palestine">Dieses Projekt steht hinter Palästina 🇵🇸</string>
@@ -759,7 +759,7 @@
     <string name="recognition_notification_processing">Identifizierung…</string>
     <string name="recognition_notification_no_match">Keine Ergbnisse gefunden</string>
     <string name="recognition_notification_failed">Erkennung fehlgeschlagen</string>
-    <string name="listen_on_Rymusix">Auf Rymusix hören</string>
+    <string name="listen_on_rymusix">Auf Rymusix hören</string>
     <string name="android_auto">Android Auto</string>
     <string name="android_auto_visible_sections">Sichtbare Sektionen</string>
     <string name="android_auto_reorder_hint">Tippen Sie auf einen Abschnitt, um ihn zu aktivieren oder zu deaktivieren.\n\nHalten Sie den Ziehgriff gedrückt, um die Reihenfolge zu ändern. Der erste Abschnitt wird standardmäßig angezeigt.</string>
@@ -941,15 +941,15 @@
     <string name="custom_color_hex">Hex</string>
     <string name="custom_color_hsv">H %1$d°  ·  S %2$d%%  ·  V %3$d%%</string>
     <string name="developer_heading">Über den Entwickler</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
+    <string name="developer_role">Entwickelt und pflegt Rymusix</string>
+    <string name="developer_role_short">Unabhängiger Entwickler</string>
     <string name="developer_star">Stern</string>
     <string name="update_check_idle">Zum Prüfen tippen</string>
     <string name="update_check_running">Wird geprüft…</string>
     <string name="update_check_latest">Du hast die neueste Version</string>
     <string name="update_check_available">%1$s ist erschienen. Zum Herunterladen tippen</string>
     <string name="update_check_failed">Prüfung fehlgeschlagen. Zum Wiederholen tippen</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
+    <string name="developer_bio">Unabhängiger Entwickler, der Rymusix pflegt, einen gemeinschaftlich entstandenen Android-Musikplayer. Die ursprünglichen Mitwirkenden sind in den Projekthinweisen aufgeführt.</string>
     <string name="developer_website">Website</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Weitere Apps von mir</string>
@@ -1026,11 +1026,11 @@
     <string name="downloads">Downloads</string>
     <string name="no_recently_played">Noch keine zuletzt gehörten Songs.</string>
     <string name="no_recommendations">Noch keine Empfehlungen.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
+    <string name="about_developer_role">Unabhängiger Entwickler</string>
+    <string name="about_me_body">Ich pflege Rymusix, einen Android-Musikplayer, der aus dem Blazify-Projekt hervorgegangen ist. Ich setze die Entwicklung fort und würdige dabei die ursprünglichen Mitwirkenden sowie die Open-Source-Lizenzen.</string>
     <string name="buy_me_a_coffee">Spendier mir einen Kaffee</string>
     <string name="coffee_dialog_subtitle">Scanne den Code, um Blazify zu unterstützen</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
+    <string name="made_with_love">Mit ❤️ von riyank azis erstellt</string>
     <string name="arrange">Anordnen</string>
     <string name="created_by_you">Von dir erstellt</string>
     <string name="artists_you_liked">Künstler, die dir gefallen</string>
@@ -1099,7 +1099,7 @@
     <string name="blaze_greeting_default_name">Musikfan</string>
     <string name="star_on_github">Rymusix auf GitHub einen Stern geben</string>
     <string name="star_prompt_title">Kommst du mit Rymusix gut zurecht?</string>
-    <string name="star_prompt_body">Es wird von einer einzigen Person entwickelt und verschenkt, ohne Werbung und ohne Tracking. Ein Stern auf GitHub ist der wichtigste Weg, wie andere es finden.</string>
+    <string name="star_prompt_body">Rymusix wird unabhängig gepflegt und kostenlos ohne Werbung oder Tracking bereitgestellt. Ein GitHub-Stern hilft anderen, die App zu entdecken.</string>
     <string name="star_prompt_yes">Stern geben</string>
     <string name="star_prompt_later">Später</string>
     <string name="star_prompt_never">Nein, danke</string>
@@ -1364,7 +1364,7 @@
     <string name="artist_latest_release">Neueste Veröffentlichung</string>
     <string name="artist_you_and">Du und %1$s</string>
     <string name="star_prompt_title_short">Gefällt dir Rymusix?</string>
-    <string name="star_prompt_body_short">Ein Stern auf GitHub hilft anderen, es zu finden. Kostenlos und ohne Werbung.</string>
+    <string name="star_prompt_body_short">Ein GitHub-Stern hilft anderen, Rymusix zu entdecken.</string>
     <string name="import_spotify_csv_tip">Für die ganze Liste exportiere sie als CSV-Datei (Exportify macht das mit deiner eigenen Spotify-Anmeldung) und nutze dann Einstellungen › Sichern und wiederherstellen › CSV-Playlist importieren.</string>
     <string name="import_playlist_any">Füge einen Playlist-Link aus Spotify, Apple Music, YouTube Music, JioSaavn, Deezer oder Gaana ein.</string>
     <string name="import_playlist_paste">Link einfügen</string>

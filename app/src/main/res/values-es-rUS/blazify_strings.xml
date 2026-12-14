@@ -301,7 +301,7 @@
     <string name="error_file_open">No se pudo abrir el archivo: %1$s</string>
     <string name="import_error_title">Error al importar</string>
     <string name="casting_to">Transmitiendo a %s</string>
-    <string name="listening_to_Rymusix">Escuchando Rymusix</string>
+    <string name="listening_to_rymusix">Escuchando Rymusix</string>
     <string name="open">Abrir</string>
     <string name="failed_to_create_image">No se pudo crear la imagen: %s</string>
     <string name="copied_title">Se copió el título</string>
@@ -603,7 +603,7 @@
     <string name="respect_agent_positioning">Respetar la posición de los agentes</string>
     <string name="changelog">Registro de cambios</string>
     <string name="changelog_empty">No hay registros de cambios disponibles</string>
-    <string name="github_releases_url">https://github.com/RymusixGroup/Rymusix/releases</string>
+    <string name="github_releases_url">https://github.com/riynkkazis/rym-usix/releases</string>
     <string name="list_bullet">•</string>
     <string name="view_on_github">Ver en GitHub</string>
     <string name="current_version">Versión actual</string>
@@ -731,7 +731,7 @@
     <string name="recognition_notification_processing">Identificando…</string>
     <string name="recognition_notification_no_match">Sin coincidencias</string>
     <string name="recognition_notification_failed">Reconocimiento fallido</string>
-    <string name="listen_on_Rymusix">Escuchar en Rymusix</string>
+    <string name="listen_on_rymusix">Escuchar en Rymusix</string>
     <string name="importing_playlist">Importando listas de reproducción…</string>
     <string name="pin_to_speed_dial">Anclar para acción rapida</string>
     <string name="unpin_from_speed_dial">Desanclar de acción rapida</string>
@@ -754,7 +754,7 @@
     <string name="like_what_i_do">¿Te gusta lo que hago?</string>
     <string name="buy_mo_a_coffee">¡Cómprame un café!</string>
     <string name="community_and_info">Comunidad e información</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">¿Quieres reproducir su canción favorita?</string>
     <string name="yeah">¡Si!</string>
     <string name="stands_with_palestine">Este proyecto apoya a palestina 🇵🇸</string>
@@ -896,15 +896,12 @@
     <string name="auto_radio_queue">Cola de la radio del coche</string>
     <string name="auto_radio_queue_desc">Crear automáticamente una cola de radio al reproducir una canción desde la búsqueda o el inicio</string>
     <string name="developer_heading">Conoce al desarrollador</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">Estrella</string>
     <string name="update_check_idle">Toca para comprobar</string>
     <string name="update_check_running">Comprobando…</string>
     <string name="update_check_latest">Tienes la versión más reciente</string>
     <string name="update_check_available">Ya está disponible la %1$s. Toca para obtenerla</string>
     <string name="update_check_failed">No se pudo comprobar. Toca para volver a intentarlo</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">Sitio web</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">Otras apps mías</string>
@@ -1033,11 +1030,8 @@
     <string name="downloads">Descargas</string>
     <string name="no_recently_played">Aún no has escuchado ninguna canción.</string>
     <string name="no_recommendations">Aún no hay recomendaciones.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">Invítame un café</string>
     <string name="coffee_dialog_subtitle">Escanea el código para apoyar a Blazify</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="arrange">Ordenar</string>
     <string name="created_by_you">Creadas por ti</string>
     <string name="artists_you_liked">Artistas que te gustan</string>
@@ -1107,7 +1101,6 @@
     <string name="blaze_greeting_default_name">Amante de la música</string>
     <string name="star_on_github">Dale una estrella a Rymusix en GitHub</string>
     <string name="star_prompt_title">¿Te va bien con Rymusix?</string>
-    <string name="star_prompt_body">Lo hace una sola persona y se regala, sin anuncios y sin rastrear nada. Una estrella en GitHub es casi la única forma en que otros lo encuentran.</string>
     <string name="star_prompt_yes">Darle una estrella</string>
     <string name="star_prompt_later">Más tarde</string>
     <string name="star_prompt_never">No, gracias</string>
@@ -1375,7 +1368,6 @@
     <string name="artist_latest_release">Último lanzamiento</string>
     <string name="artist_you_and">Tú y %1$s</string>
     <string name="star_prompt_title_short">¿Te gusta Rymusix?</string>
-    <string name="star_prompt_body_short">Una estrella en GitHub ayuda a que otros lo encuentren. Es gratis y sin anuncios.</string>
     <string name="import_spotify_csv_tip">Para la lista completa, expórtala como archivo CSV (Exportify lo hace con tu propio inicio de sesión de Spotify) y luego usa Ajustes › Copia de seguridad y restauración › Importar una playlist CSV.</string>
     <string name="import_playlist_any">Pega el enlace de una lista de Spotify, Apple Music, YouTube Music, JioSaavn, Deezer o Gaana.</string>
     <string name="import_playlist_paste">Pegar el enlace</string>

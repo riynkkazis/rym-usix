@@ -310,15 +310,12 @@
     <string name="all_genres">అన్ని శైలులు</string>
     <string name="fewer_genres">తక్కువ శైలులు</string>
     <string name="developer_heading">డెవలపర్ గురించి తెలుసుకోండి</string>
-    <string name="developer_role">Develops and maintains Rymusix</string>
-    <string name="developer_role_short">Independent developer</string>
     <string name="developer_star">స్టార్</string>
     <string name="update_check_idle">తనిఖీ చేయడానికి ట్యాప్ చేయండి</string>
     <string name="update_check_running">తనిఖీ చేస్తోంది…</string>
     <string name="update_check_latest">మీ వద్ద తాజా వెర్షన్ ఉంది</string>
     <string name="update_check_available">%1$s వచ్చేసింది. పొందడానికి ట్యాప్ చేయండి</string>
     <string name="update_check_failed">తనిఖీ చేయలేకపోయాం. మళ్లీ ప్రయత్నించడానికి ట్యాప్ చేయండి</string>
-    <string name="developer_bio">Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.</string>
     <string name="developer_website">వెబ్‌సైట్</string>
     <string name="developer_github">GitHub</string>
     <string name="developer_more_apps">నా మరిన్ని యాప్‌లు</string>
@@ -622,7 +619,7 @@
     <string name="plays">ప్లేలు</string>
     <string name="casting_to">%sకి క్యాస్ట్ చేస్తోంది</string>
     <string name="progress_percent">పురోగతి %s%%</string>
-    <string name="listening_to_Rymusix">Rymusixలో వింటున్నారు</string>
+    <string name="listening_to_rymusix">Rymusixలో వింటున్నారు</string>
     <string name="open">తెరువు</string>
     <string name="failed_to_create_image">చిత్రాన్ని సృష్టించడం విఫలమైంది: %s</string>
     <string name="copied_title">శీర్షిక కాపీ చేయబడింది</string>
@@ -895,7 +892,7 @@
     <string name="recognition_notification_processing">గుర్తిస్తోంది…</string>
     <string name="recognition_notification_no_match">సరిపోలిక దొరకలేదు</string>
     <string name="recognition_notification_failed">గుర్తింపు విఫలమైంది</string>
-    <string name="listen_on_Rymusix">Rymusixలో వినండి</string>
+    <string name="listen_on_rymusix">Rymusixలో వినండి</string>
     <string name="map_csv_columns">CSV నిలువు వరుసలను మ్యాప్ చేయి</string>
     <string name="first_row_is_header">మొదటి వరుస హెడర్</string>
     <string name="artist_name_column">కళాకారుడి పేరు నిలువు వరుస</string>
@@ -1019,7 +1016,7 @@
     <string name="like_what_i_do">నా పని నచ్చిందా?</string>
     <string name="buy_mo_a_coffee">నాకు ఒక కాఫీ ఇప్పించండి!</string>
     <string name="community_and_info">కమ్యూనిటీ &amp; సమాచారం</string>
-    <string name="Rymusix">Rymusix</string>
+    <string name="rymusix">Rymusix</string>
     <string name="wanna_play_favorite_song">వారికి ఇష్టమైన పాటను ప్లే చేయాలా?</string>
     <string name="yeah">అవును!</string>
     <string name="stands_with_palestine">ఈ ప్రాజెక్ట్ పాలస్తీనాకు అండగా ఉంది 🇵🇸</string>
@@ -1134,11 +1131,8 @@
     <string name="downloads">డౌన్‌లోడ్‌లు</string>
     <string name="no_recently_played">ఇంకా ఇటీవల ప్లే చేసిన పాటలు లేవు.</string>
     <string name="no_recommendations">ఇంకా సిఫార్సులు లేవు.</string>
-    <string name="about_developer_role">Develops and maintains Rymusix</string>
-    <string name="about_me_body">I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.</string>
     <string name="buy_me_a_coffee">నాకు ఒక కాఫీ ఇప్పించండి</string>
     <string name="coffee_dialog_subtitle">Blazifyకి మద్దతు ఇవ్వడానికి కోడ్‌ను స్కాన్ చేయండి</string>
-    <string name="made_with_love">Made with ❤️ by riyank azis</string>
     <string name="about_open_source">GPL-3.0 కింద ఉచితం మరియు ఓపెన్ సోర్స్</string>
     <string name="arrange">అమర్చు</string>
     <string name="created_by_you">మీరు సృష్టించినవి</string>
@@ -1204,7 +1198,6 @@
     <string name="blaze_greeting_default_name">సంగీత ప్రియులు</string>
     <string name="star_on_github">GitHubలో Rymusixకి స్టార్ ఇవ్వండి</string>
     <string name="star_prompt_title">Rymusix బాగుందా?</string>
-    <string name="star_prompt_body">దీన్ని ఒక్క వ్యక్తి రూపొందించి ఉచితంగా ఇస్తున్నారు, ప్రకటనలు లేవు, ఏదీ ట్రాక్ చేయబడదు. ఇతరులు దీన్ని కనుగొనేది ఎక్కువగా GitHubలోని స్టార్‌ల ద్వారానే.</string>
     <string name="star_prompt_yes">స్టార్ ఇవ్వండి</string>
     <string name="star_prompt_later">తర్వాత</string>
     <string name="star_prompt_never">వద్దు, ధన్యవాదాలు</string>
@@ -1359,7 +1352,6 @@
     <string name="artist_latest_release">తాజా విడుదల</string>
     <string name="artist_you_and">మీరు మరియు %1$s</string>
     <string name="star_prompt_title_short">Rymusix నచ్చుతోందా?</string>
-    <string name="star_prompt_body_short">GitHubలో ఒక స్టార్ ఇతరులు దీన్ని కనుగొనడానికి సహాయపడుతుంది. ఇది ఉచితం, ప్రకటనలు లేవు.</string>
     <string name="star_prompt_already">ఇప్పటికే స్టార్ ఇచ్చాను</string>
     <string name="update_prompt_title">Rymusix %s వచ్చేసింది</string>
     <string name="update_prompt_body">కొత్త ఫీచర్లు మరియు పరిష్కారాలు సిద్ధంగా ఉన్నాయి. మీ సంగీతం మరియు లైబ్రరీ ఉన్నట్లే ఉంటాయి.</string>
