@@ -183,6 +183,13 @@ def make_assets() -> int:
         icon.save(folder / "ic_launcher_static.png", "PNG", optimize=True)
     icon1024 = app_icon(src, 1024)
     icon512 = icon1024.resize((512, 512), Image.Resampling.LANCZOS)
+    for legacy in (nd / "blaze_logo.png", nd / "blaze_logo_white.png", nd / "blaze_logo_headphones.png", nd / "blaze_logo_headphones_white.png"):
+        if legacy.exists():
+            legacy.unlink()
+    for folder in (res / "mipmap-mdpi", res / "mipmap-hdpi", res / "mipmap-xhdpi", res / "mipmap-xxhdpi", res / "mipmap-xxxhdpi"):
+        legacy = folder / "ic_launcher_fg_blaze.png"
+        if legacy.exists():
+            legacy.unlink()
     icon512.save(ROOT / "app/src/main/ic_launcher-playstore.png", "PNG", optimize=True)
     fastlane = ROOT / "fastlane/metadata/android/en-US/images"
     fastlane.mkdir(parents=True, exist_ok=True)
