@@ -21,7 +21,7 @@ if (localPropertiesFile.exists()) {
 }
 
 // Stable package identity retained so existing installs can update in place.
-val baseApplicationId = "com.blazify.music"
+val baseApplicationId = "com.rymusix.music"
 val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("BLAZIFY_APPLICATION_ID"))?.takeIf { it.isNotBlank() }
 val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("BLAZIFY_APP_NAME"))?.takeIf { it.isNotBlank() }
 val debugKeystorePathOverride = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH"))?.takeIf { it.isNotBlank() }
@@ -102,7 +102,7 @@ abstract class GenerateProtoTask : DefaultTask() {
 }
 
 android {
-    namespace = "com.blazify.music"
+    namespace = "com.rymusix.music"
     compileSdk = 36
 
     defaultConfig {
@@ -138,7 +138,7 @@ android {
         buildConfigField("boolean", "FORCE_STAR_PROMPT", "${project.findProperty("forceStarPrompt") == "true"}")
         // Test copies only: offer a made-up update on every launch (-PforceUpdatePrompt=true).
         buildConfigField("boolean", "FORCE_UPDATE_PROMPT", "${project.findProperty("forceUpdatePrompt") == "true"}")
-        // Blazify's own Discord application, so friends see "Rymusix" in your status
+        // Rymusix's own Discord application, so friends see "Rymusix" in your status
         buildConfigField("Long", "DISCORD_APP_ID", "1564500874733297664L")
     }
 
