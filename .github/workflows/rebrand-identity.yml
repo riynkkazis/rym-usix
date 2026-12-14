@@ -58,6 +58,7 @@ jobs:
             cat "$RUNNER_TEMP/identity-audit.txt"
           else
             echo "No remaining legacy references in scanned files." > "$RUNNER_TEMP/identity-audit.txt"
+          echo "Tree path audit is also checked by the migration job." >> "$RUNNER_TEMP/identity-audit.txt"
             cat "$RUNNER_TEMP/identity-audit.txt"
           fi
       - name: Upload identity audit report
