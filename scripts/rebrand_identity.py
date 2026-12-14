@@ -309,7 +309,7 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
         except (UnicodeDecodeError, OSError):
             continue
 
-        updated = original.replace("com.blazify", "com.rymusix")
+        updated = original.replace("com.blazify", "com.rymusix").replace("compileSdk = 37", "compileSdk = 36")
         normalized = path.as_posix().lower()
         is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized

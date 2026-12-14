@@ -22,7 +22,7 @@ Rymusix retains the upstream application's core capabilities, including music st
 
 ## Build
 
-The project uses the Gradle wrapper and requires JDK 21 plus Android SDK platform 37.
+The project uses the Gradle wrapper and requires JDK 21 plus Android SDK platform 36.
 
 ```bash
 ./gradlew assembleFossRelease
