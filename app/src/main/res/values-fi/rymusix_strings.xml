@@ -651,9 +651,9 @@
     <string name="widget_recognizer_channel_name">Musiikintunnistus</string>
     <string name="widget_recognizer_channel_desc">Näyttää ilmoituksen, kun widget tunnistaa kappaletta</string>
     <string name="widget_recognizer_notification_text">Tallennetaan ääntä kappaleen tunnistamiseksi…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Palvelimen URL-osoite</string>
     <string name="listen_together_choose_server">Valitse palvelin</string>
     <string name="listen_together_custom_server">Mukautettu palvelin</string>
@@ -684,16 +684,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Hyväksy vieraiden kappaleehdotukset automaattisesti ja lisää ne jonoon</string>
     <string name="listen_together_sync_volume">Synkronoi isännän äänenvoimakkuus</string>
     <string name="listen_together_sync_volume_desc">Vieraiden äänenvoimakkuus seuraa isännän äänenvoimakkuutta</string>
-    <string name="listen_together_in_top_bar">Blaze Together yläpalkissa</string>
-    <string name="listen_together_in_top_bar_desc">Näytä Blaze Together sovelluksen yläpalkissa navigointipalkin sijaan</string>
+    <string name="listen_together_in_top_bar">Rymusix Together yläpalkissa</string>
+    <string name="listen_together_in_top_bar_desc">Näytä Rymusix Together sovelluksen yläpalkissa navigointipalkin sijaan</string>
     <string name="listen_together_description">Kuuntele musiikkia ystäviesi kanssa reaaliajassa. Luo huone ja toimi isäntänä tai liity olemassa olevaan huoneeseen koodilla</string>
-    <string name="listen_together_background_disconnect_note">HUOM: Kun olet yhdistetty mutta et ole huoneessa, Blaze Together katkaisee yhteyden 30 minuutin taustalla olon jälkeen akun säästämiseksi</string>
-    <string name="listen_together_not_configured">Blaze Togetheria ei ole määritetty. Määritä palvelimen URL-osoite kohdassa: Blaze Together &gt; Asetukset &gt; Palvelimen URL-osoite</string>
+    <string name="listen_together_background_disconnect_note">HUOM: Kun olet yhdistetty mutta et ole huoneessa, Rymusix Together katkaisee yhteyden 30 minuutin taustalla olon jälkeen akun säästämiseksi</string>
+    <string name="listen_together_not_configured">Rymusix Togetheria ei ole määritetty. Määritä palvelimen URL-osoite kohdassa: Rymusix Together &gt; Asetukset &gt; Palvelimen URL-osoite</string>
     <string name="listen_together_suggestion_received">%1$s ehdotti kappaletta %2$s</string>
     <string name="listen_together_suggestion_sent">Ehdotus lähetetty isännälle!</string>
     <string name="listen_together_join_request_notification">%1$s haluaa liittyä huoneeseen</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Blaze Together -tapahtumien ilmoitukset</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Together -tapahtumien ilmoitukset</string>
     <string name="listen_together_room_created">Huone luotu: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Käyttäjänimeä ei voi vaihtaa huoneessa ollessa</string>
     <string name="waiting_for_approval">Odotetaan isännän hyväksyntää…</string>
@@ -828,7 +828,7 @@
     <string name="crash_close">Sulje</string>
     <string name="crash_no_log">Kaatumislokia ei ole saatavilla</string>
     <string name="palette_dynamic">Dynaaminen</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Karmiininpunainen</string>
     <string name="palette_rose">Ruusu</string>
     <string name="palette_purple">Violetti</string>
@@ -1186,7 +1186,7 @@
     <string name="edit_tags_reset">Käytä tiedoston tageja</string>
     <string name="edit_tags_note">Näkyy vain Rymusixssä. Itse tiedostoon ei kosketa, joten muut sovellukset näkevät edelleen sen alkuperäiset tagit.</string>
     <string name="local_music_permission">Rymusix tarvitsee luvan lukea äänitiedostoja</string>
-    <string name="blaze_greeting_default_name">Musiikin ystävä</string>
+    <string name="rymusix_greeting_default_name">Musiikin ystävä</string>
     <string name="star_on_github">Anna Rymusixlle tähti GitHubissa</string>
     <string name="star_prompt_title">Viihdytkö Rymusixn kanssa?</string>
     <string name="star_prompt_yes">Anna tähti</string>
@@ -1203,7 +1203,7 @@
     <string name="stop_downloading_confirm">Pysäytä</string>
     <string name="keep_downloading">Jatka latausta</string>
     <string name="removed_song_from_queue">\"%s\" poistettiin jonosta</string>
-    <string name="hint_together_settings">Blaze Togetherin synkronointi- ja huoneasetukset</string>
+    <string name="hint_together_settings">Rymusix Togetherin synkronointi- ja huoneasetukset</string>
     <string name="guest">Vieras</string>
     <string name="manage_account">Hallitse tiliäsi</string>
     <string name="tap_to_sign_in">Kirjaudu sisään napauttamalla</string>
@@ -1397,7 +1397,7 @@
     <string name="whats_new_wrapped_desc">Suosikkikappaleesi soivat yhtenä sulavana miksauksena ja jokainen sivu liikkuu tahdissa. Avaa se etusivun kortista.</string>
     <string name="whats_new_year_video_title">Vuotesi <annotation type="accent">videona</annotation></string>
     <string name="whats_new_year_video_desc">30 sekuntia top viidestäsi aidolla äänellä ja sanoituksilla. Jaa se tervehdyskortista.</string>
-    <string name="whats_new_together_page_title">Uusi <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Uusi <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Isännöi tai liity yhdellä kytkimellä, liitä koodi tai linkki ja näe yhdellä silmäyksellä, kuka kuuntelee.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 uutta kieltä</annotation></string>
     <string name="whats_new_languages_desc">Jokainen näkymä nyt ruotsiksi, suomeksi, norjaksi, tamiliksi, teluguksi, malajalamiksi, punjabiksi, persiaksi, malaijiksi ja muilla kielillä.</string>
@@ -1433,7 +1433,7 @@
     <string name="whats_new_core_equalizer_desc">Vedä kaistoja, valitse esiasetus tai tuo kuulokkeillesi AutoEQ-profiili.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Uniajastin</annotation> pysäyttää musiikin puolestasi</string>
     <string name="whats_new_core_sleep_timer_desc">Napauta soittimen kuuta ja valitse minuutit tai pysäytä kappaleen lopussa.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> soittaa samassa tahdissa ystävien kanssa</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> soittaa samassa tahdissa ystävien kanssa</string>
     <string name="whats_new_core_together_desc">Jaa huoneen koodi, niin kaikki kuulevat saman kappaleen samalla hetkellä.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Tunnista</annotation> ympärilläsi soiva kappale</string>
     <string name="whats_new_core_recognition_desc">Napauta hakupalkin ääniaaltoa, niin Rymusix kertoo kappaleen nimen.</string>

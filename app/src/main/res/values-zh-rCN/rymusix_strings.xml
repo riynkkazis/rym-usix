@@ -316,7 +316,7 @@
     <string name="crop_album_art">裁剪专辑封面</string>
     <string name="crop_album_art_desc">通过裁剪视频缩略图强制使用正方形宽高比</string>
     <string name="keep_screen_on_when_player_is_expanded">当播放页面最大化时保持屏幕打开</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">服务器网址</string>
     <string name="listen_together_username">用户名</string>
     <string name="listen_together_connected">已连接</string>
@@ -336,13 +336,13 @@
     <string name="listen_together_logs">连接日志</string>
     <string name="listen_together_no_logs">还没有日志</string>
     <string name="listen_together_description">与好友实时一起听音乐。创建房间成为房主，或使用邀请码加入现有房间</string>
-    <string name="listen_together_background_disconnect_note">注意：当您已连接但不在房间内时，“Blaze Together”会在后台运行 30 分钟后断开连接以节省电量</string>
-    <string name="listen_together_not_configured">Blaze Together未设置。请在“Blaze Together”&gt;“设置”&gt;“服务器网址”中配置服务器网址</string>
+    <string name="listen_together_background_disconnect_note">注意：当您已连接但不在房间内时，“Rymusix Together”会在后台运行 30 分钟后断开连接以节省电量</string>
+    <string name="listen_together_not_configured">Rymusix Together未设置。请在“Rymusix Together”&gt;“设置”&gt;“服务器网址”中配置服务器网址</string>
     <string name="listen_together_suggestion_received">%1$s 推荐了 %2$s</string>
     <string name="listen_together_suggestion_sent">推荐已发送给房主！</string>
     <string name="listen_together_join_request_notification">%1$s 人想要加入房间</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">“Blaze Together”活动通知</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">“Rymusix Together”活动通知</string>
     <string name="listen_together_room_created">房间创建成功 编号:%s</string>
     <string name="listen_together_cannot_edit_username_in_room">进入房间后无法更改用户名</string>
     <string name="waiting_for_approval">正在等待房主批准…</string>
@@ -457,7 +457,7 @@
     <string name="ai_error_unknown">发生未知错误</string>
     <string name="ai_error_translation_failed">翻译失败</string>
     <string name="play_all">播放全部</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="ai_translation_transcribed">转录</string>
     <string name="recognize_music">识别音乐</string>
     <string name="youtube_url_column">YouTube 网址列（可选）</string>
@@ -493,8 +493,8 @@
     <string name="crossfade_beta_message">淡入淡出是一项新功能，可能存在错误。如果您遇到任何问题，请及时反馈。\n\n注意：由于技术限制，此功能会禁用省电播放功能</string>
     <string name="audio_offload_disabled_by_crossfade">因淡入淡出功能已启用而被禁用</string>
     <string name="hide_youtube_shorts">隐藏 YouTube Shorts 短视频</string>
-    <string name="listen_together_in_top_bar">在顶部栏显示Blaze Together</string>
-    <string name="listen_together_in_top_bar_desc">在顶部应用栏显示Blaze Together，而非在导航栏中显示</string>
+    <string name="listen_together_in_top_bar">在顶部栏显示Rymusix Together</string>
+    <string name="listen_together_in_top_bar_desc">在顶部应用栏显示Rymusix Together，而非在导航栏中显示</string>
     <string name="prevent_duplicate_tracks_in_queue">防止待播列表中出现重复曲目</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">如果添加的曲目已在待播列表中，则会将其从先前位置移动，而不是再次添加</string>
     <string name="ai_translation_literal_desc">将含义翻译成目标语言</string>
@@ -976,11 +976,11 @@
     <string name="update_up_to_date">你已在使用最新版本</string>
     <string name="error_age_restricted">这首歌有年龄限制，Rymusix 目前还无法播放有年龄限制的歌曲。</string>
     <string name="error_job_cancelled">该视频无法播放。请重试或跳到下一首。</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">复制详情</string>
     <string name="add_to_playlist_top">将新歌曲添加到歌单顶部</string>
     <string name="add_to_playlist_top_desc">关闭后会添加到末尾</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">横屏缩放</string>
     <string name="enable_landscape_scaling_desc">在横屏模式下为大屏幕缩放界面</string>
     <string name="dynamic_theme">动态主题</string>
@@ -1088,7 +1088,7 @@
     <string name="edit_tags_reset">使用文件标签</string>
     <string name="edit_tags_note">仅在 Rymusix 中显示。文件本身不会被修改，其他应用仍会看到原来的标签。</string>
     <string name="local_music_permission">Rymusix 需要读取音频文件的权限</string>
-    <string name="blaze_greeting_default_name">音乐爱好者</string>
+    <string name="rymusix_greeting_default_name">音乐爱好者</string>
     <string name="star_on_github">在 GitHub 上为 Rymusix 点星</string>
     <string name="star_prompt_title">Rymusix 用得还顺手吗？</string>
     <string name="star_prompt_body">Rymusix 由独立开发者维护，免费提供且没有广告或跟踪。给 GitHub 项目点亮星标，可以帮助更多人发现它。</string>
@@ -1100,7 +1100,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">连接</string>
     <string name="hint_integrations">Discord Rich Presence、Last.fm 记录</string>
-    <string name="hint_together_settings">Blaze Together的同步和房间设置</string>
+    <string name="hint_together_settings">Rymusix Together的同步和房间设置</string>
     <string name="guest">访客</string>
     <string name="manage_account">管理你的账号</string>
     <string name="tap_to_sign_in">点按登录</string>
@@ -1407,7 +1407,7 @@
     <string name="whats_new_wrapped_desc">你的热门歌曲连成一段流畅的混音播放，每一页都随节拍律动。从首页的卡片打开。</string>
     <string name="whats_new_year_video_title">你的一年，<annotation type="accent">做成视频</annotation></string>
     <string name="whats_new_year_video_desc">你最爱的五首歌各取片段，共 30 秒，带原声和歌词。从问候卡片分享。</string>
-    <string name="whats_new_together_page_title">全新的<annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">全新的<annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">一个开关即可创建或加入，粘贴代码或链接，谁在听一目了然。</string>
     <string name="whats_new_languages_title"><annotation type="accent">新增 18 种语言</annotation></string>
     <string name="whats_new_languages_desc">所有页面现已支持瑞典语、芬兰语、挪威语、泰米尔语、泰卢固语、马拉雅拉姆语、旁遮普语、波斯语、马来语等。</string>
@@ -1441,7 +1441,7 @@
     <string name="whats_new_core_equalizer_desc">拖动每个频段、选择预设，或为你的耳机导入 AutoEQ 配置。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">睡眠定时器</annotation>帮你停止音乐</string>
     <string name="whats_new_core_sleep_timer_desc">点按播放器中的月亮并选择分钟数，或在本首歌结束时停止。</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> 与好友同步播放</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> 与好友同步播放</string>
     <string name="whats_new_core_together_desc">分享房间邀请码，所有人都能在同一时刻听到同一首歌。</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">识别</annotation>你身边正在播放的歌曲</string>
     <string name="whats_new_core_recognition_desc">点按搜索栏中的声波，Rymusix 就会告诉你歌名。</string>

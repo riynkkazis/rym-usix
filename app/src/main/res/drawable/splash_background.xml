@@ -7,6 +7,6 @@
     <item
         android:width="96dp"
         android:height="96dp"
-        android:drawable="@drawable/blaze_logo"
+        android:drawable="@drawable/rymusix_logo"
         android:gravity="center" />
 </layer-list>

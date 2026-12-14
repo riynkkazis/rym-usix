@@ -324,7 +324,7 @@
     <string name="error_title">Error</string>
     <string name="error_eq_apply_failed">No se pudo aplicar el perfil de ecualización: %1$s</string>
     <string name="keep_screen_on_when_player_is_expanded">Mantener la pantalla encendida cuando el reproductor esté expandido</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL del servidor</string>
     <string name="listen_together_username">Nombre de usuario</string>
     <string name="listen_together_connected">Conectado</string>
@@ -344,13 +344,13 @@
     <string name="listen_together_logs">Registros de conexión</string>
     <string name="listen_together_no_logs">Aún no hay registros</string>
     <string name="listen_together_description">Escucha música con tus amigos en tiempo real. Crea una sala para ser el anfitrión o únete a una sala existente con un código.</string>
-    <string name="listen_together_background_disconnect_note">Nota: cuando estás conectado pero no estás en una sala, Blaze Together se desconecta tras 30 minutos en segundo plano para ahorrar batería</string>
-    <string name="listen_together_not_configured">Blaze Together no está configurado. Por favor, configura la URL del servidor en Ajustes → Integraciones → Blaze Together.</string>
+    <string name="listen_together_background_disconnect_note">Nota: cuando estás conectado pero no estás en una sala, Rymusix Together se desconecta tras 30 minutos en segundo plano para ahorrar batería</string>
+    <string name="listen_together_not_configured">Rymusix Together no está configurado. Por favor, configura la URL del servidor en Ajustes → Integraciones → Rymusix Together.</string>
     <string name="listen_together_suggestion_received">%1$s solicitó %2$s</string>
     <string name="listen_together_suggestion_sent">¡Sugerencia enviada al anfitrión!</string>
     <string name="listen_together_join_request_notification">%1$s quiere unirse a la sala</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notificaciones para eventos de Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Notificaciones para eventos de Rymusix Together</string>
     <string name="listen_together_room_created">Sala creada: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">No puedes editar el nombre de usuario mientras estás en una sala</string>
     <string name="waiting_for_approval">Esperando aprobación del anfitrión</string>
@@ -406,7 +406,7 @@
     <string name="tap_to_play">Toca para abrir Rymusix</string>
     <string name="widget_music_player">Reproductor de Música</string>
     <string name="widget_turntable">Disco giratorio</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="listen_together_choose_server">Elije el servidor</string>
     <string name="listen_together_custom_server">Servidor personalizado</string>
     <string name="listen_together_use_custom_server">Usar servidor personalizado</string>
@@ -416,8 +416,8 @@
     <string name="listen_together_auto_approval_joins_desc">Aprobar automáticamente las solicitudes de ingreso en lugar de revisarlas manualmente</string>
     <string name="listen_together_sync_volume">Sincronizar volumen del anfitrión</string>
     <string name="listen_together_sync_volume_desc">Los invitados siguen el nivel de volumen del anfitrión</string>
-    <string name="listen_together_in_top_bar">Mover Blaze Together a la barra superior</string>
-    <string name="listen_together_in_top_bar_desc">Mostrar Blaze Together en la barra superior en lugar de la barra de navegación</string>
+    <string name="listen_together_in_top_bar">Mover Rymusix Together a la barra superior</string>
+    <string name="listen_together_in_top_bar_desc">Mostrar Rymusix Together en la barra superior en lugar de la barra de navegación</string>
     <string name="enter_room_code">Ingresa el código de la sala</string>
     <string name="listen_together_settings_desc">Configurar servidor, nombre de usuario y más</string>
     <string name="copy_code">Copiar código</string>
@@ -937,11 +937,11 @@
     <string name="audio_track_playback_params_description">Usar AudioTrack de Android para los cambios de velocidad/tono en lugar del procesamiento por software. Más fiable para valores de tono extremos</string>
     <string name="error_age_restricted">Esta canción tiene restricción de edad y Rymusix aún no puede reproducir canciones con restricción de edad.</string>
     <string name="error_job_cancelled">El video no está disponible para reproducirse. Vuelve a intentarlo o pasa a la siguiente canción.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">Copiar detalles</string>
     <string name="add_to_playlist_top">Agregar canciones nuevas al principio de las listas</string>
     <string name="add_to_playlist_top_desc">Desactívalo para agregarlas al final</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Escala en horizontal</string>
     <string name="enable_landscape_scaling_desc">Escala la interfaz en horizontal para pantallas grandes</string>
     <string name="dynamic_theme">Tema dinámico</string>
@@ -1098,7 +1098,7 @@
     <string name="edit_tags_reset">Usar las etiquetas del archivo</string>
     <string name="edit_tags_note">Solo se muestra en Rymusix. El archivo no se toca, así que otras aplicaciones siguen viendo sus etiquetas originales.</string>
     <string name="local_music_permission">Rymusix necesita permiso para leer archivos de audio</string>
-    <string name="blaze_greeting_default_name">Amante de la música</string>
+    <string name="rymusix_greeting_default_name">Amante de la música</string>
     <string name="star_on_github">Dale una estrella a Rymusix en GitHub</string>
     <string name="star_prompt_title">¿Te va bien con Rymusix?</string>
     <string name="star_prompt_yes">Darle una estrella</string>
@@ -1109,7 +1109,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">Conexiones</string>
     <string name="hint_integrations">Discord Rich Presence, scrobbling de Last.fm</string>
-    <string name="hint_together_settings">Sincronización y configuración de sala de Blaze Together</string>
+    <string name="hint_together_settings">Sincronización y configuración de sala de Rymusix Together</string>
     <string name="guest">Invitado</string>
     <string name="manage_account">Administrar tu cuenta</string>
     <string name="tap_to_sign_in">Toca para iniciar sesión</string>
@@ -1422,7 +1422,7 @@
     <string name="whats_new_wrapped_desc">Tus canciones favoritas suenan como una sola mezcla fluida y cada página se mueve al ritmo. Ábrelo desde la tarjeta de Inicio.</string>
     <string name="whats_new_year_video_title">Tu año <annotation type="accent">en video</annotation></string>
     <string name="whats_new_year_video_desc">30 segundos de tus cinco favoritas con su sonido y letra reales. Compártelo desde la tarjeta de saludo.</string>
-    <string name="whats_new_together_page_title">Un nuevo <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Un nuevo <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Organiza o únete con un solo interruptor, pega un código o enlace y ve de un vistazo quién está escuchando.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 idiomas más</annotation></string>
     <string name="whats_new_languages_desc">Todas las pantallas ahora en sueco, finlandés, noruego, tamil, telugu, malayalam, panyabí, persa, malayo y más.</string>
@@ -1456,7 +1456,7 @@
     <string name="whats_new_core_equalizer_desc">Arrastra cada banda, elige un preajuste o importa un perfil de AutoEQ para tus audífonos.</string>
     <string name="whats_new_core_sleep_timer_title">El <annotation type="accent">temporizador de apagado</annotation> detiene la música por ti</string>
     <string name="whats_new_core_sleep_timer_desc">Toca la luna en el reproductor y elige los minutos, o detenla al final de la canción.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> suena sincronizado con tus amigos</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> suena sincronizado con tus amigos</string>
     <string name="whats_new_core_together_desc">Comparte un código de sala y todos escuchan la misma canción en el mismo momento.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Identifica</annotation> la canción que suena a tu alrededor</string>
     <string name="whats_new_core_recognition_desc">Toca la onda de sonido en la barra de búsqueda y Rymusix te dice qué canción es.</string>

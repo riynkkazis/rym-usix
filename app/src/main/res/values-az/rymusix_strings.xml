@@ -660,9 +660,9 @@
     <string name="widget_recognizer_channel_name">Musiqi tanıma</string>
     <string name="widget_recognizer_channel_desc">Vidcetdən mahnı tanınarkən bildiriş göstərir</string>
     <string name="widget_recognizer_notification_text">Mahnını tanımaq üçün səs yazılır…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Server URL-i</string>
     <string name="listen_together_choose_server">Server seçin</string>
     <string name="listen_together_custom_server">Fərdi server</string>
@@ -693,16 +693,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Qonaqların mahnı təkliflərini avtomatik təsdiqlə və növbəyə əlavə et</string>
     <string name="listen_together_sync_volume">Aparıcının səs səviyyəsini sinxronlaşdır</string>
     <string name="listen_together_sync_volume_desc">Qonaqların səs səviyyəsi aparıcınınkı ilə eyni olacaq</string>
-    <string name="listen_together_in_top_bar">Blaze Together yuxarı paneldə</string>
-    <string name="listen_together_in_top_bar_desc">Blaze Together-i naviqasiya paneli əvəzinə yuxarı paneldə göstər</string>
+    <string name="listen_together_in_top_bar">Rymusix Together yuxarı paneldə</string>
+    <string name="listen_together_in_top_bar_desc">Rymusix Together-i naviqasiya paneli əvəzinə yuxarı paneldə göstər</string>
     <string name="listen_together_description">Dostlarınızla real vaxtda musiqi dinləyin. Aparıcı olmaq üçün otaq yaradın və ya kodla mövcud otağa qoşulun</string>
-    <string name="listen_together_background_disconnect_note">QEYD: Qoşulu olub otaqda olmadığınız zaman Blaze Together batareyaya qənaət üçün arxa fonda 30 dəqiqədən sonra bağlantını kəsir</string>
-    <string name="listen_together_not_configured">Blaze Together qurulmayıb. Server URL-ni burada tənzimləyin: Blaze Together &gt; Ayarlar &gt; Server URL-i</string>
+    <string name="listen_together_background_disconnect_note">QEYD: Qoşulu olub otaqda olmadığınız zaman Rymusix Together batareyaya qənaət üçün arxa fonda 30 dəqiqədən sonra bağlantını kəsir</string>
+    <string name="listen_together_not_configured">Rymusix Together qurulmayıb. Server URL-ni burada tənzimləyin: Rymusix Together &gt; Ayarlar &gt; Server URL-i</string>
     <string name="listen_together_suggestion_received">%1$s təklif etdi: %2$s</string>
     <string name="listen_together_suggestion_sent">Təklif aparıcıya göndərildi!</string>
     <string name="listen_together_join_request_notification">%1$s otağa qoşulmaq istəyir</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Blaze Together hadisələri üçün bildirişlər</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Together hadisələri üçün bildirişlər</string>
     <string name="listen_together_room_created">Otaq yaradıldı: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Otaqda olarkən istifadəçi adını dəyişmək olmaz</string>
     <string name="waiting_for_approval">Aparıcının təsdiqi gözlənilir…</string>
@@ -837,7 +837,7 @@
     <string name="crash_close">Bağla</string>
     <string name="crash_no_log">Çökmə jurnalı yoxdur</string>
     <string name="palette_dynamic">Dinamik</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Al qırmızı</string>
     <string name="palette_rose">Qızılgül</string>
     <string name="palette_purple">Bənövşəyi</string>
@@ -1195,7 +1195,7 @@
     <string name="edit_tags_reset">Faylın teqlərindən istifadə et</string>
     <string name="edit_tags_note">Yalnız Rymusix-da göstərilir. Faylın özünə toxunulmur, ona görə digər tətbiqlər hələ də onun orijinal teqlərini görür.</string>
     <string name="local_music_permission">Rymusix-a audio faylları oxumaq üçün icazə lazımdır</string>
-    <string name="blaze_greeting_default_name">Musiqisevər</string>
+    <string name="rymusix_greeting_default_name">Musiqisevər</string>
     <string name="star_on_github">GitHub-da Rymusix-a ulduz verin</string>
     <string name="star_prompt_title">Rymusix-ı bəyənirsiniz?</string>
     <string name="star_prompt_yes">Ulduz ver</string>
@@ -1212,7 +1212,7 @@
     <string name="stop_downloading_confirm">Dayandır</string>
     <string name="keep_downloading">Yükləməyə davam et</string>
     <string name="removed_song_from_queue">\"%s\" növbədən silindi</string>
-    <string name="hint_together_settings">Blaze Together sinxronizasiya və otaq ayarları</string>
+    <string name="hint_together_settings">Rymusix Together sinxronizasiya və otaq ayarları</string>
     <string name="guest">Qonaq</string>
     <string name="manage_account">Hesabınızı idarə edin</string>
     <string name="tap_to_sign_in">Daxil olmaq üçün toxunun</string>
@@ -1405,7 +1405,7 @@
     <string name="whats_new_wrapped_desc">Ən çox dinlədiyiniz mahnılar bir axıcı miks kimi səslənir və hər səhifə ritmlə hərəkət edir. Onu Ana səhifədəki kartdan açın.</string>
     <string name="whats_new_year_video_title">İliniz <annotation type="accent">video</annotation> kimi</string>
     <string name="whats_new_year_video_desc">Ən yaxşı beş mahnınızdan 30 saniyə, öz səsi və sözləri ilə. Salamlama kartından paylaşın.</string>
-    <string name="whats_new_together_page_title">Yeni <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Yeni <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Bir açarla yaradın və ya qoşulun, kod ya da keçid yapışdırın və kimin dinlədiyini bir baxışda görün.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Daha 18 dil</annotation></string>
     <string name="whats_new_languages_desc">Bütün ekranlar indi isveç, fin, norveç, tamil, teluqu, malayalam, pəncab, fars, malay və digər dillərdə.</string>
@@ -1437,7 +1437,7 @@
     <string name="whats_new_core_equalizer_desc">Hər zolağı sürükləyin, hazır ayar seçin və ya qulaqlığınız üçün AutoEQ profili idxal edin.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Yuxu taymeri</annotation> musiqini sizin yerinizə dayandırır</string>
     <string name="whats_new_core_sleep_timer_desc">Pleyerdə aya toxunun və dəqiqələri seçin və ya mahnının sonunda dayandırın.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> dostlarla sinxron oxudur</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> dostlarla sinxron oxudur</string>
     <string name="whats_new_core_together_desc">Otaq kodunu paylaşın, hamı eyni mahnını eyni anda eşitsin.</string>
     <string name="whats_new_core_recognition_title">Ətrafınızda oxunan mahnını <annotation type="accent">tanıyın</annotation></string>
     <string name="whats_new_core_recognition_desc">Axtarış panelindəki səs dalğasına toxunun, Rymusix mahnının adını desin.</string>

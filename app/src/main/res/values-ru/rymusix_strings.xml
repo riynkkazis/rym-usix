@@ -328,7 +328,7 @@
     <string name="crop_album_art">Обрезать обложку альбома</string>
     <string name="crop_album_art_desc">Принудительно использовать квадратное соотношение сторон, обрезая миниатюры видео</string>
     <string name="keep_screen_on_when_player_is_expanded">Не выключать экран при развернутом плеере</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Адрес сервера</string>
     <string name="listen_together_username">Имя пользователя</string>
     <string name="listen_together_connected">Подключено</string>
@@ -348,13 +348,13 @@
     <string name="listen_together_logs">Логи подключения</string>
     <string name="listen_together_no_logs">Логов пока нет</string>
     <string name="listen_together_description">Слушайте музыку с друзьями в реальном времени. Создайте комнату, чтобы стать ведущим, или присоединитесь к существующей по коду</string>
-    <string name="listen_together_background_disconnect_note">ПРИМЕЧАНИЕ: Когда вы подключены, но не находитесь в комнате, «Blaze Together» отключается через 30 минут работы в фоновом режиме для экономии заряда батареи</string>
-    <string name="listen_together_not_configured">«Blaze Together» не настроено. Пожалуйста, укажите адрес сервера в: Blaze Together &gt; Настройки &gt; Адрес сервера</string>
+    <string name="listen_together_background_disconnect_note">ПРИМЕЧАНИЕ: Когда вы подключены, но не находитесь в комнате, «Rymusix Together» отключается через 30 минут работы в фоновом режиме для экономии заряда батареи</string>
+    <string name="listen_together_not_configured">«Rymusix Together» не настроено. Пожалуйста, укажите адрес сервера в: Rymusix Together &gt; Настройки &gt; Адрес сервера</string>
     <string name="listen_together_suggestion_received">%1$s предложил(а): %2$s</string>
     <string name="listen_together_suggestion_sent">Предложение отправлено ведущему!</string>
     <string name="listen_together_join_request_notification">%1$s хочет присоединиться к комнате</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Уведомления о событиях «Blaze Together»</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Уведомления о событиях «Rymusix Together»</string>
     <string name="listen_together_room_created">Комната создана: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Имя пользователя нельзя изменить, находясь в комнате</string>
     <string name="waiting_for_approval">Ожидание одобрения ведущего…</string>
@@ -447,7 +447,7 @@
     <string name="tap_to_play">Нажмите, чтобы открыть Rymusix</string>
     <string name="widget_music_player">Музыкальный плеер</string>
     <string name="widget_turntable">Виниловый проигрыватель</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="enter_room_code">Введите код комнаты</string>
     <string name="listen_together_settings_desc">Настройка сервера, имени пользователя и прочего</string>
     <string name="ai_lyrics_translation">ИИ-перевод текста</string>
@@ -505,8 +505,8 @@
     <string name="crossfade_beta_message">Кроссфейд - новая функция, которая может работать нестабильно. Пожалуйста, сообщите нам, если столкнётесь с ошибками.\n\nПРИМЕЧАНИЕ: Эта функция отключает аппаратное ускорение аудио из-за технических ограничений</string>
     <string name="audio_offload_disabled_by_crossfade">Отключено, так как включён кроссфейд</string>
     <string name="hide_youtube_shorts">Скрыть YouTube Shorts</string>
-    <string name="listen_together_in_top_bar">«Blaze Together» в верхней панели</string>
-    <string name="listen_together_in_top_bar_desc">Показывать «Blaze Together» в верхней панели вместо панели навигации</string>
+    <string name="listen_together_in_top_bar">«Rymusix Together» в верхней панели</string>
+    <string name="listen_together_in_top_bar_desc">Показывать «Rymusix Together» в верхней панели вместо панели навигации</string>
     <string name="discord_advanced_mode_description">Настраивайте каждое поле Rich Presence с помощью плейсхолдеров</string>
     <string name="discord_activity_playing">Играет</string>
     <string name="discord_activity_listening">Слушает</string>
@@ -997,11 +997,11 @@
     <string name="update_up_to_date">У вас последняя версия</string>
     <string name="error_age_restricted">У этой песни возрастное ограничение, а Rymusix пока не умеет воспроизводить такие песни.</string>
     <string name="error_job_cancelled">Видео недоступно для воспроизведения. Попробуйте ещё раз или переключитесь на следующую песню.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">Скопировать подробности</string>
     <string name="add_to_playlist_top">Добавлять новые песни в начало плейлистов</string>
     <string name="add_to_playlist_top_desc">Отключите, чтобы добавлять их в конец</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Масштаб в горизонтальном режиме</string>
     <string name="enable_landscape_scaling_desc">Масштабировать интерфейс в горизонтальной ориентации для больших экранов</string>
     <string name="dynamic_theme">Динамическая тема</string>
@@ -1112,7 +1112,7 @@
     <string name="edit_tags_reset">Взять теги из файла</string>
     <string name="edit_tags_note">Меняется только в Rymusix. Сам файл не трогается, поэтому другие приложения видят исходные теги.</string>
     <string name="local_music_permission">Rymusix нужно разрешение на чтение аудиофайлов</string>
-    <string name="blaze_greeting_default_name">Меломан</string>
+    <string name="rymusix_greeting_default_name">Меломан</string>
     <string name="star_on_github">Поставить звезду Rymusix на GitHub</string>
     <string name="star_prompt_title">Нравится Rymusix?</string>
     <string name="star_prompt_body">Rymusix поддерживается независимо и распространяется бесплатно, без рекламы и отслеживания. Звезда на GitHub поможет большему числу людей узнать о проекте.</string>
@@ -1124,7 +1124,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">Подключения</string>
     <string name="hint_integrations">Discord Rich Presence, скробблинг в Last.fm</string>
-    <string name="hint_together_settings">Синхронизация и настройки комнаты «Blaze Together»</string>
+    <string name="hint_together_settings">Синхронизация и настройки комнаты «Rymusix Together»</string>
     <string name="guest">Гость</string>
     <string name="manage_account">Управление аккаунтом</string>
     <string name="tap_to_sign_in">Нажмите, чтобы войти</string>
@@ -1443,7 +1443,7 @@
     <string name="whats_new_wrapped_desc">Ваши любимые песни звучат одним плавным миксом, а каждая страница движется в ритм. Откройте его с карточки на Главной.</string>
     <string name="whats_new_year_video_title">Ваш год <annotation type="accent">в видео</annotation></string>
     <string name="whats_new_year_video_desc">30 секунд из вашей пятёрки лучших с настоящим звуком и текстом. Поделитесь им с карточки приветствия.</string>
-    <string name="whats_new_together_page_title">Новый <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Новый <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Создайте комнату или присоединитесь одним переключателем, вставьте код или ссылку и сразу видите, кто слушает.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Ещё 18 языков</annotation></string>
     <string name="whats_new_languages_desc">Все экраны теперь на шведском, финском, норвежском, тамильском, телугу, малаялам, панджаби, персидском, малайском и других языках.</string>
@@ -1477,7 +1477,7 @@
     <string name="whats_new_core_equalizer_desc">Двигайте каждую полосу, выберите пресет или импортируйте профиль AutoEQ для своих наушников.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Таймер сна</annotation> сам остановит музыку</string>
     <string name="whats_new_core_sleep_timer_desc">Нажмите на луну в плеере и выберите минуты или остановку в конце песни.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> играет синхронно с друзьями</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> играет синхронно с друзьями</string>
     <string name="whats_new_core_together_desc">Поделитесь кодом комнаты, и все услышат одну песню в один и тот же момент.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Распознайте</annotation> песню, которая звучит рядом</string>
     <string name="whats_new_core_recognition_desc">Нажмите на звуковую волну в строке поиска, и Rymusix назовёт песню.</string>

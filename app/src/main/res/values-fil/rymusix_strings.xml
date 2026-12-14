@@ -656,9 +656,9 @@
     <string name="widget_recognizer_channel_name">Pagkilala ng Musika</string>
     <string name="widget_recognizer_channel_desc">Nagpapakita ng notification habang kinikilala ang kanta mula sa widget</string>
     <string name="widget_recognizer_notification_text">Nagre-record ng tunog para kilalanin ang kanta…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Server URL</string>
     <string name="listen_together_choose_server">Pumili ng server</string>
     <string name="listen_together_custom_server">Pasadyang server</string>
@@ -689,16 +689,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Awtomatikong aprubahan at ipila ang mga kantang mungkahi ng mga bisita</string>
     <string name="listen_together_sync_volume">I-sync ang volume ng host</string>
     <string name="listen_together_sync_volume_desc">Susundin ng mga bisita ang lakas ng volume ng host</string>
-    <string name="listen_together_in_top_bar">Blaze Together sa itaas na bar</string>
-    <string name="listen_together_in_top_bar_desc">Ipakita ang Blaze Together sa itaas na app bar sa halip na sa navigation bar</string>
+    <string name="listen_together_in_top_bar">Rymusix Together sa itaas na bar</string>
+    <string name="listen_together_in_top_bar_desc">Ipakita ang Rymusix Together sa itaas na app bar sa halip na sa navigation bar</string>
     <string name="listen_together_description">Makinig ng musika kasama ang mga kaibigan mo nang real time. Gumawa ng room para mag-host, o sumali sa isang room gamit ang code</string>
-    <string name="listen_together_background_disconnect_note">PAALALA: Kapag nakakonekta ka pero wala sa room, magdi-disconnect ang Blaze Together pagkalipas ng 30 minuto sa background para makatipid ng baterya</string>
-    <string name="listen_together_not_configured">Hindi pa naka-set up ang Blaze Together. Paki-configure ang server URL sa: Blaze Together &gt; Mga setting &gt; Server URL</string>
+    <string name="listen_together_background_disconnect_note">PAALALA: Kapag nakakonekta ka pero wala sa room, magdi-disconnect ang Rymusix Together pagkalipas ng 30 minuto sa background para makatipid ng baterya</string>
+    <string name="listen_together_not_configured">Hindi pa naka-set up ang Rymusix Together. Paki-configure ang server URL sa: Rymusix Together &gt; Mga setting &gt; Server URL</string>
     <string name="listen_together_suggestion_received">Iminungkahi ni %1$s ang %2$s</string>
     <string name="listen_together_suggestion_sent">Naipadala ang mungkahi sa host!</string>
     <string name="listen_together_join_request_notification">Gustong sumali ni %1$s sa room</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Mga notification para sa mga event ng Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Mga notification para sa mga event ng Rymusix Together</string>
     <string name="listen_together_room_created">Nagawa ang room: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Hindi mapapalitan ang username habang nasa room</string>
     <string name="waiting_for_approval">Naghihintay ng pag-apruba ng host…</string>
@@ -833,7 +833,7 @@
     <string name="crash_close">Isara</string>
     <string name="crash_no_log">Walang available na crash log</string>
     <string name="palette_dynamic">Dinamiko</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Krimson</string>
     <string name="palette_rose">Rosas</string>
     <string name="palette_purple">Lila</string>
@@ -1191,7 +1191,7 @@
     <string name="edit_tags_reset">Gamitin ang tags ng file</string>
     <string name="edit_tags_note">Sa Rymusix lang ipinapakita. Hindi ginagalaw ang file mismo, kaya nakikita pa rin ng ibang app ang orihinal nitong tags.</string>
     <string name="local_music_permission">Kailangan ng Rymusix ng pahintulot na basahin ang mga audio file</string>
-    <string name="blaze_greeting_default_name">Mahilig sa Musika</string>
+    <string name="rymusix_greeting_default_name">Mahilig sa Musika</string>
     <string name="star_on_github">I-star ang Rymusix sa GitHub</string>
     <string name="star_prompt_title">Nagugustuhan mo ba ang Rymusix?</string>
     <string name="star_prompt_yes">I-star ito</string>
@@ -1208,7 +1208,7 @@
     <string name="stop_downloading_confirm">Ihinto</string>
     <string name="keep_downloading">Ituloy ang pag-download</string>
     <string name="removed_song_from_queue">Inalis ang \"%s\" sa pila</string>
-    <string name="hint_together_settings">Mga setting ng sync at room ng Blaze Together</string>
+    <string name="hint_together_settings">Mga setting ng sync at room ng Rymusix Together</string>
     <string name="guest">Bisita</string>
     <string name="manage_account">Pamahalaan ang iyong account</string>
     <string name="tap_to_sign_in">I-tap para mag-sign in</string>
@@ -1401,7 +1401,7 @@
     <string name="whats_new_wrapped_desc">Tumutugtog ang iyong mga top song bilang isang tuloy-tuloy na mix at gumagalaw ang bawat pahina sa beat. Buksan ito mula sa card sa Home.</string>
     <string name="whats_new_year_video_title">Ang taon mo bilang <annotation type="accent">video</annotation></string>
     <string name="whats_new_year_video_desc">30 segundo ng iyong top five na may tunay na tunog at lyrics. I-share ito mula sa greeting card.</string>
-    <string name="whats_new_together_page_title">Bagong <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Bagong <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Mag-host o sumali sa isang switch, mag-paste ng code o link, at makita agad kung sino ang nakikinig.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 pang wika</annotation></string>
     <string name="whats_new_languages_desc">Bawat screen ay nasa Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay at iba pa.</string>
@@ -1433,7 +1433,7 @@
     <string name="whats_new_core_equalizer_desc">I-drag ang bawat band, pumili ng preset, o mag-import ng AutoEQ profile para sa headphones mo.</string>
     <string name="whats_new_core_sleep_timer_title">Ihihinto ng <annotation type="accent">sleep timer</annotation> ang musika para sa iyo</string>
     <string name="whats_new_core_sleep_timer_desc">I-tap ang buwan sa player at piliin ang minuto, o huminto sa dulo ng kanta.</string>
-    <string name="whats_new_core_together_title">Tumutugtog nang sabay kasama ang mga kaibigan ang <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_core_together_title">Tumutugtog nang sabay kasama ang mga kaibigan ang <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_core_together_desc">Magbahagi ng code ng room at maririnig ng lahat ang parehong kanta sa parehong sandali.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Kilalanin</annotation> ang kantang tumutugtog sa paligid mo</string>
     <string name="whats_new_core_recognition_desc">I-tap ang sound wave sa search bar at sasabihin ng Rymusix ang pangalan ng kanta.</string>

@@ -661,9 +661,9 @@
     <string name="widget_recognizer_channel_name">మ్యూజిక్ గుర్తింపు</string>
     <string name="widget_recognizer_channel_desc">విడ్జెట్ నుండి పాటను గుర్తిస్తున్నప్పుడు నోటిఫికేషన్ చూపిస్తుంది</string>
     <string name="widget_recognizer_notification_text">పాటను గుర్తించడానికి ఆడియో రికార్డ్ చేస్తోంది…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">సర్వర్ URL</string>
     <string name="listen_together_choose_server">సర్వర్ ఎంచుకోండి</string>
     <string name="listen_together_custom_server">అనుకూల సర్వర్</string>
@@ -693,16 +693,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">అతిథుల పాట సూచనలను ఆటోమేటిక్‌గా ఆమోదించి క్యూలో చేర్చు</string>
     <string name="listen_together_sync_volume">హోస్ట్ వాల్యూమ్ సింక్ చేయి</string>
     <string name="listen_together_sync_volume_desc">అతిథులు హోస్ట్ వాల్యూమ్ స్థాయికి సరిపోతారు</string>
-    <string name="listen_together_in_top_bar">పై బార్‌లో Blaze Together</string>
-    <string name="listen_together_in_top_bar_desc">Blaze Togetherని నావిగేషన్ బార్‌కు బదులుగా పై యాప్ బార్‌లో చూపు</string>
+    <string name="listen_together_in_top_bar">పై బార్‌లో Rymusix Together</string>
+    <string name="listen_together_in_top_bar_desc">Rymusix Togetherని నావిగేషన్ బార్‌కు బదులుగా పై యాప్ బార్‌లో చూపు</string>
     <string name="listen_together_description">మీ స్నేహితులతో కలిసి రియల్ టైమ్‌లో సంగీతం వినండి. హోస్ట్ చేయడానికి రూమ్ సృష్టించండి, లేదా కోడ్‌తో ఉన్న రూమ్‌లో చేరండి</string>
-    <string name="listen_together_background_disconnect_note">గమనిక: మీరు కనెక్ట్ అయి ఉండి రూమ్‌లో లేనప్పుడు, బ్యాటరీ ఆదా చేయడానికి Blaze Together బ్యాక్‌గ్రౌండ్‌లో 30 నిమిషాల తర్వాత డిస్‌కనెక్ట్ అవుతుంది</string>
-    <string name="listen_together_not_configured">Blaze Together సెటప్ చేయలేదు. దయచేసి సర్వర్ URLను ఇక్కడ కాన్ఫిగర్ చేయండి: Blaze Together &gt; సెట్టింగ్‌లు &gt; సర్వర్ URL</string>
+    <string name="listen_together_background_disconnect_note">గమనిక: మీరు కనెక్ట్ అయి ఉండి రూమ్‌లో లేనప్పుడు, బ్యాటరీ ఆదా చేయడానికి Rymusix Together బ్యాక్‌గ్రౌండ్‌లో 30 నిమిషాల తర్వాత డిస్‌కనెక్ట్ అవుతుంది</string>
+    <string name="listen_together_not_configured">Rymusix Together సెటప్ చేయలేదు. దయచేసి సర్వర్ URLను ఇక్కడ కాన్ఫిగర్ చేయండి: Rymusix Together &gt; సెట్టింగ్‌లు &gt; సర్వర్ URL</string>
     <string name="listen_together_suggestion_received">%1$s %2$sని సూచించారు</string>
     <string name="listen_together_suggestion_sent">సూచన హోస్ట్‌కు పంపబడింది!</string>
     <string name="listen_together_join_request_notification">%1$s రూమ్‌లో చేరాలనుకుంటున్నారు</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Blaze Together ఈవెంట్‌ల నోటిఫికేషన్‌లు</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Together ఈవెంట్‌ల నోటిఫికేషన్‌లు</string>
     <string name="listen_together_room_created">రూమ్ సృష్టించబడింది: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">రూమ్‌లో ఉన్నప్పుడు యూజర్‌నేమ్ మార్చలేరు</string>
     <string name="waiting_for_approval">హోస్ట్ ఆమోదం కోసం వేచి ఉంది…</string>
@@ -837,7 +837,7 @@
     <string name="crash_close">మూసివేయి</string>
     <string name="crash_no_log">క్రాష్ లాగ్ అందుబాటులో లేదు</string>
     <string name="palette_dynamic">డైనమిక్</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">ముదురు ఎరుపు</string>
     <string name="palette_rose">గులాబీ</string>
     <string name="palette_purple">ఊదా</string>
@@ -1195,7 +1195,7 @@
     <string name="edit_tags_reset">ఫైల్ ట్యాగ్‌లు ఉపయోగించు</string>
     <string name="edit_tags_note">Rymusixలో మాత్రమే చూపబడుతుంది. ఫైల్‌ను మార్చడం జరగదు, కాబట్టి ఇతర యాప్‌లు దాని అసలు ట్యాగ్‌లనే చూస్తాయి.</string>
     <string name="local_music_permission">ఆడియో ఫైల్‌లను చదవడానికి Rymusixకి అనుమతి కావాలి</string>
-    <string name="blaze_greeting_default_name">సంగీత ప్రియులు</string>
+    <string name="rymusix_greeting_default_name">సంగీత ప్రియులు</string>
     <string name="star_on_github">GitHubలో Rymusixకి స్టార్ ఇవ్వండి</string>
     <string name="star_prompt_title">Rymusix బాగుందా?</string>
     <string name="star_prompt_yes">స్టార్ ఇవ్వండి</string>
@@ -1212,7 +1212,7 @@
     <string name="stop_downloading_confirm">ఆపు</string>
     <string name="keep_downloading">డౌన్‌లోడ్ కొనసాగించు</string>
     <string name="removed_song_from_queue">\"%s\" క్యూ నుండి తీసివేయబడింది</string>
-    <string name="hint_together_settings">Blaze Together సింక్ మరియు రూమ్ సెట్టింగ్‌లు</string>
+    <string name="hint_together_settings">Rymusix Together సింక్ మరియు రూమ్ సెట్టింగ్‌లు</string>
     <string name="guest">అతిథి</string>
     <string name="manage_account">మీ ఖాతాను నిర్వహించండి</string>
     <string name="tap_to_sign_in">సైన్ ఇన్ చేయడానికి ట్యాప్ చేయండి</string>
@@ -1405,7 +1405,7 @@
     <string name="whats_new_wrapped_desc">మీ టాప్ పాటలు ఒకే ప్రవాహంలా మిక్స్‌గా ప్లే అవుతాయి, ప్రతి పేజీ బీట్‌కు తగ్గట్టు కదులుతుంది. హోమ్‌లోని కార్డ్ నుండి తెరవండి.</string>
     <string name="whats_new_year_video_title">మీ సంవత్సరం <annotation type="accent">వీడియోగా</annotation></string>
     <string name="whats_new_year_video_desc">మీ టాప్ ఐదు పాటల 30 సెకన్లు, అసలు శబ్దం మరియు సాహిత్యంతో. శుభాకాంక్షల కార్డ్ నుండి షేర్ చేయండి.</string>
-    <string name="whats_new_together_page_title">కొత్త <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">కొత్త <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">ఒకే స్విచ్‌తో హోస్ట్ చేయండి లేదా చేరండి, కోడ్ లేదా లింక్ పేస్ట్ చేయండి, ఎవరు వింటున్నారో ఒక్క చూపులో చూడండి.</string>
     <string name="whats_new_languages_title"><annotation type="accent">మరో 18 భాషలు</annotation></string>
     <string name="whats_new_languages_desc">ప్రతి స్క్రీన్ ఇప్పుడు స్వీడిష్, ఫిన్నిష్, నార్వేజియన్, తమిళం, తెలుగు, మలయాళం, పంజాబీ, పర్షియన్, మలయ్ మరియు మరిన్ని భాషల్లో.</string>
@@ -1437,7 +1437,7 @@
     <string name="whats_new_core_equalizer_desc">ప్రతి బ్యాండ్‌ను లాగండి, ప్రీసెట్ ఎంచుకోండి, లేదా మీ హెడ్‌ఫోన్‌ల కోసం AutoEQ ప్రొఫైల్ దిగుమతి చేయండి.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">స్లీప్ టైమర్</annotation> మీ కోసం సంగీతాన్ని ఆపుతుంది</string>
     <string name="whats_new_core_sleep_timer_desc">ప్లేయర్‌లో చంద్రుడిపై ట్యాప్ చేసి నిమిషాలు ఎంచుకోండి, లేదా పాట ముగింపులో ఆపండి.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> స్నేహితులతో సింక్‌లో ప్లే చేస్తుంది</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> స్నేహితులతో సింక్‌లో ప్లే చేస్తుంది</string>
     <string name="whats_new_core_together_desc">రూమ్ కోడ్ షేర్ చేయండి, అందరూ అదే పాటను అదే క్షణంలో వింటారు.</string>
     <string name="whats_new_core_recognition_title">మీ చుట్టూ ప్లే అవుతున్న పాటను <annotation type="accent">గుర్తించండి</annotation></string>
     <string name="whats_new_core_recognition_desc">సెర్చ్ బార్‌లోని సౌండ్ వేవ్‌పై ట్యాప్ చేయండి, Rymusix పాట పేరు చెబుతుంది.</string>

@@ -21,7 +21,7 @@ if (localPropertiesFile.exists()) {
 }
 
 // Stable package identity retained so existing installs can update in place.
-val baseApplicationId = "com.rymusix.music"
+val baseApplicationId = "com.blazify.music"
 val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("BLAZIFY_APPLICATION_ID"))?.takeIf { it.isNotBlank() }
 val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("BLAZIFY_APP_NAME"))?.takeIf { it.isNotBlank() }
 val debugKeystorePathOverride = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH"))?.takeIf { it.isNotBlank() }
@@ -103,7 +103,7 @@ abstract class GenerateProtoTask : DefaultTask() {
 
 android {
     namespace = "com.rymusix.music"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = applicationIdOverride ?: baseApplicationId

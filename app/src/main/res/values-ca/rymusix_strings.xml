@@ -324,7 +324,7 @@
     <string name="crop_album_art_desc">Retalla les miniatures dels vídeos per forçar una relació d\'aspecte quadrada</string>
     <string name="skip_silence_instant_desc">Omet les parts silencioses de les cançons en comptes d\'avançar-les ràpidament</string>
     <string name="keep_screen_on_when_player_is_expanded">Amb reproductor expandit, mantén la pantalla encesa</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL del servidor</string>
     <string name="listen_together_username">Nom d\'usuari</string>
     <string name="listen_together_connected">Connectat</string>
@@ -346,13 +346,13 @@
     <string name="listen_together_logs">Registres de connexió</string>
     <string name="listen_together_no_logs">Encara no hi ha registres</string>
     <string name="listen_together_description">Escolta música alhora amb els teus amics. Crea una sala per a ser l\'amfitrió o uneix-te a una sala existent amb un codi.</string>
-    <string name="listen_together_background_disconnect_note">Nota: quan estàs connectat però no ets en cap sala, Blaze Together es desconnecta després de 30 minuts en segon pla per estalviar bateria</string>
-    <string name="listen_together_not_configured">Blaze Together no està configurat. Per favor configura la URL del servidor en Configuració → Integracions → Blaze Together.</string>
+    <string name="listen_together_background_disconnect_note">Nota: quan estàs connectat però no ets en cap sala, Rymusix Together es desconnecta després de 30 minuts en segon pla per estalviar bateria</string>
+    <string name="listen_together_not_configured">Rymusix Together no està configurat. Per favor configura la URL del servidor en Configuració → Integracions → Rymusix Together.</string>
     <string name="listen_together_suggestion_received">%1$s ha demanat %2$s</string>
     <string name="listen_together_suggestion_sent">Petició enviada a l\'amfitrió!</string>
     <string name="listen_together_join_request_notification">%1$s es vol unir a la sala</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notificacions per a esdeveniments d\'Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Notificacions per a esdeveniments d\'Rymusix Together</string>
     <string name="listen_together_room_created">Sala creada: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">No pot editar el nom d\'usuari estant a una sala</string>
     <string name="waiting_for_approval">Esperant l\'aprovació de l\'amfitrió</string>
@@ -398,7 +398,7 @@
     <string name="tap_to_play">Prem per obrir Rymusix</string>
     <string name="widget_music_player">Reproductor de música</string>
     <string name="widget_turntable">Tocadiscs</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="listen_together_choose_server">Escollir servidor</string>
     <string name="listen_together_custom_server">Servidor personalitzat</string>
     <string name="listen_together_use_custom_server">Utilitzar un servidor personalitzat</string>
@@ -479,8 +479,8 @@
     <string name="crossfade_beta_message">El transicionat suau es una nova funcionalitat que pot presentar errors. Si trobes cap problema, per favor, informa\'ns.\n\nAquesta funcionalitat deshabilita la descarrega d\'àudio a causa de limitacions tècniques.</string>
     <string name="audio_offload_disabled_by_crossfade">Deshabilitat per que el transicionat suau està actiu</string>
     <string name="hide_youtube_shorts">Amaga Youtube Shorts</string>
-    <string name="listen_together_in_top_bar">Blaze Together a la barra superior</string>
-    <string name="listen_together_in_top_bar_desc">Mostra l\'opció d\'Blaze Together a la barra superior de l\'aplicació en lloc de a la barra de navegació</string>
+    <string name="listen_together_in_top_bar">Rymusix Together a la barra superior</string>
+    <string name="listen_together_in_top_bar_desc">Mostra l\'opció d\'Rymusix Together a la barra superior de l\'aplicació en lloc de a la barra de navegació</string>
     <string name="ai_translation_literal_desc">Tradueix el significat a l\'idioma objectiu</string>
     <string name="ai_translation_transcribed_desc">Canvia la pronuncia a la llengua objectiu</string>
     <string name="ai_provider_help">Obtín Claus d\'API</string>
@@ -961,7 +961,7 @@
     <string name="your_daily_discover">El teu descobriment diari</string>
     <string name="error_age_restricted">Aquesta cançó té restricció d\'edat i Rymusix encara no pot reproduir cançons amb restricció d\'edat.</string>
     <string name="error_job_cancelled">El vídeo no està disponible per reproduir. Torna-ho a provar o passa a la cançó següent.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">Aquest servidor encara no permet que Rymusix creï sales. Encara pots unir-te a una sala creada per algú altre.</string>
     <string name="copy_all_lyrics">Copia tota la lletra</string>
     <string name="change">Canvia</string>
@@ -1007,7 +1007,7 @@
     <string name="ai_system_prompt_placeholder">Fes servir {lineCount} com a marcador per al nombre de línies a traduir</string>
     <string name="ai_system_prompt_default">Per defecte</string>
     <string name="ai_system_prompt_reset">Restableix el valor per defecte</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Escalat en horitzontal</string>
     <string name="enable_landscape_scaling_desc">Escala la interfície en mode horitzontal per a pantalles grans</string>
     <string name="dynamic_theme">Tema dinàmic</string>
@@ -1221,7 +1221,7 @@
     <string name="edit_tags_reset">Fes servir les etiquetes del fitxer</string>
     <string name="edit_tags_note">Només es mostra a Rymusix. El fitxer no es modifica, així que les altres aplicacions continuen veient-ne les etiquetes originals.</string>
     <string name="local_music_permission">Rymusix necessita permís per llegir fitxers d\'àudio</string>
-    <string name="blaze_greeting_default_name">Melòman</string>
+    <string name="rymusix_greeting_default_name">Melòman</string>
     <string name="star_on_github">Posa una estrella a Rymusix a GitHub</string>
     <string name="star_prompt_title">T\'agrada Rymusix?</string>
     <string name="star_prompt_yes">Posa-hi una estrella</string>
@@ -1238,7 +1238,7 @@
     <string name="stop_downloading_confirm">Atura</string>
     <string name="keep_downloading">Continua baixant</string>
     <string name="removed_song_from_queue">S\'ha tret «%s» de la cua</string>
-    <string name="hint_together_settings">Sincronització i configuració de sales de Blaze Together</string>
+    <string name="hint_together_settings">Sincronització i configuració de sales de Rymusix Together</string>
     <string name="guest">Convidat</string>
     <string name="manage_account">Gestiona el teu compte</string>
     <string name="tap_to_sign_in">Toca per iniciar la sessió</string>
@@ -1431,7 +1431,7 @@
     <string name="whats_new_wrapped_desc">Les teves cançons preferides sonen com una sola mescla fluida i cada pàgina es mou al ritme. Obre-la des de la targeta de l\'Inici.</string>
     <string name="whats_new_year_video_title">El teu any <annotation type="accent">en vídeo</annotation></string>
     <string name="whats_new_year_video_desc">30 segons de les teves cinc preferides amb el so i la lletra reals. Comparteix-lo des de la targeta de salutació.</string>
-    <string name="whats_new_together_page_title">Un nou <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Un nou <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Organitza o uneix-te amb un sol interruptor, enganxa un codi o un enllaç i mira d\'un cop d\'ull qui escolta.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 idiomes més</annotation></string>
     <string name="whats_new_languages_desc">Totes les pantalles ara en suec, finès, noruec, tàmil, telugu, malaiàlam, panjabi, persa, malai i més.</string>
@@ -1463,7 +1463,7 @@
     <string name="whats_new_core_equalizer_desc">Arrossega cada banda, tria un predefinit o importa un perfil d\'AutoEQ per als teus auriculars.</string>
     <string name="whats_new_core_sleep_timer_title">El <annotation type="accent">temporitzador</annotation> atura la música per tu</string>
     <string name="whats_new_core_sleep_timer_desc">Toca la lluna al reproductor i tria els minuts, o atura en acabar la cançó.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> sona sincronitzat amb els amics</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> sona sincronitzat amb els amics</string>
     <string name="whats_new_core_together_desc">Comparteix un codi de sala i tothom sent la mateixa cançó al mateix moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Reconeix</annotation> la cançó que sona al teu voltant</string>
     <string name="whats_new_core_recognition_desc">Toca l\'ona de so de la barra de cerca i Rymusix et diu el nom de la cançó.</string>

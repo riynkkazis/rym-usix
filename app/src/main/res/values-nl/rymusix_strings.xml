@@ -706,9 +706,9 @@
     <string name="widget_recognizer_channel_name">Muziekherkenning</string>
     <string name="widget_recognizer_channel_desc">Toont een melding terwijl de widget een nummer herkent</string>
     <string name="widget_recognizer_notification_text">Audio opnemen om het nummer te herkennen…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Server-URL</string>
     <string name="listen_together_choose_server">Server kiezen</string>
     <string name="listen_together_custom_server">Eigen server</string>
@@ -739,16 +739,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Keur nummersuggesties van gasten automatisch goed en zet ze in de wachtrij</string>
     <string name="listen_together_sync_volume">Volume van host synchroniseren</string>
     <string name="listen_together_sync_volume_desc">Gasten krijgen hetzelfde volume als de host</string>
-    <string name="listen_together_in_top_bar">Blaze Together in bovenbalk</string>
-    <string name="listen_together_in_top_bar_desc">Toon Blaze Together in de bovenbalk in plaats van in de navigatiebalk</string>
+    <string name="listen_together_in_top_bar">Rymusix Together in bovenbalk</string>
+    <string name="listen_together_in_top_bar_desc">Toon Rymusix Together in de bovenbalk in plaats van in de navigatiebalk</string>
     <string name="listen_together_description">Luister in realtime samen met je vrienden naar muziek. Maak een kamer om te hosten, of ga met een code een bestaande kamer binnen</string>
-    <string name="listen_together_background_disconnect_note">LET OP: als je verbonden bent maar niet in een kamer zit, verbreekt Blaze Together na 30 minuten op de achtergrond de verbinding om batterij te sparen</string>
-    <string name="listen_together_not_configured">Blaze Together is niet ingesteld. Stel de server-URL in via: Blaze Together &gt; Instellingen &gt; Server-URL</string>
+    <string name="listen_together_background_disconnect_note">LET OP: als je verbonden bent maar niet in een kamer zit, verbreekt Rymusix Together na 30 minuten op de achtergrond de verbinding om batterij te sparen</string>
+    <string name="listen_together_not_configured">Rymusix Together is niet ingesteld. Stel de server-URL in via: Rymusix Together &gt; Instellingen &gt; Server-URL</string>
     <string name="listen_together_suggestion_received">%1$s stelde %2$s voor</string>
     <string name="listen_together_suggestion_sent">Suggestie naar host verzonden!</string>
     <string name="listen_together_join_request_notification">%1$s wil de kamer binnenkomen</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Meldingen over Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Meldingen over Rymusix Together</string>
     <string name="listen_together_room_created">Kamer gemaakt: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Je kunt je gebruikersnaam niet wijzigen terwijl je in een kamer zit</string>
     <string name="waiting_for_approval">Wachten op goedkeuring van de host…</string>
@@ -849,7 +849,7 @@
     <string name="crash_close">Sluiten</string>
     <string name="crash_no_log">Geen crashlogboek beschikbaar</string>
     <string name="palette_dynamic">Dynamisch</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Karmijn</string>
     <string name="palette_rose">Roze</string>
     <string name="palette_purple">Paars</string>
@@ -1189,7 +1189,7 @@
     <string name="edit_tags_reset">Tags van bestand gebruiken</string>
     <string name="edit_tags_note">Alleen zichtbaar in Rymusix. Het bestand zelf blijft ongewijzigd, dus andere apps zien nog de oorspronkelijke tags.</string>
     <string name="local_music_permission">Rymusix heeft toestemming nodig om audiobestanden te lezen</string>
-    <string name="blaze_greeting_default_name">Muziekliefhebber</string>
+    <string name="rymusix_greeting_default_name">Muziekliefhebber</string>
     <string name="star_on_github">Geef Rymusix een ster op GitHub</string>
     <string name="star_prompt_title">Bevalt Rymusix?</string>
     <string name="star_prompt_yes">Ster geven</string>
@@ -1206,7 +1206,7 @@
     <string name="stop_downloading_confirm">Stoppen</string>
     <string name="keep_downloading">Doorgaan met downloaden</string>
     <string name="removed_song_from_queue">\"%s\" uit de wachtrij verwijderd</string>
-    <string name="hint_together_settings">Synchronisatie en kamerinstellingen van Blaze Together</string>
+    <string name="hint_together_settings">Synchronisatie en kamerinstellingen van Rymusix Together</string>
     <string name="guest">Gast</string>
     <string name="manage_account">Je account beheren</string>
     <string name="tap_to_sign_in">Tik om in te loggen</string>
@@ -1411,7 +1411,7 @@
     <string name="whats_new_wrapped_desc">Je topnummers spelen als één vloeiende mix en elke pagina beweegt op de beat. Open het via de kaart op Thuis.</string>
     <string name="whats_new_year_video_title">Jouw jaar <annotation type="accent">als video</annotation></string>
     <string name="whats_new_year_video_desc">30 seconden van je top vijf met hun echte geluid en tekst. Deel het via de begroetingskaart.</string>
-    <string name="whats_new_together_page_title">Een nieuw <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Een nieuw <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Host of doe mee met één schakelaar, plak een code of link en zie in één oogopslag wie er luistert.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 nieuwe talen</annotation></string>
     <string name="whats_new_languages_desc">Elk scherm nu in het Zweeds, Fins, Noors, Tamil, Telugu, Malayalam, Punjabi, Perzisch, Maleis en meer.</string>
@@ -1445,7 +1445,7 @@
     <string name="whats_new_core_equalizer_desc">Sleep elke band, kies een voorinstelling of importeer een AutoEQ-profiel voor je koptelefoon.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Slaaptimer</annotation> stopt de muziek voor je</string>
     <string name="whats_new_core_sleep_timer_desc">Tik op de maan in de speler en kies de minuten, of stop aan het eind van het nummer.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> speelt synchroon met vrienden</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> speelt synchroon met vrienden</string>
     <string name="whats_new_core_together_desc">Deel een kamercode en iedereen hoort hetzelfde nummer op hetzelfde moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Herken</annotation> het nummer dat om je heen speelt</string>
     <string name="whats_new_core_recognition_desc">Tik op de geluidsgolf in de zoekbalk en Rymusix noemt het nummer.</string>

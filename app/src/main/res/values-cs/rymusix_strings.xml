@@ -328,7 +328,7 @@
     <string name="crop_album_art">Oříznout obal alba</string>
     <string name="crop_album_art_desc">Vynutit čtvercový poměr stran oříznutím miniatur videí</string>
     <string name="keep_screen_on_when_player_is_expanded">Ponechat zapnutou obrazovku při zvětšeném přehrávači</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Adresa serveru</string>
     <string name="listen_together_username">Uživatelské jméno</string>
     <string name="listen_together_connected">Připojeno</string>
@@ -340,7 +340,7 @@
     <string name="listen_together_join_room">Připojit se k místnosti</string>
     <string name="listen_together_room_code">Kód místnosti</string>
     <string name="listen_together_join_requests">Žádosti o připojení</string>
-    <string name="listen_together_background_disconnect_note">UPOZORNĚNÍ: Když nejste připojeni do místnosti, služba Blaze Together se automaticky odpojí po 30 minutách na pozadí pro ušetření baterie</string>
+    <string name="listen_together_background_disconnect_note">UPOZORNĚNÍ: Když nejste připojeni do místnosti, služba Rymusix Together se automaticky odpojí po 30 minutách na pozadí pro ušetření baterie</string>
     <string name="listen_together_join_request_notification">%1$s se chce připojit do místnosti</string>
     <string name="listen_together_room_created">Místnost vytvořena: %s</string>
     <string name="invalid_room_code">Neplatný kód místnosti</string>
@@ -356,8 +356,8 @@
     <string name="disconnect">Odpojit se</string>
     <string name="create">Vytvořit</string>
     <string name="listen_together_reconnecting">Obnovuji spojení…</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Oznámení pro události funkce Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Oznámení pro události funkce Rymusix Together</string>
     <string name="listen_together_cannot_edit_username_in_room">Uživatelské jméno nelze změnit, když jste v místnosti</string>
     <string name="join">Připojit se</string>
     <string name="approve">Schválit</string>
@@ -384,7 +384,7 @@
     <string name="listen_together_logs">Logy připojení</string>
     <string name="listen_together_no_logs">Zatím žádné logy</string>
     <string name="listen_together_description">Poslouchejte hudbu s přáteli v reálném čase. Vytvořte místnost pro její hostování nebo se připojte k existující místnosti pomocí kódu</string>
-    <string name="listen_together_not_configured">Blaze Together není nastaven. Nastavte prosím adresu serveru v: Blaze Together &gt; Nastavení &gt; Adresa serveru</string>
+    <string name="listen_together_not_configured">Rymusix Together není nastaven. Nastavte prosím adresu serveru v: Rymusix Together &gt; Nastavení &gt; Adresa serveru</string>
     <string name="suggest_to_host">Navrhnout hostiteli</string>
     <string name="host_label">Hostitel</string>
     <string name="resync">Znovu synchronizovat</string>
@@ -470,7 +470,7 @@
     <string name="ai_lyrics_translation">AI překlad textů</string>
     <string name="ai_error_translation_failed">Překlad selhal</string>
     <string name="map_csv_columns">Namapovat sloupce CSV</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="ai_error_no_lyrics">Žádné texty k překladu</string>
     <string name="ai_lyrics_translated">Texty přeloženy</string>
     <string name="column_label">Sloupec %d</string>
@@ -505,8 +505,8 @@
     <string name="crossfade_beta_message">Prolnutí je nová funkce, ve které se mohou vyskytnout chyby. Pokud na nějaké narazíte, prosíme nahlaste je.\n\nUPOZORNĚNÍ: Tato funkce zakáže offload zvuku z důvodu technických omezení</string>
     <string name="audio_offload_disabled_by_crossfade">Zakázáno z důvodu aktivního prolínání</string>
     <string name="hide_youtube_shorts">Skrýt YouTube Shorts</string>
-    <string name="listen_together_in_top_bar">Blaze Together v horní liště</string>
-    <string name="listen_together_in_top_bar_desc">Zobrazit Blaze Together v horní liště namísto navigační lišty</string>
+    <string name="listen_together_in_top_bar">Rymusix Together v horní liště</string>
+    <string name="listen_together_in_top_bar_desc">Zobrazit Rymusix Together v horní liště namísto navigační lišty</string>
     <string name="player_background_solid">Jednolité</string>
     <string name="prevent_duplicate_tracks_in_queue">Zabránit duplikovaným skladbám ve frontě</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Při přidávání skladby, která se již ve frontě nachází, bude přesunuta z její předchozí pozice namísto jejího opětovného přidání</string>
@@ -1073,12 +1073,12 @@
     <string name="listen_together_song_hint">Přehrávat synchronně s přáteli v místnosti</string>
     <string name="error_age_restricted">Tato skladba má věkové omezení a Rymusix zatím neumí přehrávat skladby s věkovým omezením.</string>
     <string name="error_job_cancelled">Video nelze přehrát. Zkuste to znovu nebo přeskočte na další skladbu.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">Tento server zatím Rymusix nedovoluje zakládat místnosti. Stále se ale můžete připojit k místnosti, kterou vytvořil někdo jiný.</string>
     <string name="copy_details">Kopírovat podrobnosti</string>
     <string name="add_to_playlist_top">Přidávat nové skladby na začátek playlistů</string>
     <string name="add_to_playlist_top_desc">Vypněte, chcete-li je přidávat na konec</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Škálování na šířku</string>
     <string name="enable_landscape_scaling_desc">Škálovat rozhraní v režimu na šířku pro větší obrazovky</string>
     <string name="dynamic_theme">Dynamický motiv</string>
@@ -1207,7 +1207,7 @@
     <string name="edit_tags_reset">Použít štítky souboru</string>
     <string name="edit_tags_note">Zobrazuje se jen v Rymusix. Samotný soubor zůstane beze změny, takže ostatní aplikace dál vidí jeho původní štítky.</string>
     <string name="local_music_permission">Rymusix potřebuje oprávnění ke čtení zvukových souborů</string>
-    <string name="blaze_greeting_default_name">Milovník hudby</string>
+    <string name="rymusix_greeting_default_name">Milovník hudby</string>
     <string name="star_on_github">Dát Rymusix hvězdičku na GitHubu</string>
     <string name="star_prompt_title">Jak se vám s Rymusix daří?</string>
     <string name="star_prompt_yes">Dát hvězdičku</string>
@@ -1224,7 +1224,7 @@
     <string name="stop_downloading_confirm">Zastavit</string>
     <string name="keep_downloading">Pokračovat ve stahování</string>
     <string name="removed_song_from_queue">Skladba „%s“ byla odebrána z fronty</string>
-    <string name="hint_together_settings">Synchronizace Blaze Together a nastavení místnosti</string>
+    <string name="hint_together_settings">Synchronizace Rymusix Together a nastavení místnosti</string>
     <string name="guest">Host</string>
     <string name="manage_account">Spravovat účet</string>
     <string name="tap_to_sign_in">Klepnutím se přihlásíte</string>
@@ -1435,7 +1435,7 @@
     <string name="whats_new_wrapped_desc">Vaše nejoblíbenější skladby hrají jako jeden plynulý mix a každá stránka se hýbe do rytmu. Otevřete ho z karty na Domů.</string>
     <string name="whats_new_year_video_title">Váš rok <annotation type="accent">jako video</annotation></string>
     <string name="whats_new_year_video_desc">30 sekund z vaší top pětky s jejich skutečným zvukem a textem. Sdílejte ho z uvítací karty.</string>
-    <string name="whats_new_together_page_title">Nový <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Nový <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Hostujte nebo se připojte jedním přepínačem, vložte kód nebo odkaz a hned uvidíte, kdo poslouchá.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 dalších jazyků</annotation></string>
     <string name="whats_new_languages_desc">Každá obrazovka nově ve švédštině, finštině, norštině, tamilštině, telugštině, malajálamštině, paňdžábštině, perštině, malajštině a dalších.</string>
@@ -1469,7 +1469,7 @@
     <string name="whats_new_core_equalizer_desc">Posouvejte jednotlivá pásma, vyberte předvolbu nebo importujte profil AutoEQ pro svá sluchátka.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Časovač spánku</annotation> za vás zastaví hudbu</string>
     <string name="whats_new_core_sleep_timer_desc">Klepněte v přehrávači na měsíc a vyberte minuty, nebo zastavte na konci skladby.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> hraje synchronně s přáteli</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> hraje synchronně s přáteli</string>
     <string name="whats_new_core_together_desc">Sdílejte kód místnosti a všichni uslyší stejnou skladbu ve stejnou chvíli.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Rozpoznejte</annotation> skladbu, která hraje kolem vás</string>
     <string name="whats_new_core_recognition_desc">Klepněte na zvukovou vlnu ve vyhledávací liště a Rymusix skladbu pojmenuje.</string>

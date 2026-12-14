@@ -636,8 +636,8 @@
     <string name="widget_recognizer_channel_name">Zene felismerés</string>
     <string name="widget_recognizer_channel_desc">Értesítés a widget-ből indított zenefelismerés közben</string>
     <string name="widget_recognizer_notification_text">Hang rögzítése a zenefelismeréshez…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Szerver URL</string>
     <string name="listen_together_choose_server">Szerver választása</string>
     <string name="listen_together_custom_server">Egyedi szerver</string>
@@ -667,16 +667,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">A vendégek által javasolt dalok automatikus elfogadása és a lejátszási listába rakása</string>
     <string name="listen_together_sync_volume">Host hangerő szinkronizálása</string>
     <string name="listen_together_sync_volume_desc">A vendégek a host hangerejét követik</string>
-    <string name="listen_together_in_top_bar">Blaze Together a felső sávban</string>
-    <string name="listen_together_in_top_bar_desc">A Blaze Togethert a felső sávban jelenítse meg a navigációs sáv helyett</string>
+    <string name="listen_together_in_top_bar">Rymusix Together a felső sávban</string>
+    <string name="listen_together_in_top_bar_desc">A Rymusix Togethert a felső sávban jelenítse meg a navigációs sáv helyett</string>
     <string name="listen_together_description">Hallgasson zenét közösen barátaival valós időben. Hozzon létre egy szobát, vagy csatlakozzon máséba egy kóddal</string>
-    <string name="listen_together_background_disconnect_note">MEGJEGYZÉS: Ha csatlakozott, de még nincs a szobában, a Blaze Together lekapcsolódik 30 percet követően az akkumulátor kímélése érdekében</string>
-    <string name="listen_together_not_configured">A Blaze Together nincs beállítva. Kérem állítsa be a szerver URL-t a Blaze Together &gt; Beállítások &gt; Szerver URL menüben</string>
+    <string name="listen_together_background_disconnect_note">MEGJEGYZÉS: Ha csatlakozott, de még nincs a szobában, a Rymusix Together lekapcsolódik 30 percet követően az akkumulátor kímélése érdekében</string>
+    <string name="listen_together_not_configured">A Rymusix Together nincs beállítva. Kérem állítsa be a szerver URL-t a Rymusix Together &gt; Beállítások &gt; Szerver URL menüben</string>
     <string name="listen_together_suggestion_received">%1$s a(z) %2$s dalt kérte</string>
     <string name="listen_together_suggestion_sent">Javaslat elküldve a Host-nak!</string>
     <string name="listen_together_join_request_notification">%1$s szeretne csatlakozni a szobához</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Értesítések a \"Blaze Together\" eseményekhez</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Értesítések a \"Rymusix Together\" eseményekhez</string>
     <string name="listen_together_room_created">%s szoba létrehozva</string>
     <string name="listen_together_cannot_edit_username_in_room">A felhasználónév nem szerkeszthető, amíg egy szobában tartózkodik</string>
     <string name="waiting_for_approval">A Host jóváhagyására vár…</string>
@@ -1009,12 +1009,12 @@
     <string name="listen_together_song_hint">Lejátszás a barátokkal egy szobában, összehangolva</string>
     <string name="error_age_restricted">Ez a dal korhatáros, és a Rymusix egyelőre nem tud korhatáros dalokat lejátszani.</string>
     <string name="error_job_cancelled">A videó nem játszható le. Próbáld újra, vagy ugorj a következő dalra.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">Ez a szerver még nem engedi, hogy a Rymusix szobát hozzon létre. Más által létrehozott szobához viszont csatlakozhatsz.</string>
     <string name="copy_details">Részletek másolása</string>
     <string name="add_to_playlist_top">Új dalok hozzáadása a lejátszási listák elejére</string>
     <string name="add_to_playlist_top_desc">Kapcsold ki, ha inkább a végére kerüljenek</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Fekvő méretezés</string>
     <string name="enable_landscape_scaling_desc">A felület méretezése fekvő módban nagyobb képernyőkhöz</string>
     <string name="dynamic_theme">Dinamikus téma</string>
@@ -1189,7 +1189,7 @@
     <string name="edit_tags_reset">Fájlcímkék használata</string>
     <string name="edit_tags_note">Csak a Rymusixban jelenik meg. Maga a fájl változatlan marad, így más alkalmazások továbbra is az eredeti címkéit látják.</string>
     <string name="local_music_permission">A Rymusixnak engedély kell a hangfájlok olvasásához</string>
-    <string name="blaze_greeting_default_name">Zenerajongó</string>
+    <string name="rymusix_greeting_default_name">Zenerajongó</string>
     <string name="star_on_github">Adj csillagot a Rymusixnak a GitHubon</string>
     <string name="star_prompt_title">Tetszik a Rymusix?</string>
     <string name="star_prompt_yes">Csillagot adok</string>
@@ -1206,7 +1206,7 @@
     <string name="stop_downloading_confirm">Leállítás</string>
     <string name="keep_downloading">Letöltés folytatása</string>
     <string name="removed_song_from_queue">„%s” eltávolítva a lejátszási sorból</string>
-    <string name="hint_together_settings">Blaze Together szinkronizálás és szobabeállítások</string>
+    <string name="hint_together_settings">Rymusix Together szinkronizálás és szobabeállítások</string>
     <string name="guest">Vendég</string>
     <string name="manage_account">Fiók kezelése</string>
     <string name="tap_to_sign_in">Koppints a bejelentkezéshez</string>
@@ -1411,7 +1411,7 @@
     <string name="whats_new_wrapped_desc">A kedvenc dalaid egyetlen folyamatos mixként szólnak, és minden oldal a ritmusra mozog. A Kezdőlap kártyájáról nyithatod meg.</string>
     <string name="whats_new_year_video_title">Az éved <annotation type="accent">videóban</annotation></string>
     <string name="whats_new_year_video_desc">30 másodperc a top ötödből, valódi hanggal és dalszöveggel. Oszd meg az üdvözlőkártyáról.</string>
-    <string name="whats_new_together_page_title">Új <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Új <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Egy kapcsolóval lehetsz házigazda vagy csatlakozhatsz, beilleszthetsz kódot vagy linket, és egy pillantással látod, ki hallgatja.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 új nyelv</annotation></string>
     <string name="whats_new_languages_desc">Minden képernyő már svédül, finnül, norvégul, tamilul, teluguul, malajálamul, pandzsábiul, perzsául, malájul és más nyelveken is.</string>
@@ -1445,7 +1445,7 @@
     <string name="whats_new_core_equalizer_desc">Húzd az egyes sávokat, válassz előbeállítást, vagy importálj AutoEQ profilt a fejhallgatódhoz.</string>
     <string name="whats_new_core_sleep_timer_title">Az <annotation type="accent">alvásidőzítő</annotation> leállítja helyetted a zenét</string>
     <string name="whats_new_core_sleep_timer_desc">Koppints a holdra a lejátszóban, és válaszd ki a perceket, vagy állítsd le a dal végén.</string>
-    <string name="whats_new_core_together_title">A <annotation type="accent">Blaze Together</annotation> szinkronban játszik a barátaiddal</string>
+    <string name="whats_new_core_together_title">A <annotation type="accent">Rymusix Together</annotation> szinkronban játszik a barátaiddal</string>
     <string name="whats_new_core_together_desc">Oszd meg a szoba kódját, és mindenki ugyanazt a dalt hallja ugyanabban a pillanatban.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Ismerd fel</annotation> a körülötted szóló dalt</string>
     <string name="whats_new_core_recognition_desc">Koppints a hanghullámra a keresősávban, és a Rymusix megmondja, mi a dal.</string>

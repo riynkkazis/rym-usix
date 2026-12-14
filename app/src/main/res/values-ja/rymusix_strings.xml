@@ -232,7 +232,7 @@
     <string name="equalizer_desc">オーディオイコライザーを調整します</string>
     <string name="enable_dynamic_icon">動的アイコン</string>
     <string name="pure_black_mini_player">ピュアブラックのミニプレーヤー</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="play_pause">再生/停止</string>
     <string name="wrapped_intro_title">RYMUSIX</string>
     <string name="apple_music_style">Apple Music</string>
@@ -271,7 +271,7 @@
     <string name="mute">ミュート</string>
     <string name="unmute">ミュート解除</string>
     <string name="listen_together_view_logs">ログ</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
     <string name="invalid_room_code">無効なルームコードです</string>
     <string name="room_code">ルームコード</string>
     <string name="leave_room">ルームから退出</string>
@@ -340,8 +340,8 @@
     <string name="widget_description">再生コントロール付きのウィジェット</string>
     <string name="turntable_widget_description">再生と高評価の操作ができる円形のウィジェット</string>
     <string name="listen_together_create_room_desc">ルームを作成し、コードを友達と共有します</string>
-    <string name="listen_together_description">友達とリアルタイムで音楽をBlaze Togetherことができます。ルームを作成してホストするか、コードを使って既存のルームに参加できます</string>
-    <string name="listen_together_background_disconnect_note">接続中でもルームに参加していない場合は、バッテリー節約のため、バックグラウンドで30分後にBlaze Togetherが切断されます</string>
+    <string name="listen_together_description">友達とリアルタイムで音楽をRymusix Togetherことができます。ルームを作成してホストするか、コードを使って既存のルームに参加できます</string>
+    <string name="listen_together_background_disconnect_note">接続中でもルームに参加していない場合は、バッテリー節約のため、バックグラウンドで30分後にRymusix Togetherが切断されます</string>
     <string name="join_request_denied">参加リクエストが拒否されました</string>
     <string name="join_existing_room">既存のルームに参加</string>
     <string name="creating_room">ルームを作成中…</string>
@@ -407,14 +407,14 @@
     <string name="listen_together_auto_approval_joins_desc">参加リクエストを手動で確認せず、自動的に承認します</string>
     <string name="listen_together_sync_volume">ホストの音量と同期</string>
     <string name="cd_palette_item">%1$sパレット</string>
-    <string name="listen_together_not_configured">Blaze Togetherが設定されていません。Blaze Together → 設定 → サーバーURLでURLを設定してください</string>
+    <string name="listen_together_not_configured">Rymusix Togetherが設定されていません。Rymusix Together → 設定 → サーバーURLでURLを設定してください</string>
     <string name="listen_together_join_request_notification">%1$sがルームへの参加を希望しています</string>
     <string name="kick_user_desc">このユーザーをセッションから削除します</string>
     <string name="listen_together_blocked_users_count">%d人ブロックしています</string>
     <string name="transfer_ownership">所有権を譲渡</string>
     <string name="listen_together_cannot_edit_username_in_room">ルームに参加中はユーザー名を変更できません</string>
     <string name="clear">削除</string>
-    <string name="listen_together_notification_channel_desc">Blaze Togetherのイベント通知</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Togetherのイベント通知</string>
     <string name="joining_room">ルーム %sに参加中…</string>
     <string name="crash_description">予期しないエラーが発生しました。問題の解決に役立てるため、クラッシュレポートを共有してください</string>
     <string name="in_room">ルームに参加中</string>
@@ -448,7 +448,7 @@
     <string name="crossfade_gapless">曲間のない曲では無効にする</string>
     <string name="crossfade_gapless_desc">曲間のない曲ではクロスフェードしません</string>
     <string name="audio_offload_disabled_by_crossfade">クロスフェードを使用中はこの機能を使用できません</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="ai_lyrics_translation">AI歌詞翻訳</string>
     <string name="ai_translating_lyrics">歌詞を翻訳中…</string>
     <string name="ai_lyrics_translated">翻訳しました</string>
@@ -492,8 +492,8 @@
     <string name="recently_converted">最近変換した項目</string>
     <string name="column_label">列%d</string>
     <string name="hide_youtube_shorts">YouTubeショートを非表示</string>
-    <string name="listen_together_in_top_bar">トップバーにBlaze Togetherを表示</string>
-    <string name="listen_together_in_top_bar_desc">Blaze Togetherをナビゲーションバーから非表示にし、トップバーに表示します</string>
+    <string name="listen_together_in_top_bar">トップバーにRymusix Togetherを表示</string>
+    <string name="listen_together_in_top_bar_desc">Rymusix Togetherをナビゲーションバーから非表示にし、トップバーに表示します</string>
     <string name="prevent_duplicate_tracks_in_queue">キュー内の曲の重複を防止</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">すでにキューにある曲を追加すると、重複して追加せず、元の位置から移動します</string>
     <string name="ai_translation_literal_desc">意味を対象の言語に翻訳します</string>
@@ -928,11 +928,11 @@
     <string name="audio_track_playback_params_description">速度やピッチの変更にソフトウェア処理ではなく Android の AudioTrack を使います。極端なピッチでも安定します</string>
     <string name="error_age_restricted">この曲には年齢制限があり、Rymusix はまだ年齢制限のある曲を再生できません。</string>
     <string name="error_job_cancelled">この動画は再生できません。もう一度試すか、次の曲にスキップしてください。</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">詳細をコピー</string>
     <string name="add_to_playlist_top">新しい曲をプレイリストの先頭に追加</string>
     <string name="add_to_playlist_top_desc">オフにすると末尾に追加します</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">横向き時のスケーリング</string>
     <string name="enable_landscape_scaling_desc">大きな画面向けに横向きで UI を拡大縮小</string>
     <string name="dynamic_theme">ダイナミックテーマ</string>
@@ -1088,7 +1088,7 @@
     <string name="edit_tags_reset">ファイルのタグを使う</string>
     <string name="edit_tags_note">Rymusix の中だけの表示です。ファイル自体は変更されないので、ほかのアプリでは元のタグのままです。</string>
     <string name="local_music_permission">Rymusix には音声ファイルを読み込む権限が必要です</string>
-    <string name="blaze_greeting_default_name">音楽ファン</string>
+    <string name="rymusix_greeting_default_name">音楽ファン</string>
     <string name="star_on_github">GitHub で Rymusix にスターを付ける</string>
     <string name="star_prompt_title">Rymusix はいかがですか？</string>
     <string name="star_prompt_body">Rymusixは独立して保守され、広告やトラッキングなしで無料公開されています。GitHubのスターは、より多くの人にこのアプリを知ってもらう助けになります。</string>
@@ -1100,7 +1100,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">連携</string>
     <string name="hint_integrations">Discord Rich Presence、Last.fm の Scrobble</string>
-    <string name="hint_together_settings">Blaze Togetherの同期とルーム設定</string>
+    <string name="hint_together_settings">Rymusix Togetherの同期とルーム設定</string>
     <string name="guest">ゲスト</string>
     <string name="manage_account">アカウントを管理</string>
     <string name="tap_to_sign_in">タップしてログイン</string>
@@ -1407,7 +1407,7 @@
     <string name="whats_new_wrapped_desc">トップソングがひとつながりのミックスで流れ、各ページがビートに合わせて動きます。ホームのカードから開けます。</string>
     <string name="whats_new_year_video_title">あなたの一年を<annotation type="accent">動画</annotation>に</string>
     <string name="whats_new_year_video_desc">トップ5の30秒を、本物のサウンドと歌詞で。あいさつカードから共有できます。</string>
-    <string name="whats_new_together_page_title">新しい<annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">新しい<annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">スイッチひとつでホストまたは参加、コードやリンクを貼り付けて、誰が聴いているかがひと目でわかります。</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 の言語</annotation>を追加</string>
     <string name="whats_new_languages_desc">すべての画面がスウェーデン語、フィンランド語、ノルウェー語、タミル語、テルグ語、マラヤーラム語、パンジャブ語、ペルシア語、マレー語などに対応。</string>
@@ -1441,7 +1441,7 @@
     <string name="whats_new_core_equalizer_desc">各バンドをドラッグしたり、プリセットを選んだり、ヘッドホン用の AutoEQ プロファイルを読み込んだりできます。</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">スリープタイマー</annotation>で音楽を自動で停止</string>
     <string name="whats_new_core_sleep_timer_desc">プレーヤーの月アイコンをタップして分数を選ぶか、曲の終わりで停止します。</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> で友だちと同時に再生</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> で友だちと同時に再生</string>
     <string name="whats_new_core_together_desc">ルームコードを共有すれば、全員が同じ曲を同じ瞬間に聴けます。</string>
     <string name="whats_new_core_recognition_title">周りで流れている曲を<annotation type="accent">認識</annotation></string>
     <string name="whats_new_core_recognition_desc">検索バーの音の波をタップすると、Rymusix が曲名を教えてくれます。</string>

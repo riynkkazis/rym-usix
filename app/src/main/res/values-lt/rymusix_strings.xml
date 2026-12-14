@@ -681,9 +681,9 @@
     <string name="widget_recognizer_channel_name">Muzikos atpažinimas</string>
     <string name="widget_recognizer_channel_desc">Rodo pranešimą, kol valdiklis atpažįsta dainą</string>
     <string name="widget_recognizer_notification_text">Įrašomas garsas dainai atpažinti…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Serverio URL</string>
     <string name="listen_together_choose_server">Pasirinkti serverį</string>
     <string name="listen_together_custom_server">Pasirinktinis serveris</string>
@@ -714,16 +714,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Automatiškai patvirtinti svečių pasiūlytas dainas ir įtraukti jas į eilę</string>
     <string name="listen_together_sync_volume">Sinchronizuoti šeimininko garsumą</string>
     <string name="listen_together_sync_volume_desc">Svečių garsumas atitiks šeimininko garsumą</string>
-    <string name="listen_together_in_top_bar">Blaze Together viršutinėje juostoje</string>
-    <string name="listen_together_in_top_bar_desc">Rodyti Blaze Together viršutinėje programėlės juostoje vietoj navigacijos juostos</string>
+    <string name="listen_together_in_top_bar">Rymusix Together viršutinėje juostoje</string>
+    <string name="listen_together_in_top_bar_desc">Rodyti Rymusix Together viršutinėje programėlės juostoje vietoj navigacijos juostos</string>
     <string name="listen_together_description">Klausykitės muzikos su draugais realiuoju laiku. Sukurkite kambarį arba prisijunkite prie esamo naudodami kodą</string>
-    <string name="listen_together_background_disconnect_note">PASTABA: kai esate prisijungę, bet ne kambaryje, Blaze Together po 30 minučių fone atsijungia, kad taupytų akumuliatorių</string>
-    <string name="listen_together_not_configured">Blaze Together nenustatytas. Nustatykite serverio URL: Blaze Together &gt; Nustatymai &gt; Serverio URL</string>
+    <string name="listen_together_background_disconnect_note">PASTABA: kai esate prisijungę, bet ne kambaryje, Rymusix Together po 30 minučių fone atsijungia, kad taupytų akumuliatorių</string>
+    <string name="listen_together_not_configured">Rymusix Together nenustatytas. Nustatykite serverio URL: Rymusix Together &gt; Nustatymai &gt; Serverio URL</string>
     <string name="listen_together_suggestion_received">%1$s pasiūlė %2$s</string>
     <string name="listen_together_suggestion_sent">Pasiūlymas išsiųstas šeimininkui!</string>
     <string name="listen_together_join_request_notification">%1$s nori prisijungti prie kambario</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Pranešimai apie Blaze Together įvykius</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Pranešimai apie Rymusix Together įvykius</string>
     <string name="listen_together_room_created">Kambarys sukurtas: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Būdami kambaryje vartotojo vardo pakeisti negalite</string>
     <string name="waiting_for_approval">Laukiama šeimininko patvirtinimo…</string>
@@ -858,7 +858,7 @@
     <string name="crash_close">Uždaryti</string>
     <string name="crash_no_log">Strigties žurnalo nėra</string>
     <string name="palette_dynamic">Dinaminė</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Tamsiai raudona</string>
     <string name="palette_rose">Rožinė</string>
     <string name="palette_purple">Violetinė</string>
@@ -1215,7 +1215,7 @@
     <string name="edit_tags_reset">Naudoti failo žymes</string>
     <string name="edit_tags_note">Rodoma tik Rymusix. Pats failas nekeičiamas, todėl kitos programėlės mato pradines jo žymes.</string>
     <string name="local_music_permission">Rymusix reikia leidimo skaityti garso failus</string>
-    <string name="blaze_greeting_default_name">Muzikos mylėtojau</string>
+    <string name="rymusix_greeting_default_name">Muzikos mylėtojau</string>
     <string name="star_on_github">Pažymėkite Rymusix žvaigždute GitHub</string>
     <string name="star_prompt_title">Kaip sekasi su Rymusix?</string>
     <string name="star_prompt_yes">Pažymėti žvaigždute</string>
@@ -1232,7 +1232,7 @@
     <string name="stop_downloading_confirm">Sustabdyti</string>
     <string name="keep_downloading">Tęsti atsisiuntimą</string>
     <string name="removed_song_from_queue">„%s“ pašalinta iš eilės</string>
-    <string name="hint_together_settings">Blaze Together sinchronizavimo ir kambario nustatymai</string>
+    <string name="hint_together_settings">Rymusix Together sinchronizavimo ir kambario nustatymai</string>
     <string name="guest">Svečias</string>
     <string name="manage_account">Tvarkyti paskyrą</string>
     <string name="tap_to_sign_in">Palieskite, kad prisijungtumėte</string>
@@ -1425,7 +1425,7 @@
     <string name="whats_new_wrapped_desc">Jūsų mėgstamiausios dainos skamba kaip vienas sklandus miksas, o kiekvienas puslapis juda pagal ritmą. Atidarykite jį iš kortelės pradžios ekrane.</string>
     <string name="whats_new_year_video_title">Jūsų metai <annotation type="accent">vaizdo įraše</annotation></string>
     <string name="whats_new_year_video_desc">30 sekundžių iš jūsų penketuko su tikru garsu ir žodžiais. Pasidalykite juo iš pasveikinimo kortelės.</string>
-    <string name="whats_new_together_page_title">Naujas <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Naujas <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Būkite šeimininku arba prisijunkite vienu jungikliu, įklijuokite kodą ar nuorodą ir iš karto matykite, kas klausosi.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Dar 18 kalbų</annotation></string>
     <string name="whats_new_languages_desc">Kiekvienas ekranas dabar ir švedų, suomių, norvegų, tamilų, telugų, malajalių, pandžabų, persų, malajų bei kitomis kalbomis.</string>
@@ -1457,7 +1457,7 @@
     <string name="whats_new_core_equalizer_desc">Vilkite kiekvieną juostą, pasirinkite šabloną arba importuokite AutoEQ profilį savo ausinėms.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Miego laikmatis</annotation> sustabdo muziką už jus</string>
     <string name="whats_new_core_sleep_timer_desc">Grotuve palieskite mėnulį ir pasirinkite minutes arba sustabdymą dainos pabaigoje.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> groja sinchroniškai su draugais</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> groja sinchroniškai su draugais</string>
     <string name="whats_new_core_together_desc">Pasidalykite kambario kodu ir visi girdės tą pačią dainą tą pačią akimirką.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Atpažinkite</annotation> aplink grojančią dainą</string>
     <string name="whats_new_core_recognition_desc">Paieškos juostoje palieskite garso bangą ir Rymusix pasakys dainos pavadinimą.</string>

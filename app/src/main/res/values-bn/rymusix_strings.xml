@@ -366,8 +366,8 @@
     <string name="widget_recognizer_channel_name">সঙ্গীত শনাক্তকরণ</string>
     <string name="widget_recognizer_channel_desc">উইজেট থেকে গান শনাক্ত করার সময় একটি নোটিফিকেশন দেখায়</string>
     <string name="widget_recognizer_notification_text">গানটি শনাক্ত করার জন্য অডিও রেকর্ড করা হচ্ছে…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">সার্ভার ইউআরএল</string>
     <string name="listen_together_choose_server">সার্ভার নির্বাচন করুন</string>
     <string name="listen_together_custom_server">কাস্টম সার্ভার</string>
@@ -397,16 +397,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">অতিথিদের কাছ থেকে আসা গানের পরামর্শগুলো স্বয়ংক্রিয়ভাবে অনুমোদন করুন এবং সারিতে রাখুন</string>
     <string name="listen_together_sync_volume">হোস্ট ভলিউম সিঙ্ক করুন</string>
     <string name="listen_together_sync_volume_desc">অতিথিরা আয়োজকের ভলিউমের সাথে নিজেদের ভলিউম মেলাবেন</string>
-    <string name="listen_together_in_top_bar">Blaze Together টপ বারে রাখুন</string>
-    <string name="listen_together_in_top_bar_desc">নেভিগেশন বারের পরিবর্তে টপ অ্যাপ বারে Blaze Together দেখান</string>
+    <string name="listen_together_in_top_bar">Rymusix Together টপ বারে রাখুন</string>
+    <string name="listen_together_in_top_bar_desc">নেভিগেশন বারের পরিবর্তে টপ অ্যাপ বারে Rymusix Together দেখান</string>
     <string name="listen_together_description">আপনার বন্ধুদের সাথে রিয়েল টাইমে গান শুনুন। হোস্ট করার জন্য একটি রুম তৈরি করুন, অথবা একটি কোড ব্যবহার করে বিদ্যমান কোনো রুমে যোগ দিন</string>
-    <string name="listen_together_background_disconnect_note">দ্রষ্টব্য: আপনি সংযুক্ত থাকা অবস্থায় কোন রুমে যুক্ত না থাকলে, ব্যাটারি সাশ্রয়ের জন্য Blaze Together ৩০ মিনিট পর ব্যাকগ্রাউন্ডে সংযোগ বিচ্ছিন্ন করে দেয়</string>
-    <string name="listen_together_not_configured">Blaze Together সেট আপ করা নেই। অনুগ্রহ করে Blaze Together &gt; Settings &gt; Server URL-এ সার্ভার URL কনফিগার করুন</string>
+    <string name="listen_together_background_disconnect_note">দ্রষ্টব্য: আপনি সংযুক্ত থাকা অবস্থায় কোন রুমে যুক্ত না থাকলে, ব্যাটারি সাশ্রয়ের জন্য Rymusix Together ৩০ মিনিট পর ব্যাকগ্রাউন্ডে সংযোগ বিচ্ছিন্ন করে দেয়</string>
+    <string name="listen_together_not_configured">Rymusix Together সেট আপ করা নেই। অনুগ্রহ করে Rymusix Together &gt; Settings &gt; Server URL-এ সার্ভার URL কনফিগার করুন</string>
     <string name="listen_together_suggestion_received">%1$s প্রস্তাব করেছেন %2$s</string>
     <string name="listen_together_suggestion_sent">আয়োজকের কাছে পরামর্শ পাঠানো হয়েছে!</string>
     <string name="listen_together_join_request_notification">%1$s রুমে যুক্ত হতে চান</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Blaze Together ইভেন্টগুলির নোটিফিকেশন</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Together ইভেন্টগুলির নোটিফিকেশন</string>
     <string name="listen_together_room_created">রুম তৈরি করা হয়েছে: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">রুমে থাকাকালীন ব্যবহারকারীর নাম পরিবর্তন করা যাবে না</string>
     <string name="waiting_for_approval">আয়োজকের অনুমতির জন্য অপেক্ষা করা হচ্ছে…</string>
@@ -1006,12 +1006,12 @@
     <string name="listen_together_song_hint">একটি রুমে বন্ধুদের সাথে একসাথে চালান</string>
     <string name="error_age_restricted">এই গানটি বয়স-সীমাবদ্ধ, আর Rymusix এখনো বয়স-সীমাবদ্ধ গান চালাতে পারে না।</string>
     <string name="error_job_cancelled">ভিডিওটি চালানোর জন্য উপলব্ধ নয়। আবার চেষ্টা করুন বা পরের গানে যান।</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">এই সার্ভার এখনো Rymusix-কে রুম হোস্ট করতে দেয় না। তবে অন্য কারো তৈরি রুমে আপনি যোগ দিতে পারেন।</string>
     <string name="copy_details">বিস্তারিত কপি করুন</string>
     <string name="add_to_playlist_top">নতুন গান প্লেলিস্টের শুরুতে যোগ করুন</string>
     <string name="add_to_playlist_top_desc">বন্ধ করলে গানগুলো শেষে যোগ হবে</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">ল্যান্ডস্কেপ স্কেলিং</string>
     <string name="enable_landscape_scaling_desc">বড় স্ক্রিনের জন্য ল্যান্ডস্কেপ মোডে UI স্কেল করুন</string>
     <string name="dynamic_theme">ডায়নামিক থিম</string>
@@ -1189,7 +1189,7 @@
     <string name="edit_tags_reset">ফাইলের ট্যাগ ব্যবহার করুন</string>
     <string name="edit_tags_note">শুধু Rymusix-তে দেখানো হয়। ফাইলটি নিজে অপরিবর্তিত থাকে, তাই অন্য অ্যাপগুলো এর আসল ট্যাগই দেখবে।</string>
     <string name="local_music_permission">অডিও ফাইল পড়ার জন্য Rymusix-এর অনুমতি দরকার</string>
-    <string name="blaze_greeting_default_name">সংগীতপ্রেমী</string>
+    <string name="rymusix_greeting_default_name">সংগীতপ্রেমী</string>
     <string name="star_on_github">GitHub-এ Rymusix-কে স্টার দিন</string>
     <string name="star_prompt_title">Rymusix কেমন লাগছে?</string>
     <string name="star_prompt_yes">স্টার দিন</string>
@@ -1206,7 +1206,7 @@
     <string name="stop_downloading_confirm">বন্ধ করুন</string>
     <string name="keep_downloading">ডাউনলোড চালিয়ে যান</string>
     <string name="removed_song_from_queue">\"%s\" কিউ থেকে সরানো হয়েছে</string>
-    <string name="hint_together_settings">Blaze Together সিঙ্ক ও রুম সেটিংস</string>
+    <string name="hint_together_settings">Rymusix Together সিঙ্ক ও রুম সেটিংস</string>
     <string name="guest">অতিথি</string>
     <string name="manage_account">আপনার অ্যাকাউন্ট ম্যানেজ করুন</string>
     <string name="tap_to_sign_in">সাইন ইন করতে ট্যাপ করুন</string>
@@ -1411,7 +1411,7 @@
     <string name="whats_new_wrapped_desc">আপনার সেরা গানগুলো একটানা একটি মিক্স হয়ে বাজে, আর প্রতিটি পাতা তালে তালে নড়ে। হোমের কার্ড থেকে খুলুন।</string>
     <string name="whats_new_year_video_title">আপনার বছর <annotation type="accent">ভিডিওতে</annotation></string>
     <string name="whats_new_year_video_desc">আপনার সেরা পাঁচটি গানের ৩০ সেকেন্ড, আসল সুর আর লিরিক্স সহ। শুভেচ্ছা কার্ড থেকে শেয়ার করুন।</string>
-    <string name="whats_new_together_page_title">নতুন <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">নতুন <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">একটি সুইচেই হোস্ট করুন বা যোগ দিন, কোড বা লিংক পেস্ট করুন, আর এক নজরে দেখুন কে শুনছে।</string>
     <string name="whats_new_languages_title"><annotation type="accent">আরও ১৮টি ভাষা</annotation></string>
     <string name="whats_new_languages_desc">প্রতিটি স্ক্রিন এখন সুইডিশ, ফিনিশ, নরওয়েজীয়, তামিল, তেলুগু, মালয়ালম, পাঞ্জাবি, ফারসি, মালয় এবং আরও অনেক ভাষায়।</string>
@@ -1445,7 +1445,7 @@
     <string name="whats_new_core_equalizer_desc">প্রতিটি ব্যান্ড টেনে সাজান, একটি প্রিসেট বেছে নিন, বা আপনার হেডফোনের জন্য একটি AutoEQ প্রোফাইল ইমপোর্ট করুন।</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">স্লিপ টাইমার</annotation> আপনার হয়ে গান বন্ধ করে</string>
     <string name="whats_new_core_sleep_timer_desc">প্লেয়ারে চাঁদের চিহ্নে ট্যাপ করে মিনিট বেছে নিন, বা গানের শেষে বন্ধ করুন।</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> বন্ধুদের সাথে একই তালে বাজায়</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> বন্ধুদের সাথে একই তালে বাজায়</string>
     <string name="whats_new_core_together_desc">একটি রুম কোড শেয়ার করুন, সবাই একই মুহূর্তে একই গান শুনবে।</string>
     <string name="whats_new_core_recognition_title">আশেপাশে বাজতে থাকা গান <annotation type="accent">শনাক্ত করুন</annotation></string>
     <string name="whats_new_core_recognition_desc">সার্চ বারে সাউন্ড ওয়েভে ট্যাপ করুন, Rymusix গানের নাম বলে দেবে।</string>

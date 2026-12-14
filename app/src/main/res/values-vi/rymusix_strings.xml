@@ -223,7 +223,7 @@
     <string name="next">Bài tiếp</string>
     <string name="like">Thích</string>
     <string name="widget_description">Widget trình phát nhạc với các nút điều khiển</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_view_logs_desc">Gỡ lỗi các sự kiện kết nối và tin nhắn</string>
     <string name="listen_together_logs">Nhật ký kết nối</string>
     <string name="listen_together_no_logs">Chưa có nhật ký nào</string>
@@ -232,13 +232,13 @@
     <string name="listen_together_sync_volume">Đồng bộ âm lượng của chủ phòng</string>
     <string name="listen_together_sync_volume_desc">Khách sẽ khớp với mức âm lượng của chủ phòng</string>
     <string name="listen_together_description">Nghe nhạc cùng bạn bè trong thời gian thực. Hãy tạo phòng để làm chủ trì, hoặc tham gia phòng có sẵn bằng mã</string>
-    <string name="listen_together_background_disconnect_note">LƯU Ý: Khi bạn đã được kết nối nhưng không ở trong cùng một phòng, tính năng Blaze Together sẽ tự động ngắt kết nối sau 30 phút chạy ngầm để tiết kiệm pin</string>
-    <string name="listen_together_not_configured">Blaze Together chưa được thiết lập. Vui lòng cấu hình URL máy chủ tại: Blaze Together &gt; Cài đặt &gt; URL máy chủ</string>
+    <string name="listen_together_background_disconnect_note">LƯU Ý: Khi bạn đã được kết nối nhưng không ở trong cùng một phòng, tính năng Rymusix Together sẽ tự động ngắt kết nối sau 30 phút chạy ngầm để tiết kiệm pin</string>
+    <string name="listen_together_not_configured">Rymusix Together chưa được thiết lập. Vui lòng cấu hình URL máy chủ tại: Rymusix Together &gt; Cài đặt &gt; URL máy chủ</string>
     <string name="listen_together_suggestion_received">%1$s đã gợi ý %2$s</string>
     <string name="listen_together_suggestion_sent">Đã gửi gợi ý đến chủ phòng!</string>
     <string name="listen_together_join_request_notification">%1$s muốn tham gia phòng</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Thông báo cho các sự kiện Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Thông báo cho các sự kiện Rymusix Together</string>
     <string name="listen_together_room_created">Phòng đã được tạo: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Không thể thay đổi tên người dùng khi đang ở trong phòng</string>
     <string name="waiting_for_approval">Đang chờ chủ phòng phê duyệt…</string>
@@ -611,10 +611,10 @@
     <string name="widget_recognizer_channel_name">Nhận dạng Âm Nhạc</string>
     <string name="widget_recognizer_channel_desc">Hiển thị một thông báo trong khi đang nhân dạng bài hát từ widget</string>
     <string name="widget_recognizer_notification_text">Đang ghi âm để nhận dạng bài hát…</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="listen_together_auto_approval_suggestions">Tự động chấp nhận gợi ý bài hát</string>
     <string name="listen_together_auto_approval_suggestions_desc">Tự động chấp nhận và xếp hàng gợi ý bài hát từ khách</string>
-    <string name="listen_together_in_top_bar">Blaze Together trên thanh trên cùng</string>
+    <string name="listen_together_in_top_bar">Rymusix Together trên thanh trên cùng</string>
     <string name="copy_all_lyrics">Sao chép lời bài hát</string>
     <string name="change">Thay đổi</string>
     <string name="ai_provider">Nhà cung cấp</string>
@@ -693,7 +693,7 @@
     <string name="plays">phát</string>
     <string name="failed_to_parse_proxy">Không thể phân tích URL proxy</string>
     <string name="turntable_widget_description">Widget âm nhạc hình tròn có nút phát và nút thích</string>
-    <string name="listen_together_in_top_bar_desc">Hiển thị \"Blaze Together\" trên thanh ứng dụng trên cùng thay vì thanh điều hướng</string>
+    <string name="listen_together_in_top_bar_desc">Hiển thị \"Rymusix Together\" trên thanh ứng dụng trên cùng thay vì thanh điều hướng</string>
     <string name="ai_setup_guide">Thông tin xác thực API</string>
     <string name="ai_system_prompt_placeholder">Sử dụng {lineCount} làm ký hiệu giữ chỗ cho số dòng cần dịch</string>
     <string name="palette_dynamic">Thích ứng</string>
@@ -976,11 +976,11 @@
     <string name="update_up_to_date">Bạn đang dùng phiên bản mới nhất</string>
     <string name="error_age_restricted">Bài hát này bị giới hạn độ tuổi và Rymusix chưa thể phát bài hát bị giới hạn độ tuổi.</string>
     <string name="error_job_cancelled">Video không phát được. Hãy thử lại hoặc chuyển sang bài tiếp theo.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">Sao chép chi tiết</string>
     <string name="add_to_playlist_top">Thêm bài hát mới lên đầu danh sách phát</string>
     <string name="add_to_playlist_top_desc">Tắt để thêm vào cuối danh sách</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Co giãn khi xoay ngang</string>
     <string name="enable_landscape_scaling_desc">Co giãn giao diện ở chế độ ngang cho màn hình lớn</string>
     <string name="dynamic_theme">Giao diện động</string>
@@ -1088,7 +1088,7 @@
     <string name="edit_tags_reset">Dùng thẻ của tệp</string>
     <string name="edit_tags_note">Chỉ hiển thị trong Rymusix. Tệp gốc không bị thay đổi nên ứng dụng khác vẫn thấy thẻ ban đầu.</string>
     <string name="local_music_permission">Rymusix cần quyền đọc tệp âm thanh</string>
-    <string name="blaze_greeting_default_name">Người yêu nhạc</string>
+    <string name="rymusix_greeting_default_name">Người yêu nhạc</string>
     <string name="star_on_github">Gắn sao cho Rymusix trên GitHub</string>
     <string name="star_prompt_title">Bạn dùng Rymusix thấy ổn chứ?</string>
     <string name="star_prompt_body">Rymusix được duy trì độc lập và cung cấp miễn phí, không quảng cáo hoặc theo dõi. Một lượt gắn sao trên GitHub giúp nhiều người biết đến ứng dụng hơn.</string>
@@ -1100,7 +1100,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">Kết nối</string>
     <string name="hint_integrations">Discord Rich Presence, scrobble Last.fm</string>
-    <string name="hint_together_settings">Đồng bộ và cài đặt phòng của Blaze Together</string>
+    <string name="hint_together_settings">Đồng bộ và cài đặt phòng của Rymusix Together</string>
     <string name="guest">Khách</string>
     <string name="manage_account">Quản lý tài khoản</string>
     <string name="tap_to_sign_in">Chạm để đăng nhập</string>
@@ -1407,7 +1407,7 @@
     <string name="whats_new_wrapped_desc">Các bài hát hàng đầu của bạn phát thành một bản mix liền mạch và mỗi trang chuyển động theo nhịp. Mở từ thẻ trên Trang chủ.</string>
     <string name="whats_new_year_video_title">Năm của bạn <annotation type="accent">thành video</annotation></string>
     <string name="whats_new_year_video_desc">30 giây từ top 5 của bạn với âm thanh và lời thật. Chia sẻ từ thẻ chào mừng.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> hoàn toàn mới</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> hoàn toàn mới</string>
     <string name="whats_new_together_page_desc">Làm chủ phòng hoặc tham gia chỉ với một công tắc, dán mã hoặc liên kết, và xem ngay ai đang nghe.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Thêm 18 ngôn ngữ</annotation></string>
     <string name="whats_new_languages_desc">Mọi màn hình giờ có tiếng Thụy Điển, Phần Lan, Na Uy, Tamil, Telugu, Malayalam, Punjab, Ba Tư, Mã Lai và nhiều hơn nữa.</string>
@@ -1441,7 +1441,7 @@
     <string name="whats_new_core_equalizer_desc">Kéo từng dải, chọn cấu hình sẵn hoặc nhập hồ sơ AutoEQ cho tai nghe của bạn.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Hẹn giờ ngủ</annotation> tự dừng nhạc giúp bạn</string>
     <string name="whats_new_core_sleep_timer_desc">Chạm vào mặt trăng trong trình phát và chọn số phút, hoặc dừng khi hết bài.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> phát đồng bộ cùng bạn bè</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> phát đồng bộ cùng bạn bè</string>
     <string name="whats_new_core_together_desc">Chia sẻ mã phòng và mọi người cùng nghe một bài hát vào cùng một lúc.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Nhận dạng</annotation> bài hát đang phát quanh bạn</string>
     <string name="whats_new_core_recognition_desc">Chạm vào sóng âm trên thanh tìm kiếm và Rymusix sẽ cho biết tên bài hát.</string>

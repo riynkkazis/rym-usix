@@ -442,8 +442,8 @@
     <string name="widget_recognizer_channel_name">זיהוי מוזיקה</string>
     <string name="widget_recognizer_channel_desc">מציג התראה בעת זיהוי שיר מהווידג\'ט</string>
     <string name="widget_recognizer_notification_text">הקלטת אודיו לזיהוי השיר…</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">כתובת URL של השרת</string>
     <string name="listen_together_choose_server">בחר שרת</string>
     <string name="listen_together_custom_server">שרת מותאם אישית</string>
@@ -472,16 +472,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">אישור אוטומטי של הצעות לשירים מאורחים</string>
     <string name="listen_together_sync_volume">סנכרון אמצעי אחסון מארח</string>
     <string name="listen_together_sync_volume_desc">האורחים עוקבים אחר עוצמת הקול של המארח</string>
-    <string name="listen_together_in_top_bar">הצגת Blaze Together בסרגל העליון</string>
-    <string name="listen_together_in_top_bar_desc">הצג את \"Blaze Together\" בסרגל האפליקציה העליון במקום בסרגל הניווט</string>
+    <string name="listen_together_in_top_bar">הצגת Rymusix Together בסרגל העליון</string>
+    <string name="listen_together_in_top_bar_desc">הצג את \"Rymusix Together\" בסרגל האפליקציה העליון במקום בסרגל הניווט</string>
     <string name="listen_together_description">האזינו למוזיקה עם חבריכם בזמן אמת. צרו חדר כדי להיות המארח או הצטרפו לחדר קיים באמצעות קוד.</string>
-    <string name="listen_together_background_disconnect_note">הערה: כשאתם מחוברים אבל לא נמצאים בחדר, Blaze Together מתנתק אחרי 30 דקות ברקע כדי לחסוך בסוללה</string>
-    <string name="listen_together_not_configured">ההגדרה של Blaze Together אינה מוגדרת. אנא הגדר את כתובת ה-URL של השרת בהגדרות → אינטגרציות → Blaze Together.</string>
+    <string name="listen_together_background_disconnect_note">הערה: כשאתם מחוברים אבל לא נמצאים בחדר, Rymusix Together מתנתק אחרי 30 דקות ברקע כדי לחסוך בסוללה</string>
+    <string name="listen_together_not_configured">ההגדרה של Rymusix Together אינה מוגדרת. אנא הגדר את כתובת ה-URL של השרת בהגדרות → אינטגרציות → Rymusix Together.</string>
     <string name="listen_together_suggestion_received">%1$s ביקשו %2$s</string>
     <string name="listen_together_suggestion_sent">ההצעה נשלחה למארח!</string>
     <string name="listen_together_join_request_notification">%1$s רוצה להצטרף לחדר</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">התראות עבור אירועי Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">התראות עבור אירועי Rymusix Together</string>
     <string name="listen_together_room_created">חדר נוצר: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">לא ניתן לערוך שם משתמש בזמן נוכחות בחדר</string>
     <string name="waiting_for_approval">ממתין לאישור מהמארח</string>
@@ -895,13 +895,13 @@
     <string name="wizard_save_profiles">שמור פרופילים</string>
     <string name="error_age_restricted">השיר הזה מוגבל לפי גיל, ו-Rymusix עדיין לא יכולה לנגן שירים מוגבלי גיל.</string>
     <string name="error_job_cancelled">הסרטון אינו זמין לניגון. נסה שוב או דלג לשיר הבא.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">השרת הזה עדיין לא מאפשר ל-Rymusix לארח חדרים. עדיין אפשר להצטרף לחדר שמישהו אחר יצר.</string>
     <string name="copy_details">העתק פרטים</string>
     <string name="add_to_playlist_top">הוסף שירים חדשים לראש הפלייליסטים</string>
     <string name="add_to_playlist_top_desc">כבה כדי להוסיף אותם לסוף במקום</string>
     <string name="ai_deepl_formality">רמת רשמיות</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">התאמת גודל לרוחב</string>
     <string name="enable_landscape_scaling_desc">שנה את קנה המידה של הממשק במצב רוחב למסכים גדולים</string>
     <string name="dynamic_theme">עיצוב דינמי</string>
@@ -1198,7 +1198,7 @@
     <string name="edit_tags_reset">השתמש בתגיות הקובץ</string>
     <string name="edit_tags_note">מוצג רק ב-Rymusix. הקובץ עצמו לא משתנה, כך שאפליקציות אחרות עדיין רואות את התגיות המקוריות שלו.</string>
     <string name="local_music_permission">Rymusix צריכה הרשאה לקרוא קובצי שמע</string>
-    <string name="blaze_greeting_default_name">חובב מוזיקה</string>
+    <string name="rymusix_greeting_default_name">חובב מוזיקה</string>
     <string name="star_on_github">תן כוכב ל-Rymusix ב-GitHub</string>
     <string name="star_prompt_title">נהנה מ-Rymusix?</string>
     <string name="star_prompt_yes">תן כוכב</string>
@@ -1215,7 +1215,7 @@
     <string name="stop_downloading_confirm">עצור</string>
     <string name="keep_downloading">המשך להוריד</string>
     <string name="removed_song_from_queue">\"%s\" הוסר מהתור</string>
-    <string name="hint_together_settings">סנכרון והגדרות חדר של Blaze Together</string>
+    <string name="hint_together_settings">סנכרון והגדרות חדר של Rymusix Together</string>
     <string name="guest">אורח</string>
     <string name="manage_account">נהל את החשבון שלך</string>
     <string name="tap_to_sign_in">הקש כדי להתחבר</string>
@@ -1423,7 +1423,7 @@
     <string name="whats_new_wrapped_desc">השירים המובילים שלך מתנגנים כמיקס אחד זורם וכל עמוד זז לפי הקצב. פתח אותו מהכרטיס במסך הבית.</string>
     <string name="whats_new_year_video_title">השנה שלך <annotation type="accent">בסרטון</annotation></string>
     <string name="whats_new_year_video_desc">30 שניות מחמשת המובילים שלך עם הצליל והמילים האמיתיים. שתף אותו מכרטיס הברכה.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> חדש</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> חדש</string>
     <string name="whats_new_together_page_desc">ארח או הצטרף במתג אחד, הדבק קוד או קישור, וראה במבט אחד מי מאזין.</string>
     <string name="whats_new_languages_title"><annotation type="accent">עוד 18 שפות</annotation></string>
     <string name="whats_new_languages_desc">כל מסך עכשיו גם בשוודית, פינית, נורווגית, טמילית, טלוגו, מלאיאלאם, פנג׳אבי, פרסית, מלאית ועוד.</string>
@@ -1457,7 +1457,7 @@
     <string name="whats_new_core_equalizer_desc">גרור כל פס, בחר הגדרה מוכנה או ייבא פרופיל AutoEQ לאוזניות שלך.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">טיימר שינה</annotation> עוצר את המוזיקה בשבילך</string>
     <string name="whats_new_core_sleep_timer_desc">הקש על הירח בנגן ובחר את מספר הדקות, או עצור בסוף השיר.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> מנגן בסנכרון עם חברים</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> מנגן בסנכרון עם חברים</string>
     <string name="whats_new_core_together_desc">שתף קוד חדר וכולם שומעים את אותו שיר באותו רגע.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">זהה</annotation> את השיר שמתנגן סביבך</string>
     <string name="whats_new_core_recognition_desc">הקש על גל הקול בשורת החיפוש ו-Rymusix תגיד לך מה השיר.</string>

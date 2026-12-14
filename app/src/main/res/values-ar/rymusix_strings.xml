@@ -336,7 +336,7 @@
     <string name="crop_album_art">اقتصاص غلاف الألبوم</string>
     <string name="crop_album_art_desc">فرض نسبة عرض إلى ارتفاع مربعة عن طريق اقتصاص صور معاينة الفيديو</string>
     <string name="keep_screen_on_when_player_is_expanded">إبقاء الشاشة مفتوحة عند توسيع مشغل الفيديو</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">عنوان URL للخادم</string>
     <string name="listen_together_username">اسم المستخدم</string>
     <string name="listen_together_connected">متصل</string>
@@ -358,13 +358,13 @@
     <string name="listen_together_logs">سجلات الاتصال</string>
     <string name="listen_together_no_logs">لا توجد سجلات حتى الآن</string>
     <string name="listen_together_description">استمع إلى الموسيقى مع أصدقائك في الوقت الفعلي. أنشئ غرفة لتكون المضيف أو انضم إلى غرفة موجودة باستخدام رمز</string>
-    <string name="listen_together_background_disconnect_note">ملاحظة: عندما تكون متصلًا ولكن لست في غرفة، ينقطع اتصال Blaze Together بعد 30 دقيقة في الخلفية لتوفير البطارية</string>
-    <string name="listen_together_not_configured">لم يتم تكوين ميزة \"الاستماع Blaze Together\". يُرجى إعداد عنوان URL للخادم في الإعدادات ← التكاملات ← الاستماع Blaze Together.</string>
+    <string name="listen_together_background_disconnect_note">ملاحظة: عندما تكون متصلًا ولكن لست في غرفة، ينقطع اتصال Rymusix Together بعد 30 دقيقة في الخلفية لتوفير البطارية</string>
+    <string name="listen_together_not_configured">لم يتم تكوين ميزة \"الاستماع Rymusix Together\". يُرجى إعداد عنوان URL للخادم في الإعدادات ← التكاملات ← الاستماع Rymusix Together.</string>
     <string name="listen_together_suggestion_received">%1$s طلب %2$s</string>
     <string name="listen_together_suggestion_sent">تم إرسال اقتراح إلى المضيف!</string>
     <string name="listen_together_join_request_notification">يريد %1$s الانضمام إلى الغرفة</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">إشعارات الاستماع أحداث Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">إشعارات الاستماع أحداث Rymusix Together</string>
     <string name="listen_together_room_created">تم إنشاء الغرفة: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">لا يمكن تعديل اسم المستخدم أثناء التواجد في غرفة</string>
     <string name="waiting_for_approval">في انتظار موافقة المضيف</string>
@@ -476,7 +476,7 @@
     <string name="ai_lyrics_translation">ترجمة كلمات الأغاني باستخدام الذكاء الاصطناعي</string>
     <string name="ai_error_translation_failed">فشلت الترجمة</string>
     <string name="map_csv_columns">تعيين خانات CSV</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="ai_error_no_lyrics">لا توجد كلمات للترجمة</string>
     <string name="ai_lyrics_translated">تمت ترجمة كلمات الأغنية</string>
     <string name="column_label">خانة %d</string>
@@ -513,8 +513,8 @@
     <string name="crossfade_beta_message">خاصية التلاشي التدريجي هي ميزة جديدة وقد تحتوي على بعض الأخطاء. في حال واجهت أي مشكلة، يُرجى الإبلاغ عنها.\nملاحظة: هذه الخاصية تُعطّل خاصية نقل الصوت إلى مصدر آخر بسبب قيود تقنية</string>
     <string name="audio_offload_disabled_by_crossfade">تم تعطيله لأن خاصية التلاشي التدريجي نشطة</string>
     <string name="hide_youtube_shorts">إخفاء مقاطع يوتيوب القصيرة</string>
-    <string name="listen_together_in_top_bar">استمع Blaze Together من شريط الأعلى</string>
-    <string name="listen_together_in_top_bar_desc">عرض Blaze Together في شريط التطبيق العلوي بدلاً من شريط التنقل</string>
+    <string name="listen_together_in_top_bar">استمع Rymusix Together من شريط الأعلى</string>
+    <string name="listen_together_in_top_bar_desc">عرض Rymusix Together في شريط التطبيق العلوي بدلاً من شريط التنقل</string>
     <string name="player_background_solid">ثابت</string>
     <string name="prevent_duplicate_tracks_in_queue">منع المسارات المكررة في قائمة الانتظار</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">عند إضافة مسار موجود بالفعل في قائمة الانتظار، سيتم نقله من موقعه السابق بدلاً من إضافته مرة أخرى</string>
@@ -908,7 +908,7 @@
     <string name="your_daily_discover">اكتشافك اليومي</string>
     <string name="error_age_restricted">هذه الأغنية مقيّدة بالعمر، ولا يستطيع Rymusix بعدُ تشغيل الأغاني المقيّدة بالعمر.</string>
     <string name="error_job_cancelled">الفيديو غير متاح للتشغيل. حاول مرة أخرى أو انتقل إلى الأغنية التالية.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_all_lyrics">نسخ كل الكلمات</string>
     <string name="change">تغيير</string>
     <string name="copy_details">نسخ التفاصيل</string>
@@ -920,7 +920,7 @@
     <string name="ai_system_prompt_placeholder">استخدم {lineCount} مكانًا لعدد الأسطر المراد ترجمتها</string>
     <string name="ai_system_prompt_default">افتراضي</string>
     <string name="ai_system_prompt_reset">إعادة إلى الافتراضي</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">التحجيم في الوضع الأفقي</string>
     <string name="enable_landscape_scaling_desc">تحجيم الواجهة في الوضع الأفقي للشاشات الكبيرة</string>
     <string name="dynamic_theme">مظهر ديناميكي</string>
@@ -1120,7 +1120,7 @@
     <string name="edit_tags_reset">استخدام وسوم الملف</string>
     <string name="edit_tags_note">يظهر في Rymusix فقط. لا يُعدَّل الملف نفسه، لذا تواصل التطبيقات الأخرى رؤية وسومه الأصلية.</string>
     <string name="local_music_permission">يحتاج Rymusix إلى إذن قراءة الملفات الصوتية</string>
-    <string name="blaze_greeting_default_name">محب الموسيقى</string>
+    <string name="rymusix_greeting_default_name">محب الموسيقى</string>
     <string name="star_on_github">امنح Rymusix نجمة على GitHub</string>
     <string name="star_prompt_title">هل أعجبك Rymusix؟</string>
     <string name="star_prompt_yes">منح نجمة</string>
@@ -1131,7 +1131,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">الاتصالات</string>
     <string name="hint_integrations">Discord Rich Presence، تسجيل الاستماع في Last.fm</string>
-    <string name="hint_together_settings">مزامنة الاستماع Blaze Together وإعدادات الغرفة</string>
+    <string name="hint_together_settings">مزامنة الاستماع Rymusix Together وإعدادات الغرفة</string>
     <string name="guest">ضيف</string>
     <string name="manage_account">إدارة حسابك</string>
     <string name="tap_to_sign_in">انقر لتسجيل الدخول</string>
@@ -1457,7 +1457,7 @@
     <string name="whats_new_wrapped_desc">تُشغَّل أغانيك المفضلة كمزيج واحد متدفق، وتتحرك كل صفحة مع الإيقاع. افتحه من البطاقة في الرئيسية.</string>
     <string name="whats_new_year_video_title">عامك <annotation type="accent">في فيديو</annotation></string>
     <string name="whats_new_year_video_desc">30 ثانية من أفضل خمس أغانٍ لديك بصوتها الحقيقي وكلماتها. شاركه من بطاقة الترحيب.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> بحلّة جديدة</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> بحلّة جديدة</string>
     <string name="whats_new_together_page_desc">استضف أو انضم بمفتاح واحد، والصق رمزًا أو رابطًا، واعرف من يستمع بنظرة واحدة.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 لغة إضافية</annotation></string>
     <string name="whats_new_languages_desc">كل الشاشات الآن بالسويدية والفنلندية والنرويجية والتاميلية والتيلوغوية والمالايالامية والبنجابية والفارسية والملايوية وغيرها.</string>
@@ -1491,7 +1491,7 @@
     <string name="whats_new_core_equalizer_desc">اسحب كل نطاق، أو اختر إعدادًا مسبقًا، أو استورد ملف AutoEQ لسماعاتك.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">مؤقت النوم</annotation> يوقف الموسيقى عنك</string>
     <string name="whats_new_core_sleep_timer_desc">اضغط على القمر في المشغل واختر الدقائق، أو أوقفها عند نهاية الأغنية.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> يشغّل الموسيقى متزامنة مع أصدقائك</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> يشغّل الموسيقى متزامنة مع أصدقائك</string>
     <string name="whats_new_core_together_desc">شارك رمز الغرفة ليسمع الجميع الأغنية نفسها في اللحظة نفسها.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">تعرّف</annotation> على الأغنية التي تُعزف حولك</string>
     <string name="whats_new_core_recognition_desc">اضغط على الموجة الصوتية في شريط البحث وسيخبرك Rymusix باسم الأغنية.</string>

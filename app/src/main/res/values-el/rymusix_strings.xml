@@ -677,9 +677,9 @@
     <string name="widget_recognizer_channel_name">Αναγνώριση μουσικής</string>
     <string name="widget_recognizer_channel_desc">Εμφανίζει ειδοποίηση κατά την αναγνώριση τραγουδιού από το widget</string>
     <string name="widget_recognizer_notification_text">Ηχογράφηση για αναγνώριση του τραγουδιού…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL διακομιστή</string>
     <string name="listen_together_choose_server">Επιλογή διακομιστή</string>
     <string name="listen_together_custom_server">Προσαρμοσμένος διακομιστής</string>
@@ -710,16 +710,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Αυτόματη έγκριση και προσθήκη στην ουρά των προτάσεων τραγουδιών από επισκέπτες</string>
     <string name="listen_together_sync_volume">Συγχρονισμός έντασης οικοδεσπότη</string>
     <string name="listen_together_sync_volume_desc">Οι επισκέπτες θα έχουν την ίδια ένταση με τον οικοδεσπότη</string>
-    <string name="listen_together_in_top_bar">Blaze Together στην επάνω γραμμή</string>
-    <string name="listen_together_in_top_bar_desc">Εμφάνιση του Blaze Together στην επάνω γραμμή εφαρμογής αντί για τη γραμμή πλοήγησης</string>
+    <string name="listen_together_in_top_bar">Rymusix Together στην επάνω γραμμή</string>
+    <string name="listen_together_in_top_bar_desc">Εμφάνιση του Rymusix Together στην επάνω γραμμή εφαρμογής αντί για τη γραμμή πλοήγησης</string>
     <string name="listen_together_description">Ακούστε μουσική με τους φίλους σας σε πραγματικό χρόνο. Δημιουργήστε δωμάτιο ως οικοδεσπότης ή μπείτε σε υπάρχον με κωδικό</string>
-    <string name="listen_together_background_disconnect_note">ΣΗΜΕΙΩΣΗ: Όταν είστε συνδεδεμένοι αλλά όχι σε δωμάτιο, το Blaze Together αποσυνδέεται μετά από 30 λεπτά στο παρασκήνιο για εξοικονόμηση μπαταρίας</string>
-    <string name="listen_together_not_configured">Το Blaze Together δεν έχει ρυθμιστεί. Ορίστε το URL διακομιστή στο: Blaze Together &gt; Ρυθμίσεις &gt; URL διακομιστή</string>
+    <string name="listen_together_background_disconnect_note">ΣΗΜΕΙΩΣΗ: Όταν είστε συνδεδεμένοι αλλά όχι σε δωμάτιο, το Rymusix Together αποσυνδέεται μετά από 30 λεπτά στο παρασκήνιο για εξοικονόμηση μπαταρίας</string>
+    <string name="listen_together_not_configured">Το Rymusix Together δεν έχει ρυθμιστεί. Ορίστε το URL διακομιστή στο: Rymusix Together &gt; Ρυθμίσεις &gt; URL διακομιστή</string>
     <string name="listen_together_suggestion_received">Ο/Η %1$s πρότεινε το %2$s</string>
     <string name="listen_together_suggestion_sent">Η πρόταση στάλθηκε στον οικοδεσπότη!</string>
     <string name="listen_together_join_request_notification">Ο/Η %1$s θέλει να μπει στο δωμάτιο</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Ειδοποιήσεις για συμβάντα του Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Ειδοποιήσεις για συμβάντα του Rymusix Together</string>
     <string name="listen_together_room_created">Το δωμάτιο δημιουργήθηκε: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Το όνομα χρήστη δεν μπορεί να αλλάξει όσο είστε σε δωμάτιο</string>
     <string name="waiting_for_approval">Αναμονή έγκρισης από τον οικοδεσπότη…</string>
@@ -821,7 +821,7 @@
     <string name="crash_close">Κλείσιμο</string>
     <string name="crash_no_log">Δεν υπάρχει διαθέσιμο αρχείο σφάλματος</string>
     <string name="palette_dynamic">Δυναμικό</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Βυσσινί</string>
     <string name="palette_rose">Ροζ</string>
     <string name="palette_purple">Μωβ</string>
@@ -1189,7 +1189,7 @@
     <string name="edit_tags_reset">Χρήση ετικετών αρχείου</string>
     <string name="edit_tags_note">Εμφανίζεται μόνο στο Rymusix. Το ίδιο το αρχείο μένει ανέγγιχτο, οπότε άλλες εφαρμογές βλέπουν ακόμη τις αρχικές του ετικέτες.</string>
     <string name="local_music_permission">Το Rymusix χρειάζεται άδεια για ανάγνωση αρχείων ήχου</string>
-    <string name="blaze_greeting_default_name">Λάτρη της μουσικής</string>
+    <string name="rymusix_greeting_default_name">Λάτρη της μουσικής</string>
     <string name="star_on_github">Βάλτε αστέρι στο Rymusix στο GitHub</string>
     <string name="star_prompt_title">Σας αρέσει το Rymusix;</string>
     <string name="star_prompt_yes">Βάλτε αστέρι</string>
@@ -1206,7 +1206,7 @@
     <string name="stop_downloading_confirm">Διακοπή</string>
     <string name="keep_downloading">Συνέχιση λήψης</string>
     <string name="removed_song_from_queue">Το «%s» αφαιρέθηκε από την ουρά</string>
-    <string name="hint_together_settings">Συγχρονισμός και ρυθμίσεις δωματίου Blaze Together</string>
+    <string name="hint_together_settings">Συγχρονισμός και ρυθμίσεις δωματίου Rymusix Together</string>
     <string name="guest">Επισκέπτης</string>
     <string name="manage_account">Διαχείριση λογαριασμού</string>
     <string name="tap_to_sign_in">Πατήστε για σύνδεση</string>
@@ -1411,7 +1411,7 @@
     <string name="whats_new_wrapped_desc">Τα κορυφαία σας τραγούδια παίζουν ως ένα ενιαίο μιξ και κάθε σελίδα κινείται στον ρυθμό. Ανοίξτε το από την κάρτα στην Αρχική.</string>
     <string name="whats_new_year_video_title">Η χρονιά σας <annotation type="accent">σε βίντεο</annotation></string>
     <string name="whats_new_year_video_desc">30 δευτερόλεπτα από τα πέντε κορυφαία σας με τον αληθινό τους ήχο και στίχους. Μοιραστείτε το από την κάρτα χαιρετισμού.</string>
-    <string name="whats_new_together_page_title">Νέο <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Νέο <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Φιλοξενήστε ή συμμετάσχετε με έναν διακόπτη, επικολλήστε κωδικό ή σύνδεσμο και δείτε με μια ματιά ποιος ακούει.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 ακόμη γλώσσες</annotation></string>
     <string name="whats_new_languages_desc">Κάθε οθόνη πλέον σε σουηδικά, φινλανδικά, νορβηγικά, ταμίλ, τελούγκου, μαλαγιάλαμ, παντζάμπι, περσικά, μαλαισιανά και άλλες.</string>
@@ -1445,7 +1445,7 @@
     <string name="whats_new_core_equalizer_desc">Σύρετε κάθε ζώνη, διαλέξτε μια προεπιλογή ή εισαγάγετε ένα προφίλ AutoEQ για τα ακουστικά σας.</string>
     <string name="whats_new_core_sleep_timer_title">Ο <annotation type="accent">χρονοδιακόπτης ύπνου</annotation> σταματά τη μουσική για εσάς</string>
     <string name="whats_new_core_sleep_timer_desc">Πατήστε το φεγγάρι στον αναπαραγωγέα και διαλέξτε λεπτά, ή διακοπή στο τέλος του τραγουδιού.</string>
-    <string name="whats_new_core_together_title">Το <annotation type="accent">Blaze Together</annotation> παίζει συγχρονισμένα με φίλους</string>
+    <string name="whats_new_core_together_title">Το <annotation type="accent">Rymusix Together</annotation> παίζει συγχρονισμένα με φίλους</string>
     <string name="whats_new_core_together_desc">Μοιραστείτε έναν κωδικό δωματίου και όλοι ακούν το ίδιο τραγούδι την ίδια στιγμή.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Αναγνωρίστε</annotation> το τραγούδι που παίζει γύρω σας</string>
     <string name="whats_new_core_recognition_desc">Πατήστε το ηχητικό κύμα στη γραμμή αναζήτησης και το Rymusix σας λέει το τραγούδι.</string>

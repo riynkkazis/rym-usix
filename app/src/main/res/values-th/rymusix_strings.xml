@@ -330,8 +330,8 @@
     <string name="turntable_widget_description">วิดเจ็ตเพลงแบบวงกลม พร้อมปุ่มเล่นและถูกใจ</string>
     <string name="widget_music_player">เครื่องเล่นเพลง</string>
     <string name="widget_turntable">เทิร์นเทเบิล</string>
-    <string name="together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL เซิร์ฟเวอร์</string>
     <string name="listen_together_choose_server">เลือกเซิร์ฟเวอร์</string>
     <string name="listen_together_custom_server">เซิร์ฟเวอร์กำหนดเอง</string>
@@ -359,16 +359,16 @@
     <string name="listen_together_auto_approval_joins_desc">อนุมัติคำขอเข้าร่วมโดยอัตโนมัติโดยไม่ต้องตรวจสอบด้วยตนเอง</string>
     <string name="listen_together_sync_volume">ซิงก์ระดับเสียงกับโฮสต์</string>
     <string name="listen_together_sync_volume_desc">ผู้เข้าร่วมจะใช้ระดับเสียงเดียวกับโฮสต์</string>
-    <string name="listen_together_in_top_bar">แสดง Blaze Together บนแถบด้านบน</string>
-    <string name="listen_together_in_top_bar_desc">แสดง Blaze Together บนแถบด้านบนของแอป แทนแถบนำทางด้านล่าง</string>
+    <string name="listen_together_in_top_bar">แสดง Rymusix Together บนแถบด้านบน</string>
+    <string name="listen_together_in_top_bar_desc">แสดง Rymusix Together บนแถบด้านบนของแอป แทนแถบนำทางด้านล่าง</string>
     <string name="listen_together_description">ฟังเพลงกับเพื่อนแบบเรียลไทม์ สร้างห้องเพื่อเป็นโฮสต์ หรือเข้าร่วมห้องที่มีอยู่แล้วด้วยรหัส</string>
-    <string name="listen_together_background_disconnect_note">หมายเหตุ: เมื่อคุณเชื่อมต่ออยู่แต่ยังไม่ได้เข้าร่วมห้อง Blaze Together จะตัดการเชื่อมต่อโดยอัตโนมัติหลังจากทำงานอยู่เบื้องหลังครบ 30 นาที เพื่อประหยัดแบตเตอรี่</string>
-    <string name="listen_together_not_configured">ยังไม่ได้ตั้งค่า Blaze Together โปรดกำหนด URL เซิร์ฟเวอร์ใน: Blaze Together → การตั้งค่า → URL เซิร์ฟเวอร์</string>
+    <string name="listen_together_background_disconnect_note">หมายเหตุ: เมื่อคุณเชื่อมต่ออยู่แต่ยังไม่ได้เข้าร่วมห้อง Rymusix Together จะตัดการเชื่อมต่อโดยอัตโนมัติหลังจากทำงานอยู่เบื้องหลังครบ 30 นาที เพื่อประหยัดแบตเตอรี่</string>
+    <string name="listen_together_not_configured">ยังไม่ได้ตั้งค่า Rymusix Together โปรดกำหนด URL เซิร์ฟเวอร์ใน: Rymusix Together → การตั้งค่า → URL เซิร์ฟเวอร์</string>
     <string name="listen_together_suggestion_received">%1$s เสนอให้เล่น %2$s</string>
     <string name="listen_together_suggestion_sent">ส่งคำแนะนำไปยังโฮสต์แล้ว!</string>
     <string name="listen_together_join_request_notification">%1$s ต้องการเข้าร่วมห้อง</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">การแจ้งเตือนเกี่ยวกับกิจกรรมของ Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">การแจ้งเตือนเกี่ยวกับกิจกรรมของ Rymusix Together</string>
     <string name="listen_together_room_created">สร้างห้อง %s แล้ว</string>
     <string name="listen_together_cannot_edit_username_in_room">ชื่อผู้ใช้ไม่สามารถแก้ไขขณะอยู่ในห้องได้</string>
     <string name="waiting_for_approval">กำลังรอการอนุมัติจากโฮสต์</string>
@@ -1049,12 +1049,12 @@
     <string name="listen_together_song_hint">เล่นพร้อมกันกับเพื่อน ๆ ในห้อง</string>
     <string name="error_age_restricted">เพลงนี้จำกัดอายุผู้ฟัง และ Rymusix ยังเล่นเพลงที่จำกัดอายุไม่ได้</string>
     <string name="error_job_cancelled">วิดีโอนี้ไม่พร้อมให้เล่น ลองอีกครั้งหรือข้ามไปเพลงถัดไป</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">เซิร์ฟเวอร์นี้ยังไม่อนุญาตให้ Rymusix สร้างห้อง แต่คุณยังเข้าร่วมห้องที่คนอื่นสร้างไว้ได้</string>
     <string name="copy_details">คัดลอกรายละเอียด</string>
     <string name="add_to_playlist_top">เพิ่มเพลงใหม่ไว้ด้านบนสุดของเพลย์ลิสต์</string>
     <string name="add_to_playlist_top_desc">ปิดเพื่อเพิ่มไว้ท้ายสุดแทน</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">ปรับขนาดในแนวนอน</string>
     <string name="enable_landscape_scaling_desc">ปรับขนาดหน้าจอแอปในโหมดแนวนอนสำหรับจอขนาดใหญ่</string>
     <string name="dynamic_theme">ธีมไดนามิก</string>
@@ -1180,7 +1180,7 @@
     <string name="edit_tags_reset">ใช้แท็กจากไฟล์</string>
     <string name="edit_tags_note">แสดงเฉพาะใน Rymusix เท่านั้น ตัวไฟล์จะไม่ถูกแก้ไข แอปอื่นจึงยังเห็นแท็กเดิมของไฟล์</string>
     <string name="local_music_permission">Rymusix ต้องได้รับสิทธิ์ในการอ่านไฟล์เสียง</string>
-    <string name="blaze_greeting_default_name">คนรักเสียงเพลง</string>
+    <string name="rymusix_greeting_default_name">คนรักเสียงเพลง</string>
     <string name="star_on_github">ติดดาว Rymusix บน GitHub</string>
     <string name="star_prompt_title">ใช้ Rymusix เป็นอย่างไรบ้าง?</string>
     <string name="star_prompt_yes">ติดดาวเลย</string>
@@ -1197,7 +1197,7 @@
     <string name="stop_downloading_confirm">หยุด</string>
     <string name="keep_downloading">ดาวน์โหลดต่อ</string>
     <string name="removed_song_from_queue">นำ \"%s\" ออกจากคิวแล้ว</string>
-    <string name="hint_together_settings">การซิงค์และการตั้งค่าห้องของ Blaze Together</string>
+    <string name="hint_together_settings">การซิงค์และการตั้งค่าห้องของ Rymusix Together</string>
     <string name="guest">ผู้เยี่ยมชม</string>
     <string name="manage_account">จัดการบัญชีของคุณ</string>
     <string name="tap_to_sign_in">แตะเพื่อเข้าสู่ระบบ</string>
@@ -1399,7 +1399,7 @@
     <string name="whats_new_wrapped_desc">เพลงยอดนิยมของคุณเล่นต่อกันเป็นมิกซ์เดียว และทุกหน้าขยับตามจังหวะ เปิดได้จากการ์ดบนหน้าแรก</string>
     <string name="whats_new_year_video_title">ปีของคุณเป็น<annotation type="accent">วิดีโอ</annotation></string>
     <string name="whats_new_year_video_desc">30 วินาทีจากห้าเพลงยอดนิยมของคุณ พร้อมเสียงและเนื้อเพลงจริง แชร์ได้จากการ์ดทักทาย</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> แบบใหม่</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> แบบใหม่</string>
     <string name="whats_new_together_page_desc">เป็นโฮสต์หรือเข้าร่วมด้วยสวิตช์เดียว วางโค้ดหรือลิงก์ และดูได้ในพริบตาว่าใครกำลังฟังอยู่</string>
     <string name="whats_new_languages_title"><annotation type="accent">เพิ่มอีก 18 ภาษา</annotation></string>
     <string name="whats_new_languages_desc">ทุกหน้าจอมีภาษาสวีเดน ฟินแลนด์ นอร์เวย์ ทมิฬ เตลูกู มาลายาลัม ปัญจาบี เปอร์เซีย มาเลย์ และอื่น ๆ แล้ว</string>
@@ -1433,7 +1433,7 @@
     <string name="whats_new_core_equalizer_desc">ลากแต่ละย่าน เลือกพรีเซ็ต หรือนำเข้าโปรไฟล์ AutoEQ สำหรับหูฟังของคุณ</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">ตั้งเวลาปิดเพลง</annotation> หยุดเพลงให้คุณ</string>
     <string name="whats_new_core_sleep_timer_desc">แตะรูปพระจันทร์ในเครื่องเล่นแล้วเลือกจำนวนนาที หรือให้หยุดเมื่อจบเพลง</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> เล่นพร้อมกันกับเพื่อน ๆ</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> เล่นพร้อมกันกับเพื่อน ๆ</string>
     <string name="whats_new_core_together_desc">แชร์รหัสห้อง แล้วทุกคนจะได้ยินเพลงเดียวกันในเวลาเดียวกัน</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">ค้นหาชื่อเพลง</annotation>ที่กำลังเล่นรอบตัวคุณ</string>
     <string name="whats_new_core_recognition_desc">แตะคลื่นเสียงในแถบค้นหา แล้ว Rymusix จะบอกชื่อเพลง</string>

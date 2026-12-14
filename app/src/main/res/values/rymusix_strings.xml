@@ -779,9 +779,9 @@
     <!-- Decryption Library Settings -->
 
     <!-- Listen Together -->
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Server URL</string>
     <string name="listen_together_choose_server">Choose server</string>
     <string name="listen_together_custom_server">Custom server</string>
@@ -812,16 +812,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Automatically approve and queue song suggestions from guests</string>
     <string name="listen_together_sync_volume">Sync host volume</string>
     <string name="listen_together_sync_volume_desc">Guests will match the host\'s volume level</string>
-    <string name="listen_together_in_top_bar">Blaze Together in top bar</string>
-    <string name="listen_together_in_top_bar_desc">Show Blaze Together in the top app bar instead of the navigation bar</string>
+    <string name="listen_together_in_top_bar">Rymusix Together in top bar</string>
+    <string name="listen_together_in_top_bar_desc">Show Rymusix Together in the top app bar instead of the navigation bar</string>
     <string name="listen_together_description">Listen to music with your friends in real time. Create a room to host, or join an existing room with a code</string>
-    <string name="listen_together_background_disconnect_note">NOTE: When you are connected but not in a room, Blaze Together disconnects after 30 minutes in the background to save battery</string>
-    <string name="listen_together_not_configured">Blaze Together is not set up. Please configure the server URL in: Blaze Together &gt; Settings &gt; Server URL</string>
+    <string name="listen_together_background_disconnect_note">NOTE: When you are connected but not in a room, Rymusix Together disconnects after 30 minutes in the background to save battery</string>
+    <string name="listen_together_not_configured">Rymusix Together is not set up. Please configure the server URL in: Rymusix Together &gt; Settings &gt; Server URL</string>
     <string name="listen_together_suggestion_received">%1$s suggested %2$s</string>
     <string name="listen_together_suggestion_sent">Suggestion sent to host!</string>
     <string name="listen_together_join_request_notification">%1$s wants to join the room</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notifications for Blaze Together events</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Notifications for Rymusix Together events</string>
     <string name="listen_together_room_created">Room created: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">The username cannot be changed while in a room</string>
     <string name="waiting_for_approval">Waiting for host approval…</string>
@@ -962,7 +962,7 @@
 
     <!-- Theme Palette Names -->
     <string name="palette_dynamic">Dynamic</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Crimson</string>
     <string name="palette_rose">Rose</string>
     <string name="palette_purple">Purple</string>
@@ -1383,7 +1383,7 @@
     <string name="edit_tags_reset">Use file tags</string>
     <string name="edit_tags_note">Shown in Rymusix only. The file itself is left alone, so other apps still see its original tags.</string>
     <string name="local_music_permission">Rymusix needs permission to read audio files</string>
-    <string name="blaze_greeting_default_name">Music Lover</string>
+    <string name="rymusix_greeting_default_name">Music Lover</string>
     <string name="star_on_github">Star Rymusix on GitHub</string>
     <string name="star_prompt_title">Getting on with Rymusix?</string>
     <string name="star_prompt_body">Rymusix is maintained independently and shared free of ads or tracking. A GitHub star helps more listeners discover it.</string>
@@ -1401,7 +1401,7 @@
     <string name="stop_downloading_confirm">Stop</string>
     <string name="keep_downloading">Keep downloading</string>
     <string name="removed_song_from_queue">Removed \"%s\" from the queue</string>
-    <string name="hint_together_settings">Blaze Together sync and room settings</string>
+    <string name="hint_together_settings">Rymusix Together sync and room settings</string>
     <string name="guest">Guest</string>
     <string name="manage_account">Manage your account</string>
     <string name="tap_to_sign_in">Tap to sign in</string>
@@ -1646,7 +1646,7 @@
     <string name="whats_new_wrapped_desc">Your top songs play as one flowing mix and every page moves with the beat. Open it from the card on Home.</string>
     <string name="whats_new_year_video_title">Your year as a <annotation type="accent">video</annotation></string>
     <string name="whats_new_year_video_desc">30 seconds of your top five with their real sound and lyrics. Share it from the greeting card.</string>
-    <string name="whats_new_together_page_title">A new <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">A new <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Host or join in one switch, paste a code or link, and see who is listening at a glance.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 more languages</annotation></string>
     <string name="whats_new_languages_desc">Every screen now in Swedish, Finnish, Norwegian, Tamil, Telugu, Malayalam, Punjabi, Persian, Malay and more.</string>
@@ -1685,8 +1685,8 @@
     <string name="whats_new_core_equalizer_desc">Drag each band, pick a preset, or import an AutoEQ profile for your headphones.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Sleep timer</annotation> stops the music for you</string>
     <string name="whats_new_core_sleep_timer_desc">Tap the moon in the player and pick the minutes, or stop at the end of the song.</string>
-    <!-- "Blaze" stays as it is; only "Together" may be translated -->
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> plays in sync with friends</string>
+    <!-- "Rymusix" stays as it is; only "Together" may be translated -->
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> plays in sync with friends</string>
     <string name="whats_new_core_together_desc">Share a room code and everyone hears the same song at the same moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Recognise</annotation> the song playing around you</string>
     <string name="whats_new_core_recognition_desc">Tap the sound wave in the search bar and Rymusix names the song.</string>

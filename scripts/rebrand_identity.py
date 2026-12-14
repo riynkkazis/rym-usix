@@ -11,7 +11,7 @@ SVG = ROOT / "branding" / "rymusix-mark.svg"
 IDENTITY = {"developer_role","developer_role_short","developer_bio","about_developer_role","about_me_body","made_with_love","star_prompt_body","star_prompt_body_short"}
 URLS = {
     "github_releases_url":"https://github.com/riynkkazis/rym-usix/releases",
-    "blazify_repo_url":"https://github.com/riynkkazis/rym-usix",
+    "rymusix_repo_url":"https://github.com/riynkkazis/rym-usix",
     "rymusix_repo_url":"https://github.com/riynkkazis/rym-usix",
     "developer_github_url":"https://github.com/riynkkazis",
     "developer_website_url":"https://github.com/riynkkazis",
@@ -21,7 +21,7 @@ DEFAULTS = {
     "developer_role_short":"Independent developer",
     "developer_bio":"Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.",
     "about_developer_role":"Independent developer",
-    "about_me_body":"I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.",
+    "about_me_body":"I maintain Rymusix, an Android music player derived from the Rymusix project. I continue its development while preserving credit to the original contributors and open-source licenses.",
     "made_with_love":"Made with ❤️ by riyank azis",
     "star_prompt_body":"Rymusix is maintained independently and shared free of ads or tracking. A GitHub star helps more listeners discover it.",
     "star_prompt_body_short":"A GitHub star helps more listeners discover Rymusix.",
@@ -30,61 +30,61 @@ TRANSLATIONS = {
  "values-in":{
   "developer_role":"Mengembangkan dan memelihara Rymusix","developer_role_short":"Pengembang independen",
   "developer_bio":"Pengembang independen yang memelihara Rymusix, pemutar musik Android berbasis komunitas. Kontributor proyek asli tetap dicantumkan dalam pemberitahuan proyek.",
-  "about_developer_role":"Pengembang independen","about_me_body":"Saya memelihara Rymusix, pemutar musik Android turunan dari proyek Blazify. Saya melanjutkan pengembangannya sambil tetap memberikan kredit kepada kontributor asli dan mempertahankan lisensi sumber terbuka.",
+  "about_developer_role":"Pengembang independen","about_me_body":"Saya memelihara Rymusix, pemutar musik Android turunan dari proyek Rymusix. Saya melanjutkan pengembangannya sambil tetap memberikan kredit kepada kontributor asli dan mempertahankan lisensi sumber terbuka.",
   "made_with_love":"Dibuat dengan ❤️ oleh riyank azis","star_prompt_body":"Rymusix dikelola secara independen dan dibagikan gratis tanpa iklan atau pelacakan. Bintang GitHub membantu lebih banyak pendengar menemukannya.",
   "star_prompt_body_short":"Bintang GitHub membantu lebih banyak orang menemukan Rymusix."},
  "values-es":{
   "developer_role":"Desarrolla y mantiene Rymusix","developer_role_short":"Desarrollador independiente",
   "developer_bio":"Desarrollador independiente que mantiene Rymusix, un reproductor de música para Android derivado de la comunidad. Los colaboradores originales aparecen acreditados en los avisos del proyecto.",
-  "about_developer_role":"Desarrollador independiente","about_me_body":"Mantengo Rymusix, un reproductor de música para Android derivado del proyecto Blazify. Continúo su desarrollo y conservo el reconocimiento a los colaboradores originales y las licencias de código abierto.",
+  "about_developer_role":"Desarrollador independiente","about_me_body":"Mantengo Rymusix, un reproductor de música para Android derivado del proyecto Rymusix. Continúo su desarrollo y conservo el reconocimiento a los colaboradores originales y las licencias de código abierto.",
   "made_with_love":"Hecho con ❤️ por riyank azis","star_prompt_body":"Rymusix se mantiene de forma independiente y se ofrece gratis, sin anuncios ni seguimiento. Una estrella en GitHub ayuda a que más personas lo descubran.",
   "star_prompt_body_short":"Una estrella en GitHub ayuda a más personas a descubrir Rymusix."},
  "values-ja":{
   "developer_role":"Rymusixの開発と保守","developer_role_short":"個人開発者",
   "developer_bio":"コミュニティ由来のAndroid音楽プレーヤー、Rymusixを保守する独立開発者です。元のプロジェクトの貢献者はプロジェクトの告知に記載しています。",
-  "about_developer_role":"個人開発者","about_me_body":"Blazifyプロジェクトから派生したAndroid音楽プレーヤー、Rymusixを保守しています。元の貢献者への謝辞とオープンソースライセンスを尊重しながら開発を続けています。",
+  "about_developer_role":"個人開発者","about_me_body":"Rymusixプロジェクトから派生したAndroid音楽プレーヤー、Rymusixを保守しています。元の貢献者への謝辞とオープンソースライセンスを尊重しながら開発を続けています。",
   "made_with_love":"❤️ riyank azis が開発","star_prompt_body":"Rymusixは独立して保守され、広告やトラッキングなしで無料公開されています。GitHubのスターは、より多くの人にこのアプリを知ってもらう助けになります。",
   "star_prompt_body_short":"GitHubのスターでRymusixを広めることができます。"},
  "values-fr":{
   "developer_role":"Développe et maintient Rymusix","developer_role_short":"Développeur indépendant",
   "developer_bio":"Développeur indépendant qui maintient Rymusix, un lecteur de musique Android issu d’un projet communautaire. Les contributeurs d’origine sont crédités dans les mentions du projet.",
-  "about_developer_role":"Développeur indépendant","about_me_body":"Je maintiens Rymusix, un lecteur de musique Android dérivé du projet Blazify. Je poursuis son développement tout en préservant le crédit aux contributeurs d’origine et le respect des licences libres.",
+  "about_developer_role":"Développeur indépendant","about_me_body":"Je maintiens Rymusix, un lecteur de musique Android dérivé du projet Rymusix. Je poursuis son développement tout en préservant le crédit aux contributeurs d’origine et le respect des licences libres.",
   "made_with_love":"Fait avec ❤️ par riyank azis","star_prompt_body":"Rymusix est maintenu de manière indépendante et proposé gratuitement, sans publicité ni suivi. Une étoile sur GitHub aide d’autres personnes à le découvrir.",
   "star_prompt_body_short":"Une étoile sur GitHub aide d’autres personnes à découvrir Rymusix."},
  "values-de":{
   "developer_role":"Entwickelt und pflegt Rymusix","developer_role_short":"Unabhängiger Entwickler",
   "developer_bio":"Unabhängiger Entwickler, der Rymusix pflegt, einen gemeinschaftlich entstandenen Android-Musikplayer. Die ursprünglichen Mitwirkenden sind in den Projekthinweisen aufgeführt.",
-  "about_developer_role":"Unabhängiger Entwickler","about_me_body":"Ich pflege Rymusix, einen Android-Musikplayer, der aus dem Blazify-Projekt hervorgegangen ist. Ich setze die Entwicklung fort und würdige dabei die ursprünglichen Mitwirkenden sowie die Open-Source-Lizenzen.",
+  "about_developer_role":"Unabhängiger Entwickler","about_me_body":"Ich pflege Rymusix, einen Android-Musikplayer, der aus dem Rymusix-Projekt hervorgegangen ist. Ich setze die Entwicklung fort und würdige dabei die ursprünglichen Mitwirkenden sowie die Open-Source-Lizenzen.",
   "made_with_love":"Mit ❤️ von riyank azis erstellt","star_prompt_body":"Rymusix wird unabhängig gepflegt und kostenlos ohne Werbung oder Tracking bereitgestellt. Ein GitHub-Stern hilft anderen, die App zu entdecken.",
   "star_prompt_body_short":"Ein GitHub-Stern hilft anderen, Rymusix zu entdecken."},
  "values-zh-rCN":{
   "developer_role":"开发并维护 Rymusix","developer_role_short":"独立开发者",
   "developer_bio":"负责维护 Rymusix 的独立开发者。这是一款社区衍生的 Android 音乐播放器，原项目贡献者已在项目声明中注明。",
-  "about_developer_role":"独立开发者","about_me_body":"我负责维护 Rymusix。这是一款衍生自 Blazify 项目的 Android 音乐播放器。我会在继续开发的同时保留对原始贡献者和开源许可证的致谢。",
+  "about_developer_role":"独立开发者","about_me_body":"我负责维护 Rymusix。这是一款衍生自 Rymusix 项目的 Android 音乐播放器。我会在继续开发的同时保留对原始贡献者和开源许可证的致谢。",
   "made_with_love":"由 riyank azis 用 ❤️ 制作","star_prompt_body":"Rymusix 由独立开发者维护，免费提供且没有广告或跟踪。给 GitHub 项目点亮星标，可以帮助更多人发现它。",
   "star_prompt_body_short":"GitHub 星标可以帮助更多人发现 Rymusix."},
  "values-pt-rBR":{
   "developer_role":"Desenvolve e mantém o Rymusix","developer_role_short":"Desenvolvedor independente",
   "developer_bio":"Desenvolvedor independente que mantém o Rymusix, um reprodutor de música para Android derivado da comunidade. Os colaboradores originais são creditados nos avisos do projeto.",
-  "about_developer_role":"Desenvolvedor independente","about_me_body":"Mantenho o Rymusix, um reprodutor de música para Android derivado do projeto Blazify. Continuo seu desenvolvimento preservando os créditos aos colaboradores originais e as licenças de código aberto.",
+  "about_developer_role":"Desenvolvedor independente","about_me_body":"Mantenho o Rymusix, um reprodutor de música para Android derivado do projeto Rymusix. Continuo seu desenvolvimento preservando os créditos aos colaboradores originais e as licenças de código aberto.",
   "made_with_love":"Feito com ❤️ por riyank azis","star_prompt_body":"O Rymusix é mantido de forma independente e distribuído gratuitamente, sem anúncios ou rastreamento. Uma estrela no GitHub ajuda mais pessoas a descobri-lo.",
   "star_prompt_body_short":"Uma estrela no GitHub ajuda mais pessoas a descobrir o Rymusix."},
  "values-ru":{
   "developer_role":"Разрабатывает и поддерживает Rymusix","developer_role_short":"Независимый разработчик",
   "developer_bio":"Независимый разработчик, поддерживающий Rymusix — музыкальный проигрыватель для Android, созданный на основе сообщества. Авторы исходного проекта указаны в уведомлениях проекта.",
-  "about_developer_role":"Независимый разработчик","about_me_body":"Я поддерживаю Rymusix — музыкальный проигрыватель для Android, созданный на основе проекта Blazify. Я продолжаю его развитие, сохраняя благодарность первоначальным участникам и соблюдая лицензии с открытым исходным кодом.",
+  "about_developer_role":"Независимый разработчик","about_me_body":"Я поддерживаю Rymusix — музыкальный проигрыватель для Android, созданный на основе проекта Rymusix. Я продолжаю его развитие, сохраняя благодарность первоначальным участникам и соблюдая лицензии с открытым исходным кодом.",
   "made_with_love":"С ❤️ от riyank azis","star_prompt_body":"Rymusix поддерживается независимо и распространяется бесплатно, без рекламы и отслеживания. Звезда на GitHub поможет большему числу людей узнать о проекте.",
   "star_prompt_body_short":"Звезда на GitHub поможет большему числу людей узнать о Rymusix."},
  "values-vi":{
   "developer_role":"Phát triển và duy trì Rymusix","developer_role_short":"Nhà phát triển độc lập",
   "developer_bio":"Nhà phát triển độc lập duy trì Rymusix, trình phát nhạc Android có nguồn gốc từ cộng đồng. Những người đóng góp cho dự án gốc được ghi nhận trong thông báo của dự án.",
-  "about_developer_role":"Nhà phát triển độc lập","about_me_body":"Tôi duy trì Rymusix, trình phát nhạc Android được phát triển từ dự án Blazify. Tôi tiếp tục phát triển ứng dụng đồng thời giữ nguyên ghi nhận dành cho những người đóng góp ban đầu và giấy phép nguồn mở.",
+  "about_developer_role":"Nhà phát triển độc lập","about_me_body":"Tôi duy trì Rymusix, trình phát nhạc Android được phát triển từ dự án Rymusix. Tôi tiếp tục phát triển ứng dụng đồng thời giữ nguyên ghi nhận dành cho những người đóng góp ban đầu và giấy phép nguồn mở.",
   "made_with_love":"Được làm bằng ❤️ bởi riyank azis","star_prompt_body":"Rymusix được duy trì độc lập và cung cấp miễn phí, không quảng cáo hoặc theo dõi. Một lượt gắn sao trên GitHub giúp nhiều người biết đến ứng dụng hơn.",
   "star_prompt_body_short":"Một lượt gắn sao trên GitHub giúp nhiều người khám phá Rymusix."},
  "values-ko":{
   "developer_role":"Rymusix 개발 및 유지 관리","developer_role_short":"독립 개발자",
   "developer_bio":"커뮤니티 기반 Android 음악 플레이어 Rymusix를 유지 관리하는 독립 개발자입니다. 원 프로젝트 기여자는 프로젝트 고지에 명시되어 있습니다.",
-  "about_developer_role":"독립 개발자","about_me_body":"Blazify 프로젝트에서 파생된 Android 음악 플레이어 Rymusix를 유지 관리합니다. 원래 기여자에 대한 크레딧과 오픈 소스 라이선스를 지키면서 개발을 이어갑니다.",
+  "about_developer_role":"독립 개발자","about_me_body":"Rymusix 프로젝트에서 파생된 Android 음악 플레이어 Rymusix를 유지 관리합니다. 원래 기여자에 대한 크레딧과 오픈 소스 라이선스를 지키면서 개발을 이어갑니다.",
   "made_with_love":"❤️로 만든 사람: riyank azis","star_prompt_body":"Rymusix는 독립적으로 유지 관리되며 광고나 추적 없이 무료로 제공됩니다. GitHub 별표는 더 많은 사람이 앱을 발견하는 데 도움이 됩니다.",
   "star_prompt_body_short":"GitHub 별표를 통해 더 많은 사람이 Rymusix를 발견할 수 있습니다."}
 }
@@ -118,7 +118,7 @@ def normalize_xml(path: Path) -> bool:
         elif key == "app_name" and default:
             value = "Rymusix"
         elif key != "about_me_body":
-            value = value.replace("BLAZIFY", "RYMUSIX").replace("Blazify", "Rymusix").replace("blazify", "rymusix")
+            value = value.replace("RYMUSIX", "RYMUSIX").replace("Rymusix", "Rymusix").replace("rymusix", "rymusix")
         prefix = m.group("prefix")
         if old_key != key:
             prefix = re.sub(r'name="[^"]+"', f'name="{key}"', prefix, count=1)
@@ -167,8 +167,8 @@ def make_assets() -> int:
     nd = res / "drawable-nodpi"
     nd.mkdir(parents=True, exist_ok=True)
     for name, im in [
-        ("blaze_logo.png", color), ("blaze_logo_white.png", white),
-        ("blaze_logo_headphones.png", color), ("blaze_logo_headphones_white.png", white),
+        ("rymusix_logo.png", color), ("rymusix_logo_white.png", white),
+        ("rymusix_logo_headphones.png", color), ("rymusix_logo_headphones_white.png", white),
         ("rymusix_logo_mono.png", black)
     ]:
         im.save(nd / name, "PNG", optimize=True)
@@ -176,7 +176,7 @@ def make_assets() -> int:
     for density, (fgsize, iconsize) in densities.items():
         folder = res / ("mipmap-" + density)
         folder.mkdir(parents=True, exist_ok=True)
-        fit(src, fgsize, 0.86).save(folder / "ic_launcher_fg_blaze.png", "PNG", optimize=True)
+        fit(src, fgsize, 0.86).save(folder / "ic_launcher_fg_rymusix.png", "PNG", optimize=True)
         icon = app_icon(src, iconsize)
         icon.save(folder / "ic_launcher.webp", "WEBP", quality=96, method=6)
         icon.save(folder / "ic_launcher_round.webp", "WEBP", quality=96, method=6)
@@ -200,9 +200,9 @@ def make_assets() -> int:
 
 def update_xml() -> int:
     files = {
-      ROOT / "app/src/main/res/drawable/app_logo.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/blaze_logo" android:gravity="center" />\n',
-      ROOT / "app/src/main/res/drawable/splash_icon_animated.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/blaze_logo" android:gravity="center" />\n',
-      ROOT / "app/src/main/res/drawable/ic_launcher_static_foreground.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/blaze_logo" android:gravity="center" />\n',
+      ROOT / "app/src/main/res/drawable/app_logo.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/rymusix_logo" android:gravity="center" />\n',
+      ROOT / "app/src/main/res/drawable/splash_icon_animated.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/rymusix_logo" android:gravity="center" />\n',
+      ROOT / "app/src/main/res/drawable/ic_launcher_static_foreground.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/rymusix_logo" android:gravity="center" />\n',
       ROOT / "app/src/main/res/drawable/ic_launcher_monochrome.xml": '<?xml version="1.0" encoding="utf-8"?>\n<bitmap xmlns:android="http://schemas.android.com/apk/res/android" android:src="@drawable/rymusix_logo_mono" android:gravity="center" />\n',
       ROOT / "app/src/main/res/values/ic_launcher_background.xml": '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#080B2C</color>\n</resources>\n',
     }
@@ -218,7 +218,7 @@ def update_xml() -> int:
     ]:
         if path.exists():
             old = path.read_text(encoding="utf-8")
-            new = old.replace("Blazify", "Rymusix")
+            new = old.replace("Rymusix", "Rymusix")
             if new != old:
                 path.write_text(new, encoding="utf-8")
                 count += 1
@@ -229,12 +229,12 @@ def update_gradle() -> bool:
     original = path.read_text(encoding="utf-8")
     lines = original.splitlines()
     assignments = {
-        "val applicationIdOverride =": 'val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("BLAZIFY_APPLICATION_ID"))?.takeIf { it.isNotBlank() }',
-        "val appNameOverride =": 'val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("BLAZIFY_APP_NAME"))?.takeIf { it.isNotBlank() }',
-        "val debugKeystorePathOverride =": 'val debugKeystorePathOverride = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PATH"))?.takeIf { it.isNotBlank() }',
-        "val debugKeystorePassword =": 'val debugKeystorePassword = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PASSWORD") ?: System.getenv("BLAZIFY_DEBUG_KEYSTORE_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
-        "val debugKeyAlias =": 'val debugKeyAlias = (System.getenv("RYMUSIX_DEBUG_KEY_ALIAS") ?: System.getenv("BLAZIFY_DEBUG_KEY_ALIAS"))?.takeIf { it.isNotBlank() } ?: "androiddebugkey"',
-        "val debugKeyPassword =": 'val debugKeyPassword = (System.getenv("RYMUSIX_DEBUG_KEY_PASSWORD") ?: System.getenv("BLAZIFY_DEBUG_KEY_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
+        "val applicationIdOverride =": 'val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("RYMUSIX_APPLICATION_ID"))?.takeIf { it.isNotBlank() }',
+        "val appNameOverride =": 'val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("RYMUSIX_APP_NAME"))?.takeIf { it.isNotBlank() }',
+        "val debugKeystorePathOverride =": 'val debugKeystorePathOverride = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH") ?: System.getenv("RYMUSIX_DEBUG_KEYSTORE_PATH"))?.takeIf { it.isNotBlank() }',
+        "val debugKeystorePassword =": 'val debugKeystorePassword = (System.getenv("RYMUSIX_DEBUG_KEYSTORE_PASSWORD") ?: System.getenv("RYMUSIX_DEBUG_KEYSTORE_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
+        "val debugKeyAlias =": 'val debugKeyAlias = (System.getenv("RYMUSIX_DEBUG_KEY_ALIAS") ?: System.getenv("RYMUSIX_DEBUG_KEY_ALIAS"))?.takeIf { it.isNotBlank() } ?: "androiddebugkey"',
+        "val debugKeyPassword =": 'val debugKeyPassword = (System.getenv("RYMUSIX_DEBUG_KEY_PASSWORD") ?: System.getenv("RYMUSIX_DEBUG_KEY_PASSWORD"))?.takeIf { it.isNotBlank() } ?: "android"',
     }
     updated_lines = []
     for line in lines:
@@ -247,8 +247,8 @@ def update_gradle() -> bool:
             line = line.replace("compileSdk = 36", "compileSdk = 37")
         updated_lines.append(line)
     updated = "\n".join(updated_lines) + ("\n" if original.endswith("\n") else "")
-    updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.blazify.music"')
-    anchor = 'val baseApplicationId = "com.blazify.music"'
+    updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.rymusix.music"')
+    anchor = 'val baseApplicationId = "com.rymusix.music"'
     note = "// Stable package identity retained so existing installs can update in place.\n" + anchor
     if note not in updated:
         updated = updated.replace(anchor, note, 1)
@@ -259,17 +259,17 @@ def update_gradle() -> bool:
 
 
 def rename_legacy_paths_and_packages() -> tuple[int, int]:
-    """Rename legacy Blazify paths and package namespaces without changing app ID or service credentials."""
+    """Rename legacy Rymusix paths and package namespaces without changing app ID or service credentials."""
     renamed = 0
     changed = 0
 
     def new_name(name: str) -> str:
-        return (name.replace("BLAZIFY", "RYMUSIX")
-                    .replace("Blazify", "Rymusix")
-                    .replace("blazify", "rymusix")
-                    .replace("BLAZE", "RYMUSIX")
-                    .replace("Blaze", "Rymusix")
-                    .replace("blaze", "rymusix"))
+        return (name.replace("RYMUSIX", "RYMUSIX")
+                    .replace("Rymusix", "Rymusix")
+                    .replace("rymusix", "rymusix")
+                    .replace("RYMUSIX", "RYMUSIX")
+                    .replace("Rymusix", "Rymusix")
+                    .replace("rymusix", "rymusix"))
 
     # Rename files and directories bottom-up so nested package paths remain valid.
     for current, dirs, files in __import__("os").walk(ROOT, topdown=True):
@@ -301,22 +301,22 @@ def rename_legacy_paths_and_packages() -> tuple[int, int]:
             original = path.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
             continue
-        updated = original.replace("com.blazify", "com.rymusix")
+        updated = original.replace("com.rymusix", "com.rymusix")
         # Keep Android's applicationId stable so existing package identity is not silently broken.
         if path.name == "build.gradle.kts" and path.parent.name == "app":
-            updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.blazify.music"')
+            updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.rymusix.music"')
         # Discord credentials/application branding and donation QR content are intentionally deferred.
         normalized = path.as_posix().lower()
         is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
         is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
         is_build_identity_config = path.as_posix().endswith("app/build.gradle.kts")
         if not is_discord_config and not is_donation_qr and not is_build_identity_config:
-            updated = (updated.replace("BLAZIFY", "RYMUSIX")
-                              .replace("Blazify", "Rymusix")
-                              .replace("blazify", "rymusix")
-                              .replace("BLAZE", "RYMUSIX")
-                              .replace("Blaze", "Rymusix")
-                              .replace("blaze", "rymusix"))
+            updated = (updated.replace("RYMUSIX", "RYMUSIX")
+                              .replace("Rymusix", "Rymusix")
+                              .replace("rymusix", "rymusix")
+                              .replace("RYMUSIX", "RYMUSIX")
+                              .replace("Rymusix", "Rymusix")
+                              .replace("rymusix", "rymusix"))
         if updated != original:
             path.write_text(updated, encoding="utf-8")
             changed += 1
@@ -336,11 +336,11 @@ def main():
     print(f"Legacy paths renamed: {renamed_paths}")
     print(f"Source/config files updated: {renamed_refs}")
     print(f"Resource XML files changed: {changed}")
-    print(f"RYMUSIX_* environment aliases added (legacy BLAZIFY_* still accepted): {gradle}")
+    print(f"RYMUSIX_* environment aliases added (legacy RYMUSIX_* still accepted): {gradle}")
     print(f"Brand image assets generated: {assets}")
     print(f"Drawable/icon XML files updated: {xml}")
     print("Deferred untouched: donation QR strings/assets and Discord configuration.")
-    print("Compatibility retained: applicationId com.blazify.music and existing deep links; namespace migrated to com.rymusix.music.")
+    print("Compatibility retained: applicationId com.rymusix.music and existing deep links; namespace migrated to com.rymusix.music.")
 
 if __name__ == "__main__":
     main()

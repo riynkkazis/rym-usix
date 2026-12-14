@@ -659,9 +659,9 @@
     <string name="widget_recognizer_channel_name">Pengecaman Muzik</string>
     <string name="widget_recognizer_channel_desc">Menunjukkan pemberitahuan semasa mengenal pasti lagu daripada widget</string>
     <string name="widget_recognizer_notification_text">Merakam audio untuk mengenal pasti lagu…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL pelayan</string>
     <string name="listen_together_choose_server">Pilih pelayan</string>
     <string name="listen_together_custom_server">Pelayan tersuai</string>
@@ -692,16 +692,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Luluskan dan masukkan cadangan lagu daripada tetamu ke barisan secara automatik</string>
     <string name="listen_together_sync_volume">Segerakkan kelantangan hos</string>
     <string name="listen_together_sync_volume_desc">Tetamu akan mengikut tahap kelantangan hos</string>
-    <string name="listen_together_in_top_bar">Blaze Together di bar atas</string>
-    <string name="listen_together_in_top_bar_desc">Tunjukkan Blaze Together di bar aplikasi atas dan bukan di bar navigasi</string>
+    <string name="listen_together_in_top_bar">Rymusix Together di bar atas</string>
+    <string name="listen_together_in_top_bar_desc">Tunjukkan Rymusix Together di bar aplikasi atas dan bukan di bar navigasi</string>
     <string name="listen_together_description">Dengar muzik bersama rakan anda secara masa nyata. Cipta bilik untuk menjadi hos, atau sertai bilik sedia ada dengan kod</string>
-    <string name="listen_together_background_disconnect_note">NOTA: Apabila anda disambungkan tetapi tidak berada dalam bilik, Blaze Together akan terputus selepas 30 minit di latar belakang untuk menjimatkan bateri</string>
-    <string name="listen_together_not_configured">Blaze Together belum disediakan. Sila konfigurasikan URL pelayan dalam: Blaze Together &gt; Tetapan &gt; URL pelayan</string>
+    <string name="listen_together_background_disconnect_note">NOTA: Apabila anda disambungkan tetapi tidak berada dalam bilik, Rymusix Together akan terputus selepas 30 minit di latar belakang untuk menjimatkan bateri</string>
+    <string name="listen_together_not_configured">Rymusix Together belum disediakan. Sila konfigurasikan URL pelayan dalam: Rymusix Together &gt; Tetapan &gt; URL pelayan</string>
     <string name="listen_together_suggestion_received">%1$s mencadangkan %2$s</string>
     <string name="listen_together_suggestion_sent">Cadangan dihantar kepada hos!</string>
     <string name="listen_together_join_request_notification">%1$s mahu menyertai bilik</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Pemberitahuan untuk peristiwa Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Pemberitahuan untuk peristiwa Rymusix Together</string>
     <string name="listen_together_room_created">Bilik dicipta: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Nama pengguna tidak boleh ditukar semasa berada dalam bilik</string>
     <string name="waiting_for_approval">Menunggu kelulusan hos…</string>
@@ -836,7 +836,7 @@
     <string name="crash_close">Tutup</string>
     <string name="crash_no_log">Tiada log ranap tersedia</string>
     <string name="palette_dynamic">Dinamik</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Merah Tua</string>
     <string name="palette_rose">Mawar</string>
     <string name="palette_purple">Ungu</string>
@@ -1194,7 +1194,7 @@
     <string name="edit_tags_reset">Gunakan tag fail</string>
     <string name="edit_tags_note">Hanya ditunjukkan dalam Rymusix. Fail itu sendiri tidak diubah, jadi aplikasi lain masih melihat tag asalnya.</string>
     <string name="local_music_permission">Rymusix memerlukan kebenaran untuk membaca fail audio</string>
-    <string name="blaze_greeting_default_name">Peminat Muzik</string>
+    <string name="rymusix_greeting_default_name">Peminat Muzik</string>
     <string name="star_on_github">Beri bintang kepada Rymusix di GitHub</string>
     <string name="star_prompt_title">Seronok menggunakan Rymusix?</string>
     <string name="star_prompt_yes">Beri bintang</string>
@@ -1211,7 +1211,7 @@
     <string name="stop_downloading_confirm">Hentikan</string>
     <string name="keep_downloading">Teruskan memuat turun</string>
     <string name="removed_song_from_queue">\"%s\" dibuang daripada barisan</string>
-    <string name="hint_together_settings">Tetapan segerak dan bilik Blaze Together</string>
+    <string name="hint_together_settings">Tetapan segerak dan bilik Rymusix Together</string>
     <string name="guest">Tetamu</string>
     <string name="manage_account">Urus akaun anda</string>
     <string name="tap_to_sign_in">Ketik untuk log masuk</string>
@@ -1404,7 +1404,7 @@
     <string name="whats_new_wrapped_desc">Lagu teratas anda dimainkan sebagai satu campuran yang lancar dan setiap halaman bergerak mengikut rentak. Bukanya dari kad di Utama.</string>
     <string name="whats_new_year_video_title">Tahun anda <annotation type="accent">dalam video</annotation></string>
     <string name="whats_new_year_video_desc">30 saat daripada lima lagu teratas anda dengan bunyi dan lirik sebenar. Kongsikannya dari kad ucapan.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> yang baharu</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> yang baharu</string>
     <string name="whats_new_together_page_desc">Jadi hos atau sertai dengan satu suis, tampal kod atau pautan, dan lihat sekali imbas siapa yang sedang mendengar.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 bahasa baharu</annotation></string>
     <string name="whats_new_languages_desc">Setiap skrin kini dalam bahasa Sweden, Finland, Norway, Tamil, Telugu, Malayalam, Punjabi, Parsi, Melayu dan banyak lagi.</string>
@@ -1436,7 +1436,7 @@
     <string name="whats_new_core_equalizer_desc">Seret setiap jalur, pilih pratetap, atau import profil AutoEQ untuk fon kepala anda.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Pemasa tidur</annotation> menghentikan muzik untuk anda</string>
     <string name="whats_new_core_sleep_timer_desc">Ketik ikon bulan dalam pemain dan pilih minit, atau berhenti di penghujung lagu.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> main serentak dengan rakan</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> main serentak dengan rakan</string>
     <string name="whats_new_core_together_desc">Kongsi kod bilik dan semua orang mendengar lagu yang sama pada saat yang sama.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Kenal pasti</annotation> lagu yang dimainkan di sekeliling anda</string>
     <string name="whats_new_core_recognition_desc">Ketik gelombang bunyi di bar carian dan Rymusix akan menamakan lagu itu.</string>

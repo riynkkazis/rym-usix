@@ -598,9 +598,9 @@
     <string name="widget_recognizer_channel_name">संगीत पहचान</string>
     <string name="widget_recognizer_channel_desc">विजेट से गाना पहचानते समय सूचना दिखाता है</string>
     <string name="widget_recognizer_notification_text">गाना पहचानने के लिए आवाज़ रिकॉर्ड हो रही है…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">सर्वर URL</string>
     <string name="listen_together_choose_server">सर्वर चुनें</string>
     <string name="listen_together_custom_server">अपना सर्वर</string>
@@ -630,16 +630,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">मेहमानों के सुझाए गाने अपने आप मंज़ूर करके कतार में जोड़ें</string>
     <string name="listen_together_sync_volume">होस्ट का वॉल्यूम सिंक करें</string>
     <string name="listen_together_sync_volume_desc">मेहमानों का वॉल्यूम होस्ट के वॉल्यूम जितना रहेगा</string>
-    <string name="listen_together_in_top_bar">Blaze Together ऊपर वाले बार में</string>
-    <string name="listen_together_in_top_bar_desc">Blaze Together को नेविगेशन बार की जगह ऊपर वाले ऐप बार में दिखाएँ</string>
+    <string name="listen_together_in_top_bar">Rymusix Together ऊपर वाले बार में</string>
+    <string name="listen_together_in_top_bar_desc">Rymusix Together को नेविगेशन बार की जगह ऊपर वाले ऐप बार में दिखाएँ</string>
     <string name="listen_together_description">दोस्तों के साथ एक ही समय पर संगीत सुनें। होस्ट करने के लिए रूम बनाएँ, या कोड से किसी मौजूदा रूम में जुड़ें</string>
-    <string name="listen_together_background_disconnect_note">नोट: कनेक्ट होने पर भी अगर आप किसी रूम में नहीं हैं, तो बैटरी बचाने के लिए Blaze Together 30 मिनट बैकग्राउंड में रहने के बाद डिस्कनेक्ट हो जाता है</string>
-    <string name="listen_together_not_configured">Blaze Together सेट नहीं है। कृपया यहाँ सर्वर URL सेट करें: Blaze Together &gt; सेटिंग &gt; सर्वर URL</string>
+    <string name="listen_together_background_disconnect_note">नोट: कनेक्ट होने पर भी अगर आप किसी रूम में नहीं हैं, तो बैटरी बचाने के लिए Rymusix Together 30 मिनट बैकग्राउंड में रहने के बाद डिस्कनेक्ट हो जाता है</string>
+    <string name="listen_together_not_configured">Rymusix Together सेट नहीं है। कृपया यहाँ सर्वर URL सेट करें: Rymusix Together &gt; सेटिंग &gt; सर्वर URL</string>
     <string name="listen_together_suggestion_received">%1$s ने %2$s सुझाया</string>
     <string name="listen_together_suggestion_sent">सुझाव होस्ट को भेज दिया गया!</string>
     <string name="listen_together_join_request_notification">%1$s रूम में जुड़ना चाहते हैं</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Blaze Together से जुड़ी सूचनाएँ</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Rymusix Together से जुड़ी सूचनाएँ</string>
     <string name="listen_together_room_created">रूम बन गया: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">रूम में रहते हुए यूज़रनेम नहीं बदला जा सकता</string>
     <string name="waiting_for_approval">होस्ट की मंज़ूरी का इंतज़ार…</string>
@@ -741,7 +741,7 @@
     <string name="crash_close">बंद करें</string>
     <string name="crash_no_log">कोई क्रैश लॉग उपलब्ध नहीं</string>
     <string name="palette_dynamic">डायनैमिक</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">गहरा लाल</string>
     <string name="palette_rose">गुलाबी</string>
     <string name="palette_purple">बैंगनी</string>
@@ -1090,7 +1090,7 @@
     <string name="edit_tags_reset">फ़ाइल के टैग इस्तेमाल करें</string>
     <string name="edit_tags_note">यह सिर्फ़ Rymusix में दिखेगा। फ़ाइल नहीं बदली जाती, इसलिए दूसरे ऐप्स में उसके असली टैग ही दिखेंगे।</string>
     <string name="local_music_permission">Rymusix को ऑडियो फ़ाइलें पढ़ने की अनुमति चाहिए</string>
-    <string name="blaze_greeting_default_name">संगीत प्रेमी</string>
+    <string name="rymusix_greeting_default_name">संगीत प्रेमी</string>
     <string name="star_on_github">GitHub पर Rymusix को स्टार दें</string>
     <string name="star_prompt_title">Rymusix पसंद आ रहा है?</string>
     <string name="star_prompt_yes">स्टार दें</string>
@@ -1101,7 +1101,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">कनेक्शन</string>
     <string name="hint_integrations">Discord Rich Presence, Last.fm स्क्रॉबलिंग</string>
-    <string name="hint_together_settings">Blaze Together की सिंक और रूम सेटिंग</string>
+    <string name="hint_together_settings">Rymusix Together की सिंक और रूम सेटिंग</string>
     <string name="guest">मेहमान</string>
     <string name="manage_account">अपना खाता मैनेज करें</string>
     <string name="tap_to_sign_in">साइन इन करने के लिए टैप करें</string>
@@ -1411,7 +1411,7 @@
     <string name="whats_new_wrapped_desc">आपके टॉप गाने एक बहते मिक्स की तरह बजते हैं और हर पेज बीट के साथ थिरकता है। इसे मुख्य स्थान के कार्ड से खोलें।</string>
     <string name="whats_new_year_video_title">आपका साल <annotation type="accent">वीडियो में</annotation></string>
     <string name="whats_new_year_video_desc">आपके टॉप पाँच गानों के 30 सेकंड, असली आवाज़ और बोल के साथ। इसे स्वागत कार्ड से शेयर करें।</string>
-    <string name="whats_new_together_page_title">नया <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">नया <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">एक स्विच से होस्ट करें या जुड़ें, कोड या लिंक पेस्ट करें, और एक नज़र में देखें कि कौन सुन रहा है।</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 और भाषाएँ</annotation></string>
     <string name="whats_new_languages_desc">हर स्क्रीन अब स्वीडिश, फ़िनिश, नॉर्वेजियन, तमिल, तेलुगु, मलयालम, पंजाबी, फ़ारसी, मलय और दूसरी भाषाओं में।</string>
@@ -1445,7 +1445,7 @@
     <string name="whats_new_core_equalizer_desc">हर बैंड को खींचें, कोई प्रीसेट चुनें, या अपने हेडफ़ोन के लिए AutoEQ प्रोफ़ाइल इंपोर्ट करें।</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">स्लीप टाइमर</annotation> आपके लिए संगीत रोक देता है</string>
     <string name="whats_new_core_sleep_timer_desc">प्लेयर में चाँद पर टैप करें और मिनट चुनें, या गाने के अंत में रोकें।</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> दोस्तों के साथ एक साथ बजाता है</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> दोस्तों के साथ एक साथ बजाता है</string>
     <string name="whats_new_core_together_desc">रूम कोड शेयर करें और सब एक ही पल में एक ही गाना सुनें।</string>
     <string name="whats_new_core_recognition_title">आसपास बज रहे गाने को <annotation type="accent">पहचानें</annotation></string>
     <string name="whats_new_core_recognition_desc">खोज बार में ध्वनि तरंग पर टैप करें और Rymusix गाने का नाम बता देगा।</string>

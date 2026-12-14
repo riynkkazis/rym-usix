@@ -332,12 +332,12 @@
     <string name="listen_together_logs">Log koneksi</string>
     <string name="listen_together_no_logs">Belum ada log</string>
     <string name="listen_together_description">Dengarkan musik bersama teman Anda secara real time. Buat ruangan untuk menjadi host, atau bergabung ke ruangan yang ada dengan kode</string>
-    <string name="listen_together_background_disconnect_note">CATATAN: Saat Anda terhubung tetapi tidak berada di ruangan, Blaze Together memutus koneksi setelah 30 menit di latar belakang untuk menghemat baterai</string>
-    <string name="listen_together_not_configured">Blaze Together belum dikonfigurasi. Harap atur URL server di: Blaze Together &gt; Pengaturan &gt; URL Server</string>
+    <string name="listen_together_background_disconnect_note">CATATAN: Saat Anda terhubung tetapi tidak berada di ruangan, Rymusix Together memutus koneksi setelah 30 menit di latar belakang untuk menghemat baterai</string>
+    <string name="listen_together_not_configured">Rymusix Together belum dikonfigurasi. Harap atur URL server di: Rymusix Together &gt; Pengaturan &gt; URL Server</string>
     <string name="listen_together_suggestion_sent">Saran terkirim ke host!</string>
     <string name="listen_together_join_request_notification">%1$s ingin bergabung ke sesi</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notifikasi untuk acara Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Notifikasi untuk acara Rymusix Together</string>
     <string name="listen_together_room_created">Sesi dibuat: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Nama pengguna tidak dapat diubah saat berada di dalam ruangan</string>
     <string name="waiting_for_approval">Menunggu persetujuan host…</string>
@@ -361,7 +361,7 @@
     <string name="copied_to_clipboard">Disalin ke papan klip</string>
     <string name="not_set">Belum diatur</string>
     <string name="listen_together_connected">Terhubung</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL Server</string>
     <string name="listen_together_username">Nama pengguna</string>
     <string name="listen_together_suggestion_received">%1$s menyarankan %2$s</string>
@@ -416,7 +416,7 @@
     <string name="tap_to_play">Ketuk untuk membuka Rymusix</string>
     <string name="widget_music_player">Pemutar Musik</string>
     <string name="widget_turntable">Meja putar</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="listen_together_choose_server">Pilih server</string>
     <string name="listen_together_custom_server">Server kustom</string>
     <string name="listen_together_use_custom_server">Gunakan server kustom</string>
@@ -468,8 +468,8 @@
     <string name="crossfade_beta_message">Crossfade adalah fitur baru dan mungkin memiliki bug. Jika Anda mengalami masalah apa pun, harap laporkan.\n\nCATATAN: Fitur ini menonaktifkan audio offload karena keterbatasan teknis</string>
     <string name="audio_offload_disabled_by_crossfade">Dinonaktifkan karena crossfade aktif</string>
     <string name="hide_youtube_shorts">Sembunyikan YouTube Shorts</string>
-    <string name="listen_together_in_top_bar">Blaze Together di bilah atas</string>
-    <string name="listen_together_in_top_bar_desc">Tampilkan Blaze Together di bilah aplikasi atas alih-alih bilah navigasi</string>
+    <string name="listen_together_in_top_bar">Rymusix Together di bilah atas</string>
+    <string name="listen_together_in_top_bar_desc">Tampilkan Rymusix Together di bilah aplikasi atas alih-alih bilah navigasi</string>
     <string name="ai_translation_literal_desc">Menerjemahkan makna ke dalam bahasa target</string>
     <string name="ai_translation_transcribed_desc">Mengonversi pengucapan ke dalam aksara target</string>
     <string name="ai_provider_help">Dapatkan kunci API</string>
@@ -976,11 +976,11 @@
     <string name="update_up_to_date">Anda memakai versi terbaru</string>
     <string name="error_age_restricted">Lagu ini dibatasi usia, dan Rymusix belum bisa memutar lagu yang dibatasi usia.</string>
     <string name="error_job_cancelled">Video ini tidak tersedia untuk diputar. Coba lagi atau lewati ke lagu berikutnya.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="copy_details">Salin detail</string>
     <string name="add_to_playlist_top">Tambahkan lagu baru ke atas playlist</string>
     <string name="add_to_playlist_top_desc">Matikan untuk menambahkannya ke akhir</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Skala Lanskap</string>
     <string name="enable_landscape_scaling_desc">Skalakan UI dalam mode lanskap untuk layar yang lebih besar</string>
     <string name="dynamic_theme">Tema Dinamis</string>
@@ -1088,7 +1088,7 @@
     <string name="edit_tags_reset">Gunakan tag file</string>
     <string name="edit_tags_note">Hanya ditampilkan di Rymusix. File-nya tidak diubah, jadi aplikasi lain tetap melihat tag aslinya.</string>
     <string name="local_music_permission">Rymusix perlu izin untuk membaca file audio</string>
-    <string name="blaze_greeting_default_name">Pencinta Musik</string>
+    <string name="rymusix_greeting_default_name">Pencinta Musik</string>
     <string name="star_on_github">Beri bintang Rymusix di GitHub</string>
     <string name="star_prompt_title">Suka memakai Rymusix?</string>
     <string name="star_prompt_body">Rymusix dikelola secara independen dan dibagikan gratis tanpa iklan atau pelacakan. Bintang GitHub membantu lebih banyak pendengar menemukannya.</string>
@@ -1100,7 +1100,7 @@
     <string name="social_instagram">Instagram</string>
     <string name="settings_group_connections">Koneksi</string>
     <string name="hint_integrations">Discord Rich Presence, scrobbling Last.fm</string>
-    <string name="hint_together_settings">Sinkronisasi dan pengaturan ruang Blaze Together</string>
+    <string name="hint_together_settings">Sinkronisasi dan pengaturan ruang Rymusix Together</string>
     <string name="guest">Tamu</string>
     <string name="manage_account">Kelola akun Anda</string>
     <string name="tap_to_sign_in">Ketuk untuk masuk</string>
@@ -1407,7 +1407,7 @@
     <string name="whats_new_wrapped_desc">Lagu teratas Anda diputar sebagai satu mix yang mengalir dan setiap halaman bergerak mengikuti ketukan. Buka dari kartu di Beranda.</string>
     <string name="whats_new_year_video_title">Tahun Anda <annotation type="accent">dalam video</annotation></string>
     <string name="whats_new_year_video_desc">30 detik dari lima lagu teratas Anda dengan suara dan lirik aslinya. Bagikan dari kartu sapaan.</string>
-    <string name="whats_new_together_page_title"><annotation type="accent">Blaze Together</annotation> yang baru</string>
+    <string name="whats_new_together_page_title"><annotation type="accent">Rymusix Together</annotation> yang baru</string>
     <string name="whats_new_together_page_desc">Jadi host atau bergabung dengan satu sakelar, tempel kode atau tautan, dan lihat sekilas siapa yang sedang mendengarkan.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 bahasa baru</annotation></string>
     <string name="whats_new_languages_desc">Semua layar kini dalam bahasa Swedia, Finlandia, Norwegia, Tamil, Telugu, Malayalam, Punjabi, Persia, Melayu, dan lainnya.</string>
@@ -1441,7 +1441,7 @@
     <string name="whats_new_core_equalizer_desc">Seret tiap band, pilih preset, atau impor profil AutoEQ untuk headphone Anda.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Waktu tidur</annotation> menghentikan musik untuk Anda</string>
     <string name="whats_new_core_sleep_timer_desc">Ketuk ikon bulan di pemutar lalu pilih menitnya, atau berhenti di akhir lagu.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> memutar musik serempak dengan teman</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> memutar musik serempak dengan teman</string>
     <string name="whats_new_core_together_desc">Bagikan kode ruang, dan semua orang mendengar lagu yang sama pada saat yang sama.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Kenali</annotation> lagu yang diputar di sekitar Anda</string>
     <string name="whats_new_core_recognition_desc">Ketuk gelombang suara di bilah pencarian, dan Rymusix menyebutkan judul lagunya.</string>

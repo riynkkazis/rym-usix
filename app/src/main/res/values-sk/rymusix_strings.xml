@@ -681,9 +681,9 @@
     <string name="widget_recognizer_channel_name">Rozpoznávanie hudby</string>
     <string name="widget_recognizer_channel_desc">Zobrazí upozornenie počas rozpoznávania skladby z miniaplikácie</string>
     <string name="widget_recognizer_notification_text">Nahráva sa zvuk na rozpoznanie skladby…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL servera</string>
     <string name="listen_together_choose_server">Vybrať server</string>
     <string name="listen_together_custom_server">Vlastný server</string>
@@ -714,16 +714,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Automaticky schvaľovať návrhy skladieb od hostí a pridávať ich do frontu</string>
     <string name="listen_together_sync_volume">Synchronizovať hlasitosť hostiteľa</string>
     <string name="listen_together_sync_volume_desc">Hostia budú mať rovnakú hlasitosť ako hostiteľ</string>
-    <string name="listen_together_in_top_bar">Blaze Together v hornej lište</string>
-    <string name="listen_together_in_top_bar_desc">Zobraziť Blaze Together v hornej lište aplikácie namiesto navigačného panela</string>
+    <string name="listen_together_in_top_bar">Rymusix Together v hornej lište</string>
+    <string name="listen_together_in_top_bar_desc">Zobraziť Rymusix Together v hornej lište aplikácie namiesto navigačného panela</string>
     <string name="listen_together_description">Počúvajte hudbu s priateľmi v reálnom čase. Vytvorte miestnosť ako hostiteľ alebo sa pripojte do existujúcej pomocou kódu</string>
-    <string name="listen_together_background_disconnect_note">POZNÁMKA: Keď ste pripojení, ale nie ste v miestnosti, Blaze Together sa po 30 minútach na pozadí odpojí, aby šetril batériu</string>
-    <string name="listen_together_not_configured">Blaze Together nie je nastavený. Nastavte URL servera v: Blaze Together &gt; Nastavenia &gt; URL servera</string>
+    <string name="listen_together_background_disconnect_note">POZNÁMKA: Keď ste pripojení, ale nie ste v miestnosti, Rymusix Together sa po 30 minútach na pozadí odpojí, aby šetril batériu</string>
+    <string name="listen_together_not_configured">Rymusix Together nie je nastavený. Nastavte URL servera v: Rymusix Together &gt; Nastavenia &gt; URL servera</string>
     <string name="listen_together_suggestion_received">%1$s navrhuje %2$s</string>
     <string name="listen_together_suggestion_sent">Návrh bol odoslaný hostiteľovi!</string>
     <string name="listen_together_join_request_notification">%1$s sa chce pripojiť do miestnosti</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Upozornenia na udalosti Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Upozornenia na udalosti Rymusix Together</string>
     <string name="listen_together_room_created">Miestnosť vytvorená: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Používateľské meno nemožno zmeniť, kým ste v miestnosti</string>
     <string name="waiting_for_approval">Čaká sa na schválenie hostiteľom…</string>
@@ -858,7 +858,7 @@
     <string name="crash_close">Zatvoriť</string>
     <string name="crash_no_log">Nie je dostupný žiadny záznam o páde</string>
     <string name="palette_dynamic">Dynamická</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Karmínová</string>
     <string name="palette_rose">Ružová</string>
     <string name="palette_purple">Fialová</string>
@@ -1215,7 +1215,7 @@
     <string name="edit_tags_reset">Použiť značky zo súboru</string>
     <string name="edit_tags_note">Zobrazuje sa iba v Rymusix. Samotný súbor zostane nezmenený, takže ostatné aplikácie stále vidia jeho pôvodné značky.</string>
     <string name="local_music_permission">Rymusix potrebuje povolenie na čítanie zvukových súborov</string>
-    <string name="blaze_greeting_default_name">Milovník hudby</string>
+    <string name="rymusix_greeting_default_name">Milovník hudby</string>
     <string name="star_on_github">Dajte Rymusix hviezdičku na GitHube</string>
     <string name="star_prompt_title">Darí sa vám s Rymusix?</string>
     <string name="star_prompt_yes">Dať hviezdičku</string>
@@ -1232,7 +1232,7 @@
     <string name="stop_downloading_confirm">Zastaviť</string>
     <string name="keep_downloading">Pokračovať v sťahovaní</string>
     <string name="removed_song_from_queue">Odstránené z frontu: „%s“</string>
-    <string name="hint_together_settings">Synchronizácia a nastavenia miestnosti Blaze Together</string>
+    <string name="hint_together_settings">Synchronizácia a nastavenia miestnosti Rymusix Together</string>
     <string name="guest">Hosť</string>
     <string name="manage_account">Spravovať účet</string>
     <string name="tap_to_sign_in">Klepnutím sa prihláste</string>
@@ -1425,7 +1425,7 @@
     <string name="whats_new_wrapped_desc">Vaše najobľúbenejšie skladby hrajú ako jeden plynulý mix a každá stránka sa hýbe do rytmu. Otvorte ho z karty na domovskej stránke.</string>
     <string name="whats_new_year_video_title">Váš rok <annotation type="accent">ako video</annotation></string>
     <string name="whats_new_year_video_desc">30 sekúnd z vašej top päťky so skutočným zvukom a textom. Zdieľajte ho z karty s pozdravom.</string>
-    <string name="whats_new_together_page_title">Nový <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Nový <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Hostite alebo sa pripojte jedným prepínačom, vložte kód alebo odkaz a hneď uvidíte, kto počúva.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 ďalších jazykov</annotation></string>
     <string name="whats_new_languages_desc">Každá obrazovka teraz aj vo švédčine, fínčine, nórčine, tamilčine, telugčine, malajálamčine, pandžábčine, perzštine, malajčine a ďalších.</string>
@@ -1457,7 +1457,7 @@
     <string name="whats_new_core_equalizer_desc">Potiahnite každé pásmo, vyberte predvoľbu alebo importujte profil AutoEQ pre svoje slúchadlá.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Časovač spánku</annotation> zastaví hudbu za vás</string>
     <string name="whats_new_core_sleep_timer_desc">Klepnite na mesiac v prehrávači a vyberte minúty alebo zastavenie na konci skladby.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> hrá synchronizovane s priateľmi</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> hrá synchronizovane s priateľmi</string>
     <string name="whats_new_core_together_desc">Zdieľajte kód miestnosti a všetci počujú tú istú skladbu v tom istom okamihu.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Rozpoznajte</annotation> skladbu, ktorá hrá okolo vás</string>
     <string name="whats_new_core_recognition_desc">Klepnite na zvukovú vlnu vo vyhľadávacom paneli a Rymusix skladbu pomenuje.</string>

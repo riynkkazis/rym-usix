@@ -660,9 +660,9 @@
     <string name="widget_recognizer_channel_name">Musikkgjenkjenning</string>
     <string name="widget_recognizer_channel_desc">Viser et varsel mens en sang gjenkjennes fra modulen</string>
     <string name="widget_recognizer_notification_text">Tar opp lyd for å gjenkjenne sangen…</string>
-    <string name="together">Blaze Together</string>
-    <string name="blaze_together">Blaze Together</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">Server-URL</string>
     <string name="listen_together_choose_server">Velg server</string>
     <string name="listen_together_custom_server">Egendefinert server</string>
@@ -693,16 +693,16 @@
     <string name="listen_together_auto_approval_suggestions_desc">Godkjenn og legg sangforslag fra gjester i køen automatisk</string>
     <string name="listen_together_sync_volume">Synkroniser vertens lydstyrke</string>
     <string name="listen_together_sync_volume_desc">Gjestene får samme lydstyrke som verten</string>
-    <string name="listen_together_in_top_bar">Blaze Together i topplinjen</string>
-    <string name="listen_together_in_top_bar_desc">Vis Blaze Together i appens topplinje i stedet for i navigasjonslinjen</string>
+    <string name="listen_together_in_top_bar">Rymusix Together i topplinjen</string>
+    <string name="listen_together_in_top_bar_desc">Vis Rymusix Together i appens topplinje i stedet for i navigasjonslinjen</string>
     <string name="listen_together_description">Hør på musikk med vennene dine i sanntid. Opprett et rom for å være vert, eller bli med i et eksisterende rom med en kode</string>
-    <string name="listen_together_background_disconnect_note">MERK: Når du er tilkoblet men ikke i et rom, kobler Blaze Together fra etter 30 minutter i bakgrunnen for å spare batteri</string>
-    <string name="listen_together_not_configured">Blaze Together er ikke satt opp. Angi server-URL-en under: Blaze Together &gt; Innstillinger &gt; Server-URL</string>
+    <string name="listen_together_background_disconnect_note">MERK: Når du er tilkoblet men ikke i et rom, kobler Rymusix Together fra etter 30 minutter i bakgrunnen for å spare batteri</string>
+    <string name="listen_together_not_configured">Rymusix Together er ikke satt opp. Angi server-URL-en under: Rymusix Together &gt; Innstillinger &gt; Server-URL</string>
     <string name="listen_together_suggestion_received">%1$s foreslo %2$s</string>
     <string name="listen_together_suggestion_sent">Forslaget er sendt til verten!</string>
     <string name="listen_together_join_request_notification">%1$s vil bli med i rommet</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Varsler om hendelser i Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Varsler om hendelser i Rymusix Together</string>
     <string name="listen_together_room_created">Rom opprettet: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Brukernavnet kan ikke endres mens du er i et rom</string>
     <string name="waiting_for_approval">Venter på godkjenning fra verten…</string>
@@ -837,7 +837,7 @@
     <string name="crash_close">Lukk</string>
     <string name="crash_no_log">Ingen krasjlogg tilgjengelig</string>
     <string name="palette_dynamic">Dynamisk</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="palette_crimson">Karmosin</string>
     <string name="palette_rose">Rosa</string>
     <string name="palette_purple">Lilla</string>
@@ -1195,7 +1195,7 @@
     <string name="edit_tags_reset">Bruk filens tagger</string>
     <string name="edit_tags_note">Vises bare i Rymusix. Selve filen endres ikke, så andre apper ser fortsatt de opprinnelige taggene.</string>
     <string name="local_music_permission">Rymusix trenger tillatelse til å lese lydfiler</string>
-    <string name="blaze_greeting_default_name">Musikkelsker</string>
+    <string name="rymusix_greeting_default_name">Musikkelsker</string>
     <string name="star_on_github">Gi Rymusix en stjerne på GitHub</string>
     <string name="star_prompt_title">Trives du med Rymusix?</string>
     <string name="star_prompt_yes">Gi en stjerne</string>
@@ -1212,7 +1212,7 @@
     <string name="stop_downloading_confirm">Stopp</string>
     <string name="keep_downloading">Fortsett nedlastingen</string>
     <string name="removed_song_from_queue">Fjernet «%s» fra køen</string>
-    <string name="hint_together_settings">Synkronisering og rominnstillinger for Blaze Together</string>
+    <string name="hint_together_settings">Synkronisering og rominnstillinger for Rymusix Together</string>
     <string name="guest">Gjest</string>
     <string name="manage_account">Administrer kontoen din</string>
     <string name="tap_to_sign_in">Trykk for å logge inn</string>
@@ -1405,7 +1405,7 @@
     <string name="whats_new_wrapped_desc">Toppsangene dine spilles som én flytende miks, og hver side beveger seg i takt. Åpne den fra kortet på Hjem.</string>
     <string name="whats_new_year_video_title">Året ditt <annotation type="accent">som video</annotation></string>
     <string name="whats_new_year_video_desc">30 sekunder av topp fem med ekte lyd og tekst. Del den fra hilsenkortet.</string>
-    <string name="whats_new_together_page_title">Et nytt <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Et nytt <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Vær vert eller bli med med én bryter, lim inn en kode eller lenke, og se med ett blikk hvem som lytter.</string>
     <string name="whats_new_languages_title"><annotation type="accent">18 nye språk</annotation></string>
     <string name="whats_new_languages_desc">Hver skjerm nå på svensk, finsk, norsk, tamil, telugu, malayalam, punjabi, persisk, malayisk og flere.</string>
@@ -1437,7 +1437,7 @@
     <string name="whats_new_core_equalizer_desc">Dra hvert bånd, velg et forhåndsvalg, eller importer en AutoEQ-profil for hodetelefonene dine.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Søvntidsuret</annotation> stopper musikken for deg</string>
     <string name="whats_new_core_sleep_timer_desc">Trykk på månen i spilleren og velg antall minutter, eller stopp når sangen er slutt.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> spiller i takt med venner</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> spiller i takt med venner</string>
     <string name="whats_new_core_together_desc">Del en romkode, så hører alle den samme sangen i samme øyeblikk.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Gjenkjenn</annotation> sangen som spilles rundt deg</string>
     <string name="whats_new_core_recognition_desc">Trykk på lydbølgen i søkefeltet, så sier Rymusix hvilken sang det er.</string>

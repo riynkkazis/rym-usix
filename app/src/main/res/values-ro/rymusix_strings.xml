@@ -324,7 +324,7 @@
     <string name="error_eq_apply_failed">Nu s-a putut aplica profilul pentru egalizator: %1$s</string>
     <string name="error_playback_failed">Redarea a eșuat</string>
     <string name="keep_screen_on_when_player_is_expanded">Menține ecranul pornit atunci când playerul este extins</string>
-    <string name="listen_together">Blaze Together</string>
+    <string name="listen_together">Rymusix Together</string>
     <string name="listen_together_server_url">URL server</string>
     <string name="listen_together_username">Nume de utilizator</string>
     <string name="listen_together_connected">Conectat</string>
@@ -344,13 +344,13 @@
     <string name="listen_together_logs">Jurnale de conectare</string>
     <string name="listen_together_no_logs">Niciun jurnal încă</string>
     <string name="listen_together_description">Ascultă muzică cu prietenii tăi în timp real. Creează o cameră pentru a găzdui sau alătură-te unei camere existente cu un cod</string>
-    <string name="listen_together_background_disconnect_note">NOTĂ: Atunci când ești conectat, dar nu ești într-o cameră, funcția Blaze Together te va deconecta după 30 de minute în fundal pentru a economisi baterie</string>
-    <string name="listen_together_not_configured">Funcția Blaze Together nu este configurată. Te rugăm să setezi adresa URL a serverului în: Blaze Together &gt; Setări &gt; URL-ul serverului</string>
+    <string name="listen_together_background_disconnect_note">NOTĂ: Atunci când ești conectat, dar nu ești într-o cameră, funcția Rymusix Together te va deconecta după 30 de minute în fundal pentru a economisi baterie</string>
+    <string name="listen_together_not_configured">Funcția Rymusix Together nu este configurată. Te rugăm să setezi adresa URL a serverului în: Rymusix Together &gt; Setări &gt; URL-ul serverului</string>
     <string name="listen_together_suggestion_received">%1$s a sugerat %2$s</string>
     <string name="listen_together_suggestion_sent">Sugestie trimisă gazdei!</string>
     <string name="listen_together_join_request_notification">%1$s vrea să se alăture camerei</string>
-    <string name="listen_together_notification_channel_name">Blaze Together</string>
-    <string name="listen_together_notification_channel_desc">Notificări pentru evenimentele funcției Blaze Together</string>
+    <string name="listen_together_notification_channel_name">Rymusix Together</string>
+    <string name="listen_together_notification_channel_desc">Notificări pentru evenimentele funcției Rymusix Together</string>
     <string name="listen_together_room_created">Cameră creată: %s</string>
     <string name="listen_together_cannot_edit_username_in_room">Numele de utilizator nu poate fi modificat în timp ce ești într-o cameră</string>
     <string name="waiting_for_approval">Se așteaptă aprobarea de la gazdă…</string>
@@ -424,7 +424,7 @@
     <string name="copy_code">Copiază codul</string>
     <string name="kick_user_desc">Elimină această persoană din sesiune</string>
     <string name="permanently_kick_user">Blochează permanent</string>
-    <string name="together">Blaze Together</string>
+    <string name="together">Rymusix Together</string>
     <string name="enter_room_code">Introdu un cod de cameră</string>
     <string name="listen_together_settings_desc">Configurează serverul, numele de utilizator și altele</string>
     <string name="permanently_kick_user_desc">Blochează cererile de alăturare ale acestei persoane și ascunde-i sugestiile</string>
@@ -503,8 +503,8 @@
     <string name="prevent_duplicate_tracks_in_queue">Previne piesele duplicate în coadă</string>
     <string name="prevent_duplicate_tracks_in_queue_desc">Atunci când adaugi o piesă care este deja în coadă, aceasta va fi mutată din poziția ei anterioară în loc să fie adăugată din nou</string>
     <string name="hide_youtube_shorts">Ascunde YouTube Shorts</string>
-    <string name="listen_together_in_top_bar">Blaze Together în bara de sus</string>
-    <string name="listen_together_in_top_bar_desc">Arată funcția Blaze Together în bara de sus în loc de bara de navigare</string>
+    <string name="listen_together_in_top_bar">Rymusix Together în bara de sus</string>
+    <string name="listen_together_in_top_bar_desc">Arată funcția Rymusix Together în bara de sus în loc de bara de navigare</string>
     <string name="ai_translation_literal_desc">Traduce sensul în limba țintă</string>
     <string name="ai_translation_transcribed_desc">Convertește punctuația în alfabetul țintă</string>
     <string name="ai_provider_help">Obține chei API</string>
@@ -1065,12 +1065,12 @@
     <string name="listen_together_song_hint">Redă sincronizat cu prietenii într-o cameră</string>
     <string name="error_age_restricted">Această melodie are restricții de vârstă, iar Rymusix nu poate reda încă melodii cu restricții de vârstă.</string>
     <string name="error_job_cancelled">Videoclipul nu este disponibil pentru redare. Încearcă din nou sau treci la următoarea melodie.</string>
-    <string name="blaze_together">Blaze Together</string>
+    <string name="rymusix_together">Rymusix Together</string>
     <string name="listen_together_host_not_allowed">Acest server nu permite încă Rymusix să găzduiască camere. Poți totuși să te alături unei camere create de altcineva.</string>
     <string name="copy_details">Copiază detaliile</string>
     <string name="add_to_playlist_top">Adaugă melodiile noi la începutul playlisturilor</string>
     <string name="add_to_playlist_top_desc">Dezactivează pentru a le adăuga la final</string>
-    <string name="palette_blaze">Blaze</string>
+    <string name="palette_rymusix">Rymusix</string>
     <string name="enable_landscape_scaling">Scalare în modul peisaj</string>
     <string name="enable_landscape_scaling_desc">Scalează interfața în modul peisaj pentru ecrane mai mari</string>
     <string name="dynamic_theme">Temă dinamică</string>
@@ -1198,7 +1198,7 @@
     <string name="edit_tags_reset">Folosește etichetele fișierului</string>
     <string name="edit_tags_note">Afișat doar în Rymusix. Fișierul în sine rămâne neschimbat, așa că alte aplicații îi văd în continuare etichetele originale.</string>
     <string name="local_music_permission">Rymusix are nevoie de permisiunea de a citi fișierele audio</string>
-    <string name="blaze_greeting_default_name">Iubitor de muzică</string>
+    <string name="rymusix_greeting_default_name">Iubitor de muzică</string>
     <string name="star_on_github">Dă o stea pentru Rymusix pe GitHub</string>
     <string name="star_prompt_title">Îți place Rymusix?</string>
     <string name="star_prompt_yes">Dă o stea</string>
@@ -1215,7 +1215,7 @@
     <string name="stop_downloading_confirm">Oprește</string>
     <string name="keep_downloading">Continuă descărcarea</string>
     <string name="removed_song_from_queue">„%s” a fost eliminată din coadă</string>
-    <string name="hint_together_settings">Sincronizare Blaze Together și setările camerei</string>
+    <string name="hint_together_settings">Sincronizare Rymusix Together și setările camerei</string>
     <string name="guest">Invitat</string>
     <string name="manage_account">Gestionează-ți contul</string>
     <string name="tap_to_sign_in">Atinge pentru a te conecta</string>
@@ -1423,7 +1423,7 @@
     <string name="whats_new_wrapped_desc">Melodiile tale de top cântă ca un singur mix fluid și fiecare pagină se mișcă pe ritm. Deschide-l din cardul de pe ecranul Acasă.</string>
     <string name="whats_new_year_video_title">Anul tău <annotation type="accent">ca video</annotation></string>
     <string name="whats_new_year_video_desc">30 de secunde din top cinci cu sunetul și versurile lor reale. Distribuie-l din cardul de salut.</string>
-    <string name="whats_new_together_page_title">Un nou <annotation type="accent">Blaze Together</annotation></string>
+    <string name="whats_new_together_page_title">Un nou <annotation type="accent">Rymusix Together</annotation></string>
     <string name="whats_new_together_page_desc">Găzduiește sau alătură-te cu un singur comutator, lipește un cod sau un link și vezi dintr-o privire cine ascultă.</string>
     <string name="whats_new_languages_title"><annotation type="accent">Încă 18 limbi</annotation></string>
     <string name="whats_new_languages_desc">Fiecare ecran acum în suedeză, finlandeză, norvegiană, tamilă, telugu, malayalam, punjabi, persană, malaeză și altele.</string>
@@ -1457,7 +1457,7 @@
     <string name="whats_new_core_equalizer_desc">Trage fiecare bandă, alege o presetare sau importă un profil AutoEQ pentru căștile tale.</string>
     <string name="whats_new_core_sleep_timer_title"><annotation type="accent">Temporizatorul de somn</annotation> oprește muzica pentru tine</string>
     <string name="whats_new_core_sleep_timer_desc">Atinge luna din player și alege minutele sau oprește la finalul melodiei.</string>
-    <string name="whats_new_core_together_title"><annotation type="accent">Blaze Together</annotation> redă sincronizat cu prietenii</string>
+    <string name="whats_new_core_together_title"><annotation type="accent">Rymusix Together</annotation> redă sincronizat cu prietenii</string>
     <string name="whats_new_core_together_desc">Distribuie un cod de cameră și toată lumea aude aceeași melodie în același moment.</string>
     <string name="whats_new_core_recognition_title"><annotation type="accent">Recunoaște</annotation> melodia care se aude în jurul tău</string>
     <string name="whats_new_core_recognition_desc">Atinge unda sonoră din bara de căutare, iar Rymusix îți spune numele melodiei.</string>
