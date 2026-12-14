@@ -1034,7 +1034,7 @@
     <string name="no_recently_played">Aún no has escuchado ninguna canción.</string>
     <string name="no_recommendations">Aún no hay recomendaciones.</string>
     <string name="about_developer_role">Desarrollador independiente</string>
-    <string name="about_me_body">Mantengo Rymusix, un reproductor de música para Android derivado del proyecto Rymusix. Continúo su desarrollo y conservo el reconocimiento a los colaboradores originales y las licencias de código abierto.</string>
+    <string name="about_me_body">Mantengo Rymusix, un reproductor de música para Android derivado de Blazify. Continúo su desarrollo y conservo el reconocimiento a los colaboradores originales y las licencias de código abierto.</string>
     <string name="buy_me_a_coffee">Invítame a un café</string>
     <string name="coffee_dialog_subtitle">Escanea el código para apoyar a Rymusix</string>
     <string name="made_with_love">Hecho con ❤️ por riyank azis</string>

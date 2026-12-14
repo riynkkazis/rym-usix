@@ -21,6 +21,7 @@ if (localPropertiesFile.exists()) {
 }
 
 // Rymusix package identity.
+// Rymusix package identity migrated to com.rymusix.music.
 val baseApplicationId = "com.rymusix.music"
 val applicationIdOverride = (System.getenv("RYMUSIX_APPLICATION_ID") ?: System.getenv("BLAZIFY_APPLICATION_ID"))?.takeIf { it.isNotBlank() }
 val appNameOverride = (System.getenv("RYMUSIX_APP_NAME") ?: System.getenv("BLAZIFY_APP_NAME"))?.takeIf { it.isNotBlank() }

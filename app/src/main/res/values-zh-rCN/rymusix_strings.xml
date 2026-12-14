@@ -1020,7 +1020,7 @@
     <string name="no_recently_played">还没有最近播放的歌曲。</string>
     <string name="no_recommendations">暂无推荐。</string>
     <string name="about_developer_role">独立开发者</string>
-    <string name="about_me_body">我负责维护 Rymusix。这是一款衍生自 Rymusix 项目的 Android 音乐播放器。我会在继续开发的同时保留对原始贡献者和开源许可证的致谢。</string>
+    <string name="about_me_body">我负责维护 Rymusix。这是一款衍生自 Blazify 项目的 Android 音乐播放器。我会在继续开发的同时保留对原始贡献者和开源许可证的致谢。</string>
     <string name="buy_me_a_coffee">请我喝杯咖啡</string>
     <string name="coffee_dialog_subtitle">扫码支持 Rymusix</string>
     <string name="made_with_love">由 riyank azis 用 ❤️ 制作</string>
