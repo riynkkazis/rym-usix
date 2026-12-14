@@ -1,59 +1,96 @@
-name: Rebrand Rymusix default resources
+name: Rymusix identity and Android build
+
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   rebrand:
+    name: Normalize Rymusix identity and assets
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
-          ref: main
-      - name: Update only default-language identity strings
-        shell: bash
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install image build tools
         run: |
-          python3 <<'PY'
-          from pathlib import Path
-          import re
-
-          path = Path("app/src/main/res/values/blazify_strings.xml")
-          original = path.read_text(encoding="utf-8")
-          replacements = {
-              "developer_role": "Develops and maintains Rymusix",
-              "developer_role_short": "Independent developer",
-              "developer_bio": "Independent developer maintaining Rymusix, a community-derived Android music player. Original upstream contributors are credited in the project notices.",
-              "about_developer_role": "Independent developer",
-              "about_me_body": "I maintain Rymusix, an Android music player derived from the Blazify project. I continue its development while preserving credit to the original contributors and open-source licenses.",
-              "made_with_love": "Made with ❤️ by riyank azis",
-              "blazify_repo_url": "https://github.com/riynkkazis/rym-usix",
-          }
-          lines = []
-          for line in original.splitlines(keepends=True):
-              if re.search(r'name="(?:coffee_dialog_subtitle|buy_me_a_coffee|coffee_qr[^"]*)"', line):
-                  lines.append(line)
-                  continue
-              for key, value in replacements.items():
-                  if f'name="{key}"' in line:
-                      line = re.sub(r">.*?</string>", f">{value}</string>", line)
-                      break
-              else:
-                  if 'name="about_me_body"' not in line:
-                      line = line.replace("https://github.com/rajendra7169/blazify", "https://github.com/riynkkazis/rym-usix")
-                      line = re.sub(r"(?i)Blazify", "Rymusix", line)
-              lines.append(line)
-          updated = "".join(lines)
-          if updated != original:
-              path.write_text(updated, encoding="utf-8")
-          PY
-      - name: Commit and push
+          sudo apt-get update
+          sudo apt-get install -y libcairo2
+          python -m pip install --upgrade pip
+          python -m pip install Pillow CairoSVG
+      - name: Apply Rymusix identity and generate artwork
+        run: python scripts/rebrand_identity.py
+      - name: Commit identity changes as repository maintainer
         run: |
           git config user.name "riynkkazis"
           git config user.email "riynkkazis@gmail.com"
-          if git diff --quiet; then
-            echo "No identity changes detected."
-            exit 0
+          git add app/src/main/res app/src/main/ic_launcher-playstore.png docs/assets fastlane/metadata/android/en-US/images/icon.png app/build.gradle.kts
+          if git diff --cached --quiet; then
+            echo "No additional identity changes were required."
+          else
+            git commit -m "Complete Rymusix branding across app resources and artwork"
+            git push origin HEAD:main
           fi
-          git add app/src/main/res/values/blazify_strings.xml
-          git commit -m "Rebrand default resources as Rymusix"
-          git push
+      - name: Audit remaining legacy references
+        if: always()
+        run: |
+          set +e
+          git grep -n -I -E 'Rajendra|Kathmandu|RymusixGroup|BLAZIFY|Blazify' -- . \
+            ':!LICENSE*' ':!NOTICE*' ':!README*' ':!branding/*' ':!scripts/*' \
+            > "$RUNNER_TEMP/identity-audit.txt"
+          status=$?
+          set -e
+          if [ "$status" -eq 0 ]; then
+            cat "$RUNNER_TEMP/identity-audit.txt"
+          else
+            echo "No remaining legacy references in scanned files." > "$RUNNER_TEMP/identity-audit.txt"
+            cat "$RUNNER_TEMP/identity-audit.txt"
+          fi
+      - name: Upload identity audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rymusix-identity-audit
+          path: ${{ runner.temp }}/identity-audit.txt
+          if-no-files-found: warn
+
+  android-build:
+    name: Compile FOSS debug APK
+    needs: rebrand
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Compile Rymusix FOSS debug
+        run: |
+          chmod +x ./gradlew
+          ./gradlew :app:assembleFossDebug --no-daemon --stacktrace
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: rymusix-foss-debug-apk
+          path: app/build/outputs/apk/foss/debug/*.apk
+          if-no-files-found: error
