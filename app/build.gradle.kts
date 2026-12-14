@@ -103,7 +103,7 @@ abstract class GenerateProtoTask : DefaultTask() {
 
 android {
     namespace = "com.rymusix.music"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = applicationIdOverride ?: baseApplicationId
