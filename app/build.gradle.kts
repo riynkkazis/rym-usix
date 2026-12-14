@@ -110,7 +110,7 @@ android {
         targetSdk = 36
         versionCode = 166
         versionName = "9.21.0"
-        resValue("string", "app_name", appNameOverride ?: "Blazify")
+        resValue("string", "app_name", appNameOverride ?: "Rymusix")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -122,7 +122,7 @@ android {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")
         }
 
-        // Blazify's Last.fm API account, read from local.properties (never committed) or the
+        // Rymusix's Last.fm API account, read from local.properties (never committed) or the
         // environment. Builds without it ask the user for their own key in Last.fm settings.
         val lastFmKey = localProperties.getProperty("LASTFM_API_KEY") ?: System.getenv("LASTFM_API_KEY") ?: ""
         val lastFmSecret = localProperties.getProperty("LASTFM_SECRET") ?: System.getenv("LASTFM_SECRET") ?: ""
@@ -137,7 +137,7 @@ android {
         buildConfigField("boolean", "FORCE_STAR_PROMPT", "${project.findProperty("forceStarPrompt") == "true"}")
         // Test copies only: offer a made-up update on every launch (-PforceUpdatePrompt=true).
         buildConfigField("boolean", "FORCE_UPDATE_PROMPT", "${project.findProperty("forceUpdatePrompt") == "true"}")
-        // Blazify's own Discord application, so friends see "Blazify" in your status
+        // Blazify's own Discord application, so friends see "Rymusix" in your status
         buildConfigField("Long", "DISCORD_APP_ID", "1564500874733297664L")
     }
 
@@ -242,7 +242,7 @@ android {
             }
             isDebuggable = true
             if (appNameOverride == null) {
-                resValue("string", "app_name", "Blazify Debug")
+                resValue("string", "app_name", "Rymusix Debug")
             }
             signingConfig =
                 if (workflowDebugKeystoreFile != null) {
@@ -418,7 +418,7 @@ dependencies {
     implementation(libs.compose.ui)
     implementation(libs.compose.ui.util)
     // Design-preview tooling only in debug builds: in a release it adds an exported
-    // PreviewActivity that any app could open, and Blazify uses none of it
+    // PreviewActivity that any app could open, and Rymusix uses none of it
     debugImplementation(libs.compose.ui.tooling)
     implementation(libs.compose.animation)
     implementation(libs.compose.reorderable)
