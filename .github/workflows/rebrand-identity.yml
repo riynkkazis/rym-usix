@@ -37,7 +37,6 @@ jobs:
           git config user.name "riynkkazis"
           git config user.email "riynkkazis@gmail.com"
           git add -A
-          # The connector token cannot push workflow-file changes; workflow edits are committed via the GitHub API.
           git restore --staged .github/workflows || true
           if git diff --cached --quiet; then
             echo "No additional identity changes were required."
@@ -58,7 +57,7 @@ jobs:
             cat "$RUNNER_TEMP/identity-audit.txt"
           else
             echo "No remaining legacy references in scanned files." > "$RUNNER_TEMP/identity-audit.txt"
-          echo "Tree path audit is also checked by the migration job." >> "$RUNNER_TEMP/identity-audit.txt"
+            echo "Tree path audit is also checked by the migration job." >> "$RUNNER_TEMP/identity-audit.txt"
             cat "$RUNNER_TEMP/identity-audit.txt"
           fi
       - name: Upload identity audit report
@@ -94,6 +93,18 @@ jobs:
           test -x "$SDKMANAGER"
           yes | "$SDKMANAGER" --licenses >/dev/null
           "$SDKMANAGER" --install "platforms;android-36"
+      - name: Create Android debug signing key
+        run: |
+          mkdir -p "$HOME/.android"
+          if [ ! -f "$HOME/.android/debug.keystore" ]; then
+            keytool -genkeypair -v \
+              -keystore "$HOME/.android/debug.keystore" \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
       - name: Compile Rymusix FOSS debug
