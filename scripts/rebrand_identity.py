@@ -243,10 +243,11 @@ def update_gradle() -> bool:
         replacement_line = next((v for k, v in assignments.items() if stripped.startswith(k)), None)
         if replacement_line is not None:
             line = indent + replacement_line
-        if line.strip() == "compileSdk = 37":
-            line = line.replace("compileSdk = 37", "compileSdk = 36")
+        if line.strip() == "compileSdk = 36":
+            line = line.replace("compileSdk = 36", "compileSdk = 37")
         updated_lines.append(line)
     updated = "\n".join(updated_lines) + ("\n" if original.endswith("\n") else "")
+    updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.blazify.music"')
     anchor = 'val baseApplicationId = "com.blazify.music"'
     note = "// Stable package identity retained so existing installs can update in place.\n" + anchor
     if note not in updated:
