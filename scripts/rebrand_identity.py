@@ -256,7 +256,65 @@ def update_gradle() -> bool:
         return True
     return False
 
+
+def rename_legacy_paths_and_packages() -> tuple[int, int]:
+    """Rename legacy Blazify paths and package namespaces without changing app ID or service credentials."""
+    renamed = 0
+    changed = 0
+
+    def new_name(name: str) -> str:
+        return (name.replace("BLAZIFY", "RYMUSIX")
+                    .replace("Blazify", "Rymusix")
+                    .replace("blazify", "rymusix"))
+
+    # Rename files and directories bottom-up so nested package paths remain valid.
+    for current, dirs, files in __import__("os").walk(ROOT, topdown=False):
+        current_path = Path(current)
+        for filename in files:
+            old = current_path / filename
+            new = current_path / new_name(filename)
+            if old != new and not new.exists():
+                old.rename(new)
+                renamed += 1
+        for dirname in dirs:
+            old = current_path / dirname
+            new = current_path / new_name(dirname)
+            if old != new and old.exists() and not new.exists():
+                old.rename(new)
+                renamed += 1
+
+    # Replace package declarations/imports throughout source and configuration.
+    text_ext = {".kt", ".kts", ".java", ".xml", ".json", ".properties", ".toml", ".yml", ".yaml", ".md", ".txt", ".gradle", ".proto", ".pro", ".sh", ".py", ".html", ".js", ".css"}
+    excluded_names = {"LICENSE", "NOTICE"}
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in text_ext or path.name in excluded_names:
+            continue
+        if any(part in {"build", ".git"} for part in path.parts):
+            continue
+        try:
+            original = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        updated = original.replace("com.blazify", "com.rymusix")
+        # Keep Android's applicationId stable so existing package identity is not silently broken.
+        if path.name == "build.gradle.kts" and path.parent.name == "app":
+            updated = updated.replace('val baseApplicationId = "com.rymusix.music"', 'val baseApplicationId = "com.blazify.music"')
+        # Discord credentials/application branding and donation QR content are intentionally deferred.
+        normalized = path.as_posix().lower()
+        is_discord_config = "/discord/" in normalized or path.name.lower() in {"discorddefaults.kt", "discordexternalassets.kt"}
+        is_donation_qr = "coffee_qr" in normalized or "donation" in normalized
+        if not is_discord_config and not is_donation_qr:
+            updated = (updated.replace("BLAZIFY", "RYMUSIX")
+                              .replace("Blazify", "Rymusix")
+                              .replace("blazify", "rymusix"))
+        if updated != original:
+            path.write_text(updated, encoding="utf-8")
+            changed += 1
+    return renamed, changed
+
+
 def main():
+    renamed_paths, renamed_refs = rename_legacy_paths_and_packages()
     changed = 0
     for folder in (ROOT / "app/src/main/res").glob("values*"):
         if folder.is_dir():
@@ -265,12 +323,14 @@ def main():
     gradle = update_gradle()
     assets = make_assets()
     xml = update_xml()
+    print(f"Legacy paths renamed: {renamed_paths}")
+    print(f"Source/config files updated: {renamed_refs}")
     print(f"Resource XML files changed: {changed}")
     print(f"RYMUSIX_* environment aliases added (legacy BLAZIFY_* still accepted): {gradle}")
     print(f"Brand image assets generated: {assets}")
     print(f"Drawable/icon XML files updated: {xml}")
     print("Deferred untouched: donation QR strings/assets and Discord configuration.")
-    print("Compatibility retained: applicationId/namespace com.blazify.music and existing deep links.")
+    print("Compatibility retained: applicationId com.blazify.music and existing deep links; namespace migrated to com.rymusix.music.")
 
 if __name__ == "__main__":
     main()
