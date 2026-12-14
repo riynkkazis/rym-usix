@@ -70,14 +70,11 @@ import com.blazify.music.ui.component.IconButton
 import com.blazify.music.ui.utils.backToMain
 import java.util.Locale
 
-private const val WEBSITE_URL = "https://www.rajendrapandey.info.np/"
-private const val GITHUB_URL = "https://github.com/rajendra7169"
-// The project, not the profile. The social row above is about who made it;
-// this is about the thing itself.
-private const val PROJECT_URL = "https://github.com/rajendra7169/blazify"
-private const val LICENSE_URL = "https://github.com/rajendra7169/blazify/blob/main/LICENSE"
-private const val INSTAGRAM_URL = "https://www.instagram.com/raja.indra7169"
-private const val GITHUB_AVATAR = "https://github.com/rajendra7169.png"
+private const val GITHUB_URL = "https://github.com/riynkkazis"
+// The project source and license are hosted in this maintained repository.
+private const val PROJECT_URL = "https://github.com/riynkkazis/rym-usix"
+private const val LICENSE_URL = "https://github.com/riynkkazis/rym-usix/blob/main/LICENSE"
+private const val GITHUB_AVATAR = "https://avatars.githubusercontent.com/u/188819879?v=4"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -121,11 +118,9 @@ fun AboutScreen(
                     modifier = Modifier.size(88.dp),
                 )
                 Spacer(Modifier.height(12.dp))
-                val blazifyName = stringResource(R.string.blazify)
-                    .lowercase(Locale.getDefault())
-                    .replaceFirstChar { if (it.isLowerCase()) it.titlecase(Locale.getDefault()) else it.toString() }
+                val rymusixName = "Rymusix"
                 Text(
-                    text = blazifyName,
+                    text = rymusixName,
                     style = MaterialTheme.typography.headlineLarge,
                     fontWeight = FontWeight.Black,
                     color = onHero,
@@ -162,7 +157,7 @@ fun AboutScreen(
                         val fallback = painterResource(R.drawable.person)
                         AsyncImage(
                             model = GITHUB_AVATAR,
-                            contentDescription = "Rajendra Pandey",
+                            contentDescription = stringResource(R.string.developer_name),
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize(),
                             placeholder = fallback,
@@ -172,7 +167,7 @@ fun AboutScreen(
                     }
                     Column(verticalArrangement = Arrangement.Center) {
                         Text(
-                            text = "Rajendra Pandey",
+                            text = stringResource(R.string.developer_name),
                             style = MaterialTheme.typography.headlineSmall,
                             fontWeight = FontWeight.Black,
                             color = MaterialTheme.colorScheme.onSurface,
@@ -195,9 +190,7 @@ fun AboutScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    SocialButton(Modifier.weight(1f), R.drawable.language, stringResource(R.string.social_website)) { uriHandler.openUri(WEBSITE_URL) }
-                    SocialButton(Modifier.weight(1f), R.drawable.github, stringResource(R.string.social_github)) { uriHandler.openUri(GITHUB_URL) }
-                    SocialButton(Modifier.weight(1f), R.drawable.instagram, stringResource(R.string.social_instagram)) { uriHandler.openUri(INSTAGRAM_URL) }
+                    SocialButton(Modifier.fillMaxWidth(), R.drawable.github, stringResource(R.string.social_github)) { uriHandler.openUri(GITHUB_URL) }
                 }
 
                 Spacer(Modifier.height(20.dp))
