@@ -2,6 +2,11 @@ name: Import Blazify source
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/import-blazify.yml'
 
 permissions:
   contents: write
@@ -15,7 +20,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-          token: ${{ secrets.BLAZIFY_SYNC_TOKEN }}
+          token: ${{ github.token }}
 
       - name: Download and extract upstream Blazify
         shell: bash
@@ -30,7 +35,7 @@ jobs:
           test -n "$source_dir"
           rsync -a --delete --exclude='.git/' "$source_dir/" "$GITHUB_WORKSPACE/"
 
-      - name: Commit as repository owner and replace main
+      - name: Commit Blazify source with requested author identity
         shell: bash
         run: |
           set -euo pipefail
